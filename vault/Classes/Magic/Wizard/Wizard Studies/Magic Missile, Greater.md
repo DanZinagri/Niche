@@ -1,0 +1,26 @@
+---
+name: Magic Missile, Greater
+share: false
+prerequisite: Improved Magic Missile, Wizard 14th
+tags: ['Wizard-Studies', 'Wizard']
+description: The wizard is no longer limited to once per round for using his magic missile ability. In addition the wizard may increase the arcane reservoir cost by 1 to reduce the AP cost of magic missile to 1 AP.
+---
+```dataviewjs
+const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {
+  obj[0] = obj[0][0].toUpperCase() + obj[0].substr(1).replace(/_/g, ' ');
+  return obj;
+})
+
+const exclusions = ['Share','Tags']
+
+let text = "<table>";
+for (let i = 0; i < frontmatter.length; i++) {
+  if (!exclusions.includes(frontmatter[i][0]) && frontmatter[i][1] != null) {
+  text += "<tr><th>" + frontmatter[i][0] + "</th><td>" + frontmatter[i][1] + "</td></tr>";
+  }
+  
+}
+text += "</table>"
+
+dv.paragraph(text)
+```

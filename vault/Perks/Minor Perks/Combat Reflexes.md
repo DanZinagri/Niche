@@ -1,0 +1,7 @@
+---
+share: FALSE
+PageType: "Perks"
+Type: "Minor"
+tags: ['Perks', 'Minor']
+Description: "You use your quick reflexes instead of your perceptive nature to find openings to attack your foe. You use your agility in place of your focus to determine how many reactions you have per round."
+---

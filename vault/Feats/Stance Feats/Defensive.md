@@ -1,0 +1,47 @@
+---
+fileClass:
+  - Feat
+prerequisite: Base attack bonus +1
+share: true
+tags:
+  - Feat
+  - Stance-Feat
+feat_type: Stance
+benefit: When in Defensive Stance, you reduce the penalty for fighting defensively by 1 and increase the bonus by 1. At +4 Base Attack Bonus and every 8 thereafter, you may take an additional -1 penalty to attacks to gain an additional +1 dodge bonus to AC on top of the bonus normally provided by fighting defensively. At +10 BAB, you reduce the penalty from fighting defensively by an additional 1. In addition, a character in Defensive Stance increases the dodge bonus provided by the Total Defense action by 1 + 1 per 5 BAB.
+special: 
+title: Defensive
+---
+**Prerequisite**: `= this.prerequisite`
+
+**Benefit**: `= this.benefit`
+## Defensive Stance Feats
+
+```dataviewjs
+let pages = dv.pages('"Feats/Stance Feats/Defensive"')
+// Loop through pages
+
+
+for (let p of pages.sort(p => p.file.name, 'asc')){
+  // dv.paragraph("<br>")  
+  const frontmatter = Object.entries(p.file.frontmatter).map((obj) => {
+  obj[0] = obj[0][0].toUpperCase() + obj[0].substr(1).replace(/_/g, ' ');
+     return obj;
+})
+let title = p.file.name;
+for (let i = 0; i < frontmatter.length; i++) {
+  if (frontmatter[i][0] == 'Feat type') {
+   title = title + " (" + frontmatter[i][1] + ")"
+  }
+  }
+const exclusions = ['Share','Tags','FileClass','Feat type']
+
+let text = "";
+dv.el("h4",title);
+for (let i = 0; i < frontmatter.length; i++) {
+  if (!exclusions.includes(frontmatter[i][0]) && frontmatter[i][1] != null) {
+  dv.paragraph("<b>" + frontmatter[i][0] + "</b>:    " + frontmatter[i][1] + "<br>");
+  }
+  
+}
+}
+```

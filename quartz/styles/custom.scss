@@ -1,0 +1,206 @@
+@use "./base.scss";
+@use "./variables.scss" as *;
+
+// ---------------------------------------------------------------- page width
+// Quartz caps the page at ~1500px; let the center column use wide screens.
+.page {
+  max-width: min(96vw, 2200px);
+}
+
+// ---------------------------------------------------------------- top bar
+// The left-sidebar slot is laid out as a sticky, full-width bar (see $desktopGrid).
+$topBarHeight: 3.5rem;
+$compactBar: "(max-width: 1020px)"; // the section links move to a second line
+
+html,
+body {
+  overflow-x: clip; // the bar's full-bleed background must not cause sideways scrolling
+}
+
+.page > #quartz-body .sidebar.left {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: $topBarHeight;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0;
+
+  // full-bleed background + divider behind the bar's contents
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 -100vmax;
+    background: var(--light);
+    border-bottom: 1px solid var(--lightgray);
+    z-index: -1;
+  }
+
+  & > .page-title {
+    flex: 0 0 auto;
+    font-size: 1.35rem;
+    white-space: nowrap;
+  }
+
+  & > .flex-component {
+    margin-left: auto;
+    flex: 0 1 34rem;
+    min-width: 0;
+  }
+
+  .pf-search {
+    max-width: none;
+  }
+
+  @media #{$compactBar} {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    padding: 0.6rem 0;
+
+    & > .flex-component {
+      flex: 1 1 12rem;
+    }
+  }
+}
+
+// reader mode fades the sidebars; keep the top bar (and its search) visible
+:root[reader-mode="on"] .page > #quartz-body .sidebar.left {
+  opacity: 1;
+}
+
+// reader mode (the book button) hides the table of contents column and gives its width to the page
+// on desktop; below that the table of contents sits under the page, so there's nothing to hide
+:root[reader-mode="on"] .page > #quartz-body {
+  @media all and ($desktop) {
+    grid-template-columns: minmax(0, 1fr) 0;
+    column-gap: 0;
+  }
+  & .sidebar.right {
+    display: none;
+  }
+}
+.readermode {
+  @media all and not ($desktop) {
+    display: none;
+  }
+}
+
+// the right sidebar sits under the sticky bar instead of behind it
+.page > #quartz-body .sidebar.right {
+  @media all and ($desktop) {
+    top: $topBarHeight;
+    height: calc(100vh - #{$topBarHeight});
+    padding-top: 2rem;
+  }
+}
+
+.page > #quartz-body .page-header {
+  margin-top: 1.5rem;
+}
+
+// anchor jumps (search results, table of contents, tabs) land below the sticky bar
+:root {
+  --top-bar-offset: calc(#{$topBarHeight} + 1rem);
+  @media #{$compactBar} {
+    --top-bar-offset: 7rem; // the bar has two lines
+  }
+}
+
+:is(h1, h2, h3, h4, h5, h6, tr[id]) {
+  scroll-margin-top: var(--top-bar-offset);
+}
+
+// ---------------------------------------------------------------- tables
+// Class progression tables have many narrow numeric columns plus a long "Special" column:
+// smaller header text, tighter cells, and no forced 75px minimum so the text column gets the room.
+.table-container {
+  & > table {
+    margin: 1rem 0;
+    padding: 0;
+    font-size: 0.92rem;
+
+    th,
+    td {
+      min-width: 0;
+    }
+
+    & > * {
+      line-height: 1.45rem;
+    }
+  }
+
+  th {
+    font-size: 0.82rem;
+    line-height: 1.2rem;
+    padding: 0.35rem 0.5rem;
+    vertical-align: bottom;
+  }
+
+  td {
+    padding: 0.3rem 0.5rem;
+    vertical-align: top;
+  }
+
+  tbody tr:hover {
+    background: var(--highlight);
+  }
+}
+
+// Dense link lists read better without Quartz's shaded box behind each internal link
+.table-container,
+.page-listing {
+  a.internal {
+    background-color: transparent;
+    padding: 0;
+  }
+}
+
+// an entry reached from search or a link stands out in its list
+tr:target {
+  background: var(--highlight);
+  outline: 2px solid var(--secondary);
+}
+
+// ---------------------------------------------------------------- section links in the top bar
+.section-nav {
+  display: flex;
+  gap: 0.25rem 1.1rem;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+
+  & > a {
+    white-space: nowrap;
+    font-size: 0.95rem;
+    color: var(--darkgray);
+
+    &:hover,
+    &[aria-current] {
+      color: var(--secondary);
+    }
+  }
+
+  flex: 0 0 auto;
+
+  @media #{$compactBar} {
+    order: 3;
+    flex: 1 1 100%;
+  }
+}
+
+// ---------------------------------------------------------------- folder listings
+ul.page-listing {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+  columns: 15rem;
+  column-gap: 2rem;
+
+  & > li {
+    margin: 0 0 0.35rem;
+    break-inside: avoid;
+  }
+}

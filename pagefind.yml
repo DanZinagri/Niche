@@ -1,0 +1,8 @@
+# What the search index leaves out of each page (read by scripts/build-search.mjs)
+exclude_selectors:
+  - ".sidebar"
+  - "footer"
+  - ".breadcrumb-container"
+  - ".page-listing"
+  - ".popover"
+  - "body[data-nosearch]"

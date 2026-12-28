@@ -1,0 +1,7 @@
+---
+tags:
+  - Barbaric-Bond
+  - Barbarian
+share: false
+Description: The barbarian gains the service of a mount. It gains a companion as described on the companion page treating your levels in barbarian -3 as your SPB to determine the progression of this companion (and stacks with SPB gained from other sources for determining the progression of this companion). The animal companion gained this way must select the Beast or Serpentine form. It gains the animal type as its companion type. In addition the animal companion automatically starts as Large sized; and gains Mount companion talent. The companion gains these types and talents even if the barbarian does not meet the prerequisites. While companions can take many forms a barbarian’s animal companion should usually have a form similar to that of a beast (wolf, tiger, boar, horse, etc..) though the GM may allow for other creatures. If a barbarian releases her companion from service or her animal companion perishes, she may gain a new one by performing a ceremony requiring 16 uninterrupted hours of prayer in the environment where the new companion typically lives. In addition, when entering a rage, and mounted or adjacent to your mount, you may spend 1 additional stamina to grant the benefits of your rage to your mount. The mount does not gain the benefits of any other features you possess that grant additional effects while raging. This ability counts as the animal companion class feature for the purposes of meeting prerequisites.
+---

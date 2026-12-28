@@ -1,0 +1,9 @@
+node_modules
+.quartz-cache
+*.tsbuildinfo
+.obsidian/workspace*
+
+# generated from vault/ by npm run build
+content
+public
+build-report.md

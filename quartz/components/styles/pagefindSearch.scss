@@ -1,0 +1,293 @@
+@use "../../styles/variables.scss" as *;
+
+.pf-search {
+  min-width: fit-content;
+  max-width: 14rem;
+  @media all and ($mobile) {
+    flex-grow: 0.3;
+  }
+
+  & > .pf-search-button {
+    background-color: transparent;
+    border: 1px var(--lightgray) solid;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: inherit;
+    height: 2rem;
+    padding: 0 0.5rem 0 0;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    white-space: nowrap;
+    width: 100%;
+
+    & > p {
+      display: inline;
+      color: var(--gray);
+      margin: 0;
+      flex-grow: 1;
+      text-align: left;
+    }
+
+    & > kbd {
+      font-family: var(--codeFont);
+      font-size: 0.7rem;
+      color: var(--gray);
+      border: 1px solid var(--lightgray);
+      border-radius: 3px;
+      padding: 0 0.3rem;
+      @media all and ($mobile) {
+        display: none;
+      }
+    }
+
+    & svg {
+      width: 18px;
+      min-width: 18px;
+      margin: 0 0.5rem;
+      .search-path {
+        stroke: var(--darkgray);
+        stroke-width: 1.5px;
+      }
+    }
+  }
+
+  & > .pf-search-container {
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow-y: auto;
+    display: none;
+    backdrop-filter: blur(4px);
+    background: color-mix(in srgb, var(--light) 40%, transparent);
+
+    &.active {
+      display: block;
+    }
+
+    & > .pf-search-space {
+      width: min(52rem, 90vw);
+      margin: 10vh auto 4rem;
+      padding: 1rem 1.25rem;
+      box-sizing: border-box;
+      border-radius: 8px;
+      border: 1px solid var(--lightgray);
+      background: var(--light);
+      box-shadow:
+        0 14px 50px rgba(27, 33, 48, 0.12),
+        0 10px 30px rgba(27, 33, 48, 0.16);
+    }
+  }
+
+  // Map Pagefind's UI theme onto Quartz's colors (works in light and dark mode)
+  .pf-search-ui {
+    --pagefind-ui-scale: 0.85;
+    --pagefind-ui-primary: var(--secondary);
+    --pagefind-ui-text: var(--dark);
+    --pagefind-ui-background: var(--light);
+    --pagefind-ui-border: var(--lightgray);
+    --pagefind-ui-tag: var(--highlight);
+    --pagefind-ui-border-width: 1px;
+    --pagefind-ui-border-radius: 6px;
+    --pagefind-ui-font: var(--bodyFont);
+    color: var(--darkgray);
+
+    // matches Pagefind's own search box while its bundle is loading
+    .pf-search-early {
+      box-sizing: border-box;
+      width: 100%;
+      height: 54px;
+      padding: 0 1.25rem;
+      font-family: var(--bodyFont);
+      font-size: 18px;
+      color: var(--dark);
+      background: var(--light);
+      border: 1px solid var(--lightgray);
+      border-radius: 6px;
+      outline: none;
+    }
+
+    mark {
+      background-color: var(--textHighlight);
+      color: var(--dark);
+    }
+  }
+}
+
+// "See all results" under the dropdown: opens the full search page
+.pf-search-all {
+  display: block;
+  margin: 0.75rem 0 0;
+  padding: 0.6rem 1rem;
+  text-align: center;
+  font-weight: 600;
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background: var(--light);
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+// The full search page (content/Search.md)
+#search-page {
+  .sp-form {
+    display: flex;
+    gap: 0.6rem;
+    margin: 1rem 0;
+  }
+
+  .sp-input,
+  .sp-sort {
+    font-family: var(--bodyFont);
+    font-size: 1rem;
+    color: var(--dark);
+    background: var(--light);
+    border: 1px solid var(--lightgray);
+    border-radius: 6px;
+    padding: 0.55rem 0.8rem;
+  }
+
+  .sp-input {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 1.1rem;
+  }
+
+  .sp-layout {
+    display: grid;
+    grid-template-columns: 13rem 1fr;
+    gap: 2rem;
+    align-items: start;
+
+    @media all and ($mobile) {
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+    }
+  }
+
+  .sp-filters {
+    position: sticky;
+    top: var(--top-bar-offset, 4.5rem);
+
+    @media all and ($mobile) {
+      position: static;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 1.5rem;
+    }
+
+    fieldset {
+      border: none;
+      margin: 0 0 1.2rem;
+      padding: 0;
+    }
+
+    legend {
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.92rem;
+      line-height: 1.7rem;
+      cursor: pointer;
+    }
+  }
+
+  .sp-status {
+    color: var(--gray);
+    margin: 0 0 0.5rem;
+  }
+
+  .sp-results {
+    margin: 0;
+    padding-left: 1.6rem;
+  }
+
+  .sp-result {
+    margin: 0 0 1.4rem;
+
+    .sp-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      background: none;
+      padding: 0;
+    }
+
+    .sp-tags {
+      margin-left: 0.6rem;
+      font-size: 0.8rem;
+      color: var(--gray);
+    }
+
+    .sp-excerpt {
+      margin: 0.25rem 0 0.35rem;
+    }
+
+    .sp-subs {
+      margin: 0;
+      padding-left: 1rem;
+      list-style: none;
+      border-left: 2px solid var(--lightgray);
+
+      li {
+        margin: 0.3rem 0;
+      }
+
+      a {
+        background: none;
+        padding: 0;
+        font-weight: 600;
+        font-size: 0.92rem;
+      }
+
+      p {
+        margin: 0.1rem 0 0;
+        font-size: 0.88rem;
+        color: var(--darkgray);
+      }
+    }
+
+    mark {
+      background-color: var(--textHighlight);
+      color: var(--dark);
+    }
+  }
+
+  .sp-pages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 1.5rem 0;
+
+    button {
+      min-width: 2.2rem;
+      padding: 0.35rem 0.6rem;
+      font-family: var(--bodyFont);
+      color: var(--dark);
+      background: var(--light);
+      border: 1px solid var(--lightgray);
+      border-radius: 6px;
+      cursor: pointer;
+
+      &[aria-current="page"] {
+        background: var(--secondary);
+        border-color: var(--secondary);
+        color: var(--light);
+      }
+    }
+
+    span {
+      padding: 0.35rem 0.2rem;
+      color: var(--gray);
+    }
+  }
+}

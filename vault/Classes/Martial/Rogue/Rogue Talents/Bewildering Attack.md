@@ -1,0 +1,29 @@
+---
+name: Bewildering Attack
+share: false
+prerequisite: Sneak Attack
+tags:
+  - Rogue-Talent
+  - Rogue
+description: Whenever a rogue deals sneak attack damage to a creature they take a –1 penalty to AC. At 5th level and 5 levels thereafter, the penalty to AC against attacks increases by an additional –1. This effect lasts for 1 round, and additional applications do not stack, but increase the duration by 1 round.
+special:
+---
+```dataviewjs
+const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {
+  obj[0] = obj[0][0].toUpperCase() + obj[0].substr(1).replace(/_/g, ' ');
+  return obj;
+})
+
+const exclusions = ['Share','Tags']
+
+let text = "<table>";
+for (let i = 0; i < frontmatter.length; i++) {
+  if (!exclusions.includes(frontmatter[i][0]) && frontmatter[i][1] != null) {
+  text += "<tr><th>" + frontmatter[i][0] + "</th><td>" + frontmatter[i][1] + "</td></tr>";
+  }
+  
+}
+text += "</table>"
+
+dv.paragraph(text)
+```

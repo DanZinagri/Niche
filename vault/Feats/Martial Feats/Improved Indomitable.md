@@ -1,0 +1,12 @@
+---
+fileClass:
+  - Feat
+prerequisite: Foc 15, Steel Mind Indomitable, Base Attack Bonus +14
+share: 
+tags:
+  - Feat
+  - Martial-Feat
+feat_type: Martial
+benefit: In addition to the effects of Indomitable, when you fail a saving throw against an effect treat it as if you had failed by one degree less; this cannot turn a failed save into a successful save. A helpless character does not gain the benefit of this feat.
+special:
+---
