@@ -18,7 +18,7 @@ A creature may choose to spend skill ranks to learn a new language instead of sp
 
 ## Literacy
 
-In the basic Niche setting literacy is not a guarantee. As a result it is assumed most creatures may be able to speak a language, but are not automatically literate. This does not affect spellcasters as the method to reading and understanding magic is not the same as reading mundane script.
+In the basic Xolyn RPG setting literacy is not a guarantee. As a result it is assumed most creatures may be able to speak a language, but are not automatically literate. This does not affect spellcasters as the method to reading and understanding magic is not the same as reading mundane script.
 
 If a creature has a 12 or 13 starting intelligence score they are assumed to have literacy in the common language. A creature with a 14 or higher starting intelligence is assumed to have literacy in all their starting languages.
 
@@ -28,7 +28,7 @@ Some settings may call for more common literacy, as a result a more renaissance 
 
 ## List of Languages
 
-Below is a list of languages within the Niche system. You may always choose to add more as appropriate to your own setting, but below is a list defined within the system.
+Below is a list of languages within Xolyn RPG. You may always choose to add more as appropriate to your own setting, but below is a list defined within the system.
 
 |Language|Description|Starting Races|
 |---|---|---|

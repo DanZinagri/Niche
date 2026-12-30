@@ -2,7 +2,7 @@
 share: true
 title: Skills
 ---
-This page details the various skills of the Niche system.
+This page details the various skills of Xolyn RPG.
 
 ```dataview
 Table without ID "[[/" + file.folder +"/" + file.name + "]]" AS "Name", Attr AS "Ability", SkillTyp AS "Type"

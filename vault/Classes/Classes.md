@@ -2,7 +2,7 @@
 share: true
 title: Classes
 ---
-This page links to the various classes in the Niche system:
+This page links to the various classes in Xolyn RPG:
 ## Base Classes
 
 ```dataview

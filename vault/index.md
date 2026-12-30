@@ -1,10 +1,10 @@
 ---
-title: Welcome to Niche
+title: Welcome to Xolyn RPG
 description: Main Page
 draft: "false"
 share: false
 ---
-This site is a reference for the system for the Niche Tabletop Roleplaying Game.
+This site is a reference for the rules of Xolyn RPG, a tabletop roleplaying game.
 
 **Join our [discord](https://discord.gg/EtvTQUtacV) to leave feedback or keep up to date on new content and changes!**
 

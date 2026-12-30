@@ -9,7 +9,7 @@ import { BASE_URL } from "./site"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Niche",
+    pageTitle: "Xolyn RPG",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,

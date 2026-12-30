@@ -3,7 +3,7 @@ share: true
 title: Weapons
 ---
 
-Below is a list of various weapons available within the Niche system. See the [[Weapon Creation Rules]] for more information on creating different weapons.
+Below is a list of various weapons available within Xolyn RPG. See the [[Weapon Creation Rules]] for more information on creating different weapons.
 
 ## Melee Weapons
 

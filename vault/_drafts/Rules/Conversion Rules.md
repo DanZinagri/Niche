@@ -15,15 +15,15 @@ As a general rule of thumb the following can be applied to monsters:
 - Subtract 1 from any skills that would be class skills for them, and add 2 for any skills the creature has ranks in.
     - In the case of 3.5 class skills weren't existent, but creatures gained more skill points at first level, as such instead subtract 2 skill ranks from the skill and add +2 to a skill with a rank in it.
 - Increase the size of the hit dice used by 1 step (if already d12 simply add 1 more HP each level then).
-- Optional: If you wish to adjust things to be more in-line with Niche you can modify their feats to work closer to their Niche Variants, but we recognize this can be time-consuming.
+- Optional: If you wish to adjust things to be more in-line with Xolyn RPG you can modify their feats to work closer to their Xolyn RPG Variants, but we recognize this can be time-consuming.
 
 #### Converting Magic Items
 
-Most magic items are not suitable for Niche thus we will detail what items are acceptable and what items would need adjusted.
+Most magic items are not suitable for Xolyn RPG thus we will detail what items are acceptable and what items would need adjusted.
 
 - Items that provide passive stat increases such as bonuses to ability scores, AC, saving throws, or CMD are generally not needed as many of these stats are included into the progression of a character, an as such would wildly inflate the stats of a niche character.
 - dItems with save DCs should generally have their DC subtracted by 10 and use the remaining value as their save attack roll bonus.
-- Most item costs should at least be reduced to 1/3 cost to match closer to the wealth progression of Niche.
+- Most item costs should at least be reduced to 1/3 cost to match closer to the wealth progression of Xolyn RPG.
 
 #### Converting Mundane Items
 

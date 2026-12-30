@@ -3,7 +3,7 @@ share: true
 title: Character Creation
 ---
 
-So you wish to dive into the world of the Niche tabletop RPG and as a player you need to create a character. The following is a series of tasks that should be done to create your character:
+So you wish to dive into the world of Xolyn RPG and as a player you need to create a character. The following is a series of tasks that should be done to create your character:
 
 1. Get a character Sheet.
 2. Determine Ability Scores and Choose a Race
@@ -41,7 +41,7 @@ The baseline of a character is their ability scores. They outline the strengths 
 
 |   |
 |---|
-|Authors Note: In other systems a 20 point buy is usually said to be high fantasy, but for most campaigns this ends up being the better numbers. This is due to multi-ability-dependent classes having troubles at lower values; while single-stat-focused classes can thrive in the lower points. This number can allow those multi-stat-depdenant characters to be more functional especially at lower levels, while due to the nature of point buy the single-stat characters will gain much less from the jump in points. Usually as most characters tend to focus their offensive stats first (either for casting or attacks), a raise in point-buy usually means durability and skill versatility but rarely any direct damage or power increase.<br><br>As such this is why niche recommends a 20 point buy for most games, as this is what the system is more balanced around.|
+|Authors Note: In other systems a 20 point buy is usually said to be high fantasy, but for most campaigns this ends up being the better numbers. This is due to multi-ability-dependent classes having troubles at lower values; while single-stat-focused classes can thrive in the lower points. This number can allow those multi-stat-depdenant characters to be more functional especially at lower levels, while due to the nature of point buy the single-stat characters will gain much less from the jump in points. Usually as most characters tend to focus their offensive stats first (either for casting or attacks), a raise in point-buy usually means durability and skill versatility but rarely any direct damage or power increase.<br><br>As such this is why Xolyn RPG recommends a 20 point buy for most games, as this is what the system is more balanced around.|
 
 |Score|Total Points|
 |---|---|
