@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Mystic Pool or Stamina Pool; 1 rank in Melee or Ranged
+prerequisite: Mystic Pool or Stamina Pool; 2 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

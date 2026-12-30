@@ -51,7 +51,7 @@ At 2nd level the Sharpshooter gains access to Sharpshooter Talents when selectin
 For a complete listing of Sharpshooter Talents see [[List of Sharpshooter Talents]]
 ## Rain of Arrows
 
-At 3rd level, the Sharpshooter learns to fire a volley of shots to damage creatures within an area. The Sharpshooter may spend 1 stamina as a 4 AP action to assault an area within the first range increment of his weapon by many falling projectiles. This ability affects a 30 foot area and  deals 1d6 damage per 2 ranger levels possessed; you make a Physical(Agi) save attack against creatures within this area. A failed save attack deals half damage. This ability requires the ranger to be wielding a bow or trigger keyword weapon and consumes 20 ammunition on use.
+At 3rd level, the Sharpshooter learns to fire a volley of shots to damage creatures within an area. The Sharpshooter may spend 1 stamina as a 4 AP action to assault an area within the first range increment of his weapon by many falling projectiles. This ability affects a 30 foot area and  deals 1d6 damage per 2 ranger levels possessed. Creatures within this area may attempt to Dodge for half damage. This ability requires the ranger to be wielding a bow or trigger keyword weapon and consumes 20 ammunition on use.
 ## Sniper
 
 At 4th level a Sharpshooter learns how to more effectively fire their weapon to get the maximum distance of their weapon. The maximum range increment of bow and trigger keyword weapons is increased by 1. This improves by an additional 1 at 8th and 10th level.

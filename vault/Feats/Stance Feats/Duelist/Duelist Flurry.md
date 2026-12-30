@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Duelist Stance, 1 rank in Melee or Ranged
+prerequisite: Duelist Stance, 2 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

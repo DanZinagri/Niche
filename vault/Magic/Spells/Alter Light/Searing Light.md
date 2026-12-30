@@ -5,7 +5,7 @@ prerequisite: Alter Light, Daylight
 share: 
 keyword: 
 spell: Alter Light
-saving_throw: Physical(Agi)
+saving_throw: Dodge
 tags:
   - Spell-Talents
   - Improved-Daylight

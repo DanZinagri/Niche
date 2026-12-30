@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Power Stance, Smash, 1 rank in Melee or Ranged
+prerequisite: Power Stance, Smash, 2 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

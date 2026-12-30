@@ -12,7 +12,7 @@ title: Beast Realm
 ## Root Power
 The druid’s ironwood may take on the form of a pair of claws, granting the druid two claw weapons that deal 1d6 damage. These claws gain all the benefits of the druid’s ironwood equipment as normal.
 
-If the druid already possesses claws or another natural weapon she may instead harden these natural weapons causing them to be treated as masterwork and apply any enhancement bonuses her ironwood would grant (if any). In addition, natural weapons targeted by this ironwood deal damage as if they were 1 size category larger and grant a +1 bonus to Physical saves against sunder combat maneuvers made against them. This bonus to Physical saves improves by an additional 1 at 10th and every 10 levels thereafter.
+If the druid already possesses claws or another natural weapon she may instead harden these natural weapons causing them to be treated as masterwork and apply any enhancement bonuses her ironwood would grant (if any). In addition, natural weapons targeted by this ironwood deal damage as if they were 1 size category larger and grant a +1 bonus to MSB when resisting sunder combat maneuvers made against them. This bonus improves by an additional 1 at 10th and every 10 levels thereafter.
 
 If the druid already possesses the polymorph weapon transformation talent she may create or reshape her ironwood to target her new natural weapons as a free action as part of casting the spell.
 

@@ -3,9 +3,8 @@ share: false
 ---
 Notes that still use the old combat rules, grouped by folder. This was made with a text search, so a few entries only mention a term in passing. See [Combat Rework](Combat%20Rework.md) for how to read old text until it's converted.
 
-- 576 notes use an old attack, defense, save, or action rule.
+- 541 notes use an old attack, defense, save, or action rule.
 - 169 more only list an AP cost or an older action type, and are at the end. Their costs need a look once spells and class abilities are reviewed.
-- 80 notes still use Physical, Reflex, Fortitude, or Will saves. They're marked "Old saves" in the tables, apart from these: [Beast Realm](../../Classes/Magic/Druid/Druidic%20Realms/Beast%20Realm/Beast%20Realm.md), [Hunter Realm](../../Classes/Magic/Druid/Druidic%20Realms/Hunter%20Realm/Hunter%20Realm.md), [Slippery (Ex)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Shoggoth/Shoggoth%20Bloodline%20Boons/Slippery%20%28Ex%29.md), [Arcane Might](../../Classes/Magic/Wizard/Wizard%20Studies/Arcane%20Might.md), [Power Armor](../../Classes/Martial/Blade%20Binder/Binder%20Specializations/Power%20Armor.md), [Acrobatic Stunt](../../Classes/Martial/Rogue/Improved%20Niches/Acrobatic%20Stunt.md), [Fortified Position (Ex)](../../Classes/Martial/Rogue/Rogue%20Talents/Fortified%20Position%20%28Ex%29.md), [Blinding Powder](../../Items/Alchemical%20Items/Blinding%20Powder.md), [Armor and Shields](../../Items/Armor%20and%20Shields/Armor%20and%20Shields.md), [Shielding Belt](../../Items/Magic%20Items/Body%20Slot/Shielding%20Belt.md), [Mist Wall](../../Magic/Spells/Conjure%20Wall/Mist%20Wall.md), [Defiant Will](../../Races/Human/Human%20Feats/Defiant%20Will.md), [Small Reputation](../../Races/Scalekin/Scalekin%20Feats/Small%20Reputation.md).
 
 # Old Rules
 
@@ -15,7 +14,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | ---- | ---- |
 | [Character Creation](../../Character%20Creation/Character%20Creation.md) | Attack rolls, AC |
 
-## Classes (142)
+## Classes (132)
 
 | Note | Uses |
 | ---- | ---- |
@@ -34,7 +33,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Primal Chieftain](../../Classes/Martial/Primal%20Chieftain/Primal%20Chieftain.md) | Base Attack Bonus, AC |
 | [Ranger](../../Classes/Martial/Ranger/Ranger.md) | Base Attack Bonus, Attack rolls, AC, Extra attacks, Range increment |
 | [Rogue](../../Classes/Martial/Rogue/Rogue.md) | Attack rolls, AC, Extra attacks |
-| [Sharpshooter](../../Classes/Martial/Sharpshooter/Sharpshooter.md) | Base Attack Bonus, Attack rolls, Save attack or save DC, Range increment, Old saves |
+| [Sharpshooter](../../Classes/Martial/Sharpshooter/Sharpshooter.md) | Base Attack Bonus, Attack rolls, Range increment |
 | [Steel Savage](../../Classes/Martial/Steel%20Savage/Steel%20Savage.md) | Base Attack Bonus, AC, Resist or old DR format |
 | [Weapon Master](../../Classes/Martial/Weapon%20Master/Weapon%20Master.md) | Base Attack Bonus, Save attack or save DC, Armor Redirection or Sacrifice |
 | [Advanced Wield Elements](../../Classes/Hybrid/Battlemage/Battlemage%20Exclusive%20Magic%20Talents/Advanced%20Wield%20Elements.md) | Attack rolls, AC |
@@ -42,10 +41,9 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Improved Blade of the Elements](../../Classes/Hybrid/Battlemage/Battlemage%20Specializations/Improved%20Blade%20of%20the%20Elements.md) | AC |
 | [Biting Cold Stance](../../Classes/Hybrid/Battlemage/Elemental%20Stances/Biting%20Cold%20Stance.md) | AC, Save attack or save DC |
 | [Lighting Strikes Stance](../../Classes/Hybrid/Battlemage/Elemental%20Stances/Lighting%20Strikes%20Stance.md) | Attack rolls, AC, Extra attacks |
-| [Roaring Flames Stance](../../Classes/Hybrid/Battlemage/Elemental%20Stances/Roaring%20Flames%20Stance.md) | Save attack or save DC, Old saves |
 | [Rushing Winds Stance](../../Classes/Hybrid/Battlemage/Elemental%20Stances/Rushing%20Winds%20Stance.md) | Charge |
 | [Slicing Waves Stance](../../Classes/Hybrid/Battlemage/Elemental%20Stances/Slicing%20Waves%20Stance.md) | AC |
-| [Unmoving Boulder Stance](../../Classes/Hybrid/Battlemage/Elemental%20Stances/Unmoving%20Boulder%20Stance.md) | AC, Total Defense, Old saves |
+| [Unmoving Boulder Stance](../../Classes/Hybrid/Battlemage/Elemental%20Stances/Unmoving%20Boulder%20Stance.md) | AC, Total Defense |
 | [Eldritch Riposte](../../Classes/Hybrid/Eldritch%20Knight/Eldritch%20Knight%20Talents/Eldritch%20Riposte.md) | Attack rolls, Save attack or save DC |
 | [Implement Barrage](../../Classes/Hybrid/Eldritch%20Knight/Eldritch%20Knight%20Talents/Implement%20Barrage.md) | Base Attack Bonus, Extra attacks |
 | [Implement Kata](../../Classes/Hybrid/Eldritch%20Knight/Eldritch%20Knight%20Talents/Implement%20Kata.md) | Base Attack Bonus, Extra attacks |
@@ -62,7 +60,6 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Volcanic Rain](../../Classes/Magic/Druid/Druid%20Exclusive%20Magic%20Talents/Volcanic%20Rain.md) | Save attack or save DC |
 | [Pushing Ironwood](../../Classes/Magic/Druid/Druidic%20Focus/Pushing%20Ironwood.md) | Base Attack Bonus |
 | [Translucent Ironwood (Su)](../../Classes/Magic/Druid/Druidic%20Focus/Translucent%20Ironwood%20%28Su%29.md) | AC |
-| [Phoenix Feather Fall](../../Classes/Magic/Sorcerer/Sorcerer%20Exclusive%20Magic%20Talents/Phoenix%20Feather%20Fall.md) | Save attack or save DC, Old saves |
 | [Esoteric Enchantments](../../Classes/Magic/Wizard/School%20Specializations/Esoteric%20Enchantments.md) | Attack rolls, Save attack or save DC |
 | [Resilient Illusions](../../Classes/Magic/Wizard/School%20Specializations/Resilient%20Illusions.md) | Attack rolls, Save attack or save DC |
 | [Solid LIght](../../Classes/Magic/Wizard/School%20Specializations/Solid%20LIght.md) | Save attack or save DC |
@@ -74,11 +71,10 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Shared Sacrifice](../../Classes/Martial/Armor%20Master/Armor%20Master%20Talents/Shared%20Sacrifice.md) | Armor Redirection or Sacrifice |
 | [Bloody Impale](../../Classes/Martial/Barbarian/Aggressions/Bloody%20Impale.md) | Save attack or save DC |
 | [Hurling](../../Classes/Martial/Barbarian/Aggressions/Hurling.md) | Range increment |
-| [Raze](../../Classes/Martial/Barbarian/Aggressions/Raze.md) | Base Attack Bonus, Save attack or save DC, Old saves |
+| [Raze](../../Classes/Martial/Barbarian/Aggressions/Raze.md) | Base Attack Bonus |
 | [Rising Swing](../../Classes/Martial/Barbarian/Aggressions/Rising%20Swing.md) | Attack rolls |
 | [Savage Accuracy](../../Classes/Martial/Barbarian/Aggressions/Savage%20Accuracy.md) | Attack rolls |
 | [Savage Grapple](../../Classes/Martial/Barbarian/Aggressions/Savage%20Grapple.md) | Attack rolls |
-| [Shockwave Sweep](../../Classes/Martial/Barbarian/Aggressions/Shockwave%20Sweep.md) | Save attack or save DC, Old saves |
 | [Steel Shove](../../Classes/Martial/Barbarian/Aggressions/Steel%20Shove.md) | Base Attack Bonus, AC |
 | [Wild Fighting](../../Classes/Martial/Barbarian/Aggressions/Wild%20Fighting.md) | Attack rolls, AC, Extra attacks |
 | [Feral Rager, Improved](../../Classes/Martial/Barbarian/Barbarian%20Talents/Feral%20Rager%2C%20Improved.md) | Extra attacks |
@@ -90,15 +86,12 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Swiftness](../../Classes/Martial/Barbarian/Barbarian%20Talents/Swiftness.md) | Charge |
 | [Animal Aspect (Ki)](../../Classes/Martial/Barbarian/Barbaric%20Bonds/Animal%20Aspect%20%28Ki%29.md) | AC |
 | [Death Bond](../../Classes/Martial/Barbarian/Barbaric%20Bonds/Death%20Bond.md) | Resist or old DR format |
-| [Reflexive Strike](../../Classes/Martial/Blade%20Binder/Armor%20Improvements/Reflexive%20Strike.md) | Save attack or save DC, Old saves |
-| [Elemental Manifestation](../../Classes/Martial/Blade%20Binder/Binder%20Specializations/Elemental%20Manifestation.md) | Save attack or save DC, Old saves |
 | [Greater Blade Spirit](../../Classes/Martial/Blade%20Binder/Binder%20Specializations/Greater%20Blade%20Spirit.md) | Attack rolls |
 | [Improved Offensive Summon](../../Classes/Martial/Blade%20Binder/Binder%20Specializations/Improved%20Offensive%20Summon.md) | Extra attacks |
 | [Improved Telekinetic Equipment](../../Classes/Martial/Blade%20Binder/Binder%20Specializations/Improved%20Telekinetic%20Equipment.md) | Base Attack Bonus, Extra attacks |
 | [Offensive Summon](../../Classes/Martial/Blade%20Binder/Binder%20Specializations/Offensive%20Summon.md) | Attack rolls, Extra attacks |
 | [Telekinetic Equipment](../../Classes/Martial/Blade%20Binder/Binder%20Specializations/Telekinetic%20Equipment.md) | Base Attack Bonus, Extra attacks |
 | [Telekinetic Orbit](../../Classes/Martial/Blade%20Binder/Binder%20Specializations/Telekinetic%20Orbit.md) | AC |
-| [Condensed Armor Strike](../../Classes/Martial/Blade%20Binder/Binder%20Talents/Condensed%20Armor%20Strike.md) | Save attack or save DC, Old saves |
 | [Independent Lifeforce](../../Classes/Martial/Blade%20Binder/Binder%20Talents/Independent%20Lifeforce.md) | Armor Redirection or Sacrifice |
 | [Armored Fortress](../../Classes/Martial/Fighter/Armor%20Focus/Armored%20Fortress.md) | AC, Armor Redirection or Sacrifice |
 | [Heavy Armor Focus](../../Classes/Martial/Fighter/Armor%20Focus/Heavy%20Armor%20Focus.md) | AC, Armor Redirection or Sacrifice |
@@ -113,7 +106,6 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Fighter’s Cleave](../../Classes/Martial/Fighter/Fighter%20Talents/Fighter%E2%80%99s%20Cleave.md) | Extra attacks |
 | [Hurricane of Blades](../../Classes/Martial/Fighter/Fighter%20Talents/Hurricane%20of%20Blades.md) | Base Attack Bonus |
 | [Phalanx Fighter](../../Classes/Martial/Fighter/Fighter%20Talents/Phalanx%20Fighter.md) | Attack rolls |
-| [Earthrender (Ki)](../../Classes/Martial/Frenzied%20Berserker/Frenzied%20Berserker%20Aggressions/Earthrender%20%28Ki%29.md) | Save attack or save DC, Old saves |
 | [Frenzied Roar](../../Classes/Martial/Frenzied%20Berserker/Frenzied%20Berserker%20Aggressions/Frenzied%20Roar.md) | Save attack or save DC |
 | [Quaking Swings](../../Classes/Martial/Frenzied%20Berserker/Frenzied%20Berserker%20Aggressions/Quaking%20Swings.md) | Extra attacks |
 | [Hostile Voice](../../Classes/Martial/Primal%20Chieftain/Primal%20Chieftain%20Talents/Hostile%20Voice.md) | Save attack or save DC |
@@ -121,7 +113,6 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Piercing Shot](../../Classes/Martial/Ranger/Ranger%20Talents/Piercing%20Shot.md) | Attack rolls, Range increment |
 | [Split Shot](../../Classes/Martial/Ranger/Ranger%20Talents/Split%20Shot.md) | Extra attacks |
 | [Fencer](../../Classes/Martial/Rogue/Improved%20Niches/Fencer.md) | Attack rolls, AC |
-| [Tomb Raider](../../Classes/Martial/Rogue/Improved%20Niches/Tomb%20Raider.md) | Old saves |
 | [Venom Master(Ki)](../../Classes/Martial/Rogue/Improved%20Niches/Venom%20Master%28Ki%29.md) | Save attack or save DC |
 | [Bewildering Attack](../../Classes/Martial/Rogue/Rogue%20Talents/Bewildering%20Attack.md) | AC |
 | [Disorienting Attack](../../Classes/Martial/Rogue/Rogue%20Talents/Disorienting%20Attack.md) | Attack rolls |
@@ -130,7 +121,6 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Shadow Strike (Ki)](../../Classes/Martial/Rogue/Rogue%20Talents/Shadow%20Strike%20%28Ki%29.md) | Save attack or save DC |
 | [Silencing Strike](../../Classes/Martial/Rogue/Rogue%20Talents/Silencing%20Strike.md) | Save attack or save DC |
 | [Death Shot](../../Classes/Martial/Sharpshooter/Sharpshooter%20Talents/Death%20Shot.md) | Save attack or save DC |
-| [Elemental Arrow Nova](../../Classes/Martial/Sharpshooter/Sharpshooter%20Talents/Elemental%20Arrow%20Nova.md) | Save attack or save DC, Old saves |
 | [Long Aim](../../Classes/Martial/Sharpshooter/Sharpshooter%20Talents/Long%20Aim.md) | Range increment |
 | [Manyshot](../../Classes/Martial/Sharpshooter/Sharpshooter%20Talents/Manyshot.md) | Extra attacks |
 | [Meteoric Arrows](../../Classes/Martial/Sharpshooter/Sharpshooter%20Talents/Meteoric%20Arrows.md) | Save attack or save DC |
@@ -139,30 +129,29 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Improved Mixed Volley](../../Classes/Martial/Weapon%20Master/Weapon%20Master%20Talents/Improved%20Mixed%20Volley.md) | Extra attacks |
 | [Master's Defense](../../Classes/Martial/Weapon%20Master/Weapon%20Master%20Talents/Master%27s%20Defense.md) | AC |
 | [Rending Strike](../../Classes/Martial/Weapon%20Master/Weapon%20Master%20Talents/Rending%20Strike.md) | Attack rolls |
-| [Arcane Brutality](../../Classes/Hybrid/Magus/Spellblade%20Focus/Arcane%20Brutality/Arcane%20Brutality.md) | Base Attack Bonus, Attack rolls, Save attack or save DC, Old saves |
+| [Arcane Brutality](../../Classes/Hybrid/Magus/Spellblade%20Focus/Arcane%20Brutality/Arcane%20Brutality.md) | Base Attack Bonus, Attack rolls |
 | [Arcane Fencer](../../Classes/Hybrid/Magus/Spellblade%20Focus/Arcane%20Fencer/Arcane%20Fencer.md) | Attack rolls, AC, Save attack or save DC, Extra attacks |
 | [Arcane Knight](../../Classes/Hybrid/Magus/Spellblade%20Focus/Arcane%20Knight/Arcane%20Knight.md) | AC, Total Defense, Armor Redirection or Sacrifice |
 | [Shield Magus](../../Classes/Hybrid/Magus/Spellblade%20Focus/Shield%20Magus/Shield%20Magus.md) | Attack rolls, AC, Save attack or save DC, Resist or old DR format |
-| [Whirling Dervish](../../Classes/Hybrid/Magus/Spellblade%20Focus/Whirling%20Dervish/Whirling%20Dervish.md) | Attack rolls, Save attack or save DC, Extra attacks, Old saves |
-| [Earth Realm](../../Classes/Magic/Druid/Druidic%20Realms/Earth%20Realm/Earth%20Realm.md) | Attack rolls, Resist or old DR format, Old saves |
-| [Fire Realm](../../Classes/Magic/Druid/Druidic%20Realms/Fire%20Realm/Fire%20Realm.md) | AC, Save attack or save DC, Old saves |
+| [Whirling Dervish](../../Classes/Hybrid/Magus/Spellblade%20Focus/Whirling%20Dervish/Whirling%20Dervish.md) | Attack rolls, Extra attacks |
+| [Earth Realm](../../Classes/Magic/Druid/Druidic%20Realms/Earth%20Realm/Earth%20Realm.md) | Attack rolls, Resist or old DR format |
+| [Fire Realm](../../Classes/Magic/Druid/Druidic%20Realms/Fire%20Realm/Fire%20Realm.md) | AC |
 | [Plant Realm](../../Classes/Magic/Druid/Druidic%20Realms/Plant%20Realm/Plant%20Realm.md) | Attack rolls, AC, Save attack or save DC |
 | [Sky Realm](../../Classes/Magic/Druid/Druidic%20Realms/Sky%20Realm/Sky%20Realm.md) | Range increment |
 | [Water Realm](../../Classes/Magic/Druid/Druidic%20Realms/Water%20Realm/Water%20Realm.md) | Base Attack Bonus |
-| [Angelic](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Angelic/Angelic.md) | Base Attack Bonus, Attack rolls, AC, Save attack or save DC, Resist or old DR format, Old saves |
-| [Demonic](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Demonic/Demonic.md) | Base Attack Bonus, Save attack or save DC, Resist or old DR format, Old saves |
-| [Draconic](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Draconic/Draconic.md) | Base Attack Bonus, Save attack or save DC, Resist or old DR format, Old saves |
-| [Phoenix](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Phoenix/Phoenix.md) | Base Attack Bonus, Save attack or save DC, Resist or old DR format, Old saves |
-| [Shoggoth](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Shoggoth/Shoggoth.md) | Base Attack Bonus, Save attack or save DC, Resist or old DR format, Old saves |
+| [Angelic](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Angelic/Angelic.md) | Base Attack Bonus, Attack rolls, AC, Save attack or save DC, Resist or old DR format |
+| [Demonic](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Demonic/Demonic.md) | Base Attack Bonus, Resist or old DR format |
+| [Draconic](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Draconic/Draconic.md) | Base Attack Bonus, Resist or old DR format |
+| [Phoenix](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Phoenix/Phoenix.md) | Base Attack Bonus, Resist or old DR format |
+| [Shoggoth](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Shoggoth/Shoggoth.md) | Base Attack Bonus, Resist or old DR format |
 | [Sword of Wrath (Su)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Angelic/Angelic%20Bloodline%20Boons/Sword%20of%20Wrath%20%28Su%29.md) | AC |
 | [Spirit Rip (Su)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Demonic/Demonic%20Bloodline%20Boons/Spirit%20Rip%20%28Su%29.md) | Save attack or save DC |
 | [Attuned Scales (Su)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Draconic/Draconic%20Bloodline%20Boons/Attuned%20Scales%20%28Su%29.md) | Resist or old DR format |
 | [Attuned Scales, Greater (Su)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Draconic/Draconic%20Bloodline%20Boons/Attuned%20Scales%2C%20Greater%20%28Su%29.md) | Resist or old DR format |
 | [Fan of Flames](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Phoenix/Phoenix%20Bloodline%20Boons/Fan%20of%20Flames.md) | Base Attack Bonus, Range increment |
 | [Eldritch Resistances (Su)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Shoggoth/Shoggoth%20Bloodline%20Boons/Eldritch%20Resistances%20%28Su%29.md) | Resist or old DR format |
-| [Sticky Body (Ex)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Shoggoth/Shoggoth%20Bloodline%20Boons/Sticky%20Body%20%28Ex%29.md) | Save attack or save DC, Old saves |
 
-## Feats (140)
+## Feats (139)
 
 | Note | Uses |
 | ---- | ---- |
@@ -239,7 +228,6 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Third Wind](../../Feats/Martial%20Feats/Third%20Wind.md) | Base Attack Bonus |
 | [Trigger Mastery](../../Feats/Martial%20Feats/Trigger%20Mastery.md) | Base Attack Bonus |
 | [Unusual Grip](../../Feats/Martial%20Feats/Unusual%20Grip.md) | Extra attacks |
-| [Jockey](../../Feats/Skill%20Feats/Jockey.md) | AC, Old saves |
 | [Poison Use](../../Feats/Skill%20Feats/Poison%20Use.md) | Attack rolls |
 | [Sea Legs](../../Feats/Skill%20Feats/Sea%20Legs.md) | Attack rolls, AC |
 | [Stealthy](../../Feats/Skill%20Feats/Stealthy.md) | Charge |
@@ -307,14 +295,14 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Whirlwind Step](../../Feats/Stance%20Feats/Whirlwind/Whirlwind%20Step.md) | Base Attack Bonus |
 | [Whirlwind Strike](../../Feats/Stance%20Feats/Whirlwind/Whirlwind%20Strike.md) | Extra attacks |
 
-## Items (53)
+## Items (51)
 
 | Note | Uses |
 | ---- | ---- |
 | [Special Materials](../../Items/Special%20Materials.md) | Base Attack Bonus, Attack rolls, AC |
 | [Alchemical Items](../../Items/Alchemical%20Items/Alchemical%20Items.md) | Save attack or save DC, Range increment |
 | [Warding Gel](../../Items/Alchemical%20Items/Warding%20Gel.md) | Resist or old DR format |
-| [Alcohol](../../Items/Drugs/Alcohol.md) | Resist or old DR format, Old saves |
+| [Alcohol](../../Items/Drugs/Alcohol.md) | Resist or old DR format |
 | [Dragonsnuff](../../Items/Drugs/Dragonsnuff.md) | Resist or old DR format |
 | [Item Enhancement](../../Items/Item%20Enhancement/Item%20Enhancement.md) | Attack rolls, Save attack or save DC |
 | [Magic Items](../../Items/Magic%20Items/Magic%20Items.md) | Attack rolls, Save attack or save DC |
@@ -326,7 +314,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Energy Resistance](../../Items/Item%20Enhancement/Armor%20Special%20Abilities/Energy%20Resistance.md) | Resist or old DR format |
 | [Greater Energy Resistance](../../Items/Item%20Enhancement/Armor%20Special%20Abilities/Greater%20Energy%20Resistance.md) | Resist or old DR format |
 | [Improved Energy Resistance, Improved](../../Items/Item%20Enhancement/Armor%20Special%20Abilities/Improved%20Energy%20Resistance%2C%20Improved.md) | Resist or old DR format |
-| [Unbowed](../../Items/Item%20Enhancement/Armor%20Special%20Abilities/Unbowed.md) | AC, Old saves |
+| [Unbowed](../../Items/Item%20Enhancement/Armor%20Special%20Abilities/Unbowed.md) | AC |
 | [Defiant](../../Items/Item%20Enhancement/Shield%20Special%20Abilities/Defiant.md) | AC, Resist or old DR format |
 | [Rebounding](../../Items/Item%20Enhancement/Shield%20Special%20Abilities/Rebounding.md) | AC |
 | [Brilliant Energy](../../Items/Item%20Enhancement/Weapon%20Special%20Abilities/Brilliant%20Energy.md) | AC |
@@ -341,13 +329,11 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Guarding Buckle](../../Items/Magic%20Items/Body%20Slot/Guarding%20Buckle.md) | AC, Armor Redirection or Sacrifice |
 | [Precision Vest](../../Items/Magic%20Items/Body%20Slot/Precision%20Vest.md) | Attack rolls |
 | [Dancing Shoes](../../Items/Magic%20Items/Foot%20Slot/Dancing%20Shoes.md) | AC, 5-foot step |
-| [Locking Boots](../../Items/Magic%20Items/Foot%20Slot/Locking%20Boots.md) | Old saves |
 | [Protective Treads](../../Items/Magic%20Items/Foot%20Slot/Protective%20Treads.md) | AC, Armor Redirection or Sacrifice |
 | [Soundless Shoes, Greater](../../Items/Magic%20Items/Foot%20Slot/Soundless%20Shoes%2C%20Greater.md) | Charge |
 | [Signet of Elemental Focus](../../Items/Magic%20Items/Hand%20Slot/Signet%20of%20Elemental%20Focus.md) | Save attack or save DC |
 | [Helm of Protection](../../Items/Magic%20Items/Head%20Slot/Helm%20of%20Protection.md) | Armor Redirection or Sacrifice |
 | [Infiltrator’s Mask](../../Items/Magic%20Items/Head%20Slot/Infiltrator%E2%80%99s%20Mask.md) | Save attack or save DC |
-| [Lantern Helm](../../Items/Magic%20Items/Head%20Slot/Lantern%20Helm.md) | Save attack or save DC, Old saves |
 | [Boreal Scarf](../../Items/Magic%20Items/Neck%20Slot/Boreal%20Scarf.md) | Resist or old DR format |
 | [Shockwave Cloak](../../Items/Magic%20Items/Neck%20Slot/Shockwave%20Cloak.md) | Base Attack Bonus |
 | [Magic Carpet](../../Items/Magic%20Items/Slotless/Magic%20Carpet.md) | 5-foot step |
@@ -365,27 +351,19 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Scoped](../../Items/Masterwork%20Equipment/Weapon%20Modifications/Scoped.md) | Extra attacks, Range increment |
 | [Concealed Blade](../../Items/Weapons/Melee/Martial/Light/Concealed%20Blade.md) | Attack rolls |
 
-## Magic (133)
+## Magic (114)
 
 | Note | Uses |
 | ---- | ---- |
 | [Detect Impurity](../../Magic/Rituals/Detect%20Impurity.md) | Save attack or save DC |
-| [Greater Teleport](../../Magic/Rituals/Greater%20Teleport.md) | Save attack or save DC, Old saves |
-| [Recall](../../Magic/Rituals/Recall.md) | Save attack or save DC, Old saves |
 | [Remove Curse](../../Magic/Rituals/Remove%20Curse.md) | Save attack or save DC |
-| [Resurrection](../../Magic/Rituals/Resurrection.md) | Save attack or save DC, Old saves |
 | [Transfer Illness](../../Magic/Rituals/Transfer%20Illness.md) | Save attack or save DC |
-| [Universal Talents](../../Magic/Universal%20Talents/Universal%20Talents.md) | Save attack or save DC, Old saves |
 | [Air Geyser](../../Magic/Spells/Air%20Geyser/Air%20Geyser.md) | Base Attack Bonus |
-| [Compact Flame](../../Magic/Spells/Alter%20Flame/Compact%20Flame.md) | Save attack or save DC, Old saves |
-| [Explosive Growth](../../Magic/Spells/Alter%20Flame/Explosive%20Growth.md) | Save attack or save DC, Old saves |
 | [Flame Lash](../../Magic/Spells/Alter%20Flame/Flame%20Lash.md) | Base Attack Bonus |
 | [Blinding Light](../../Magic/Spells/Alter%20Light/Blinding%20Light.md) | Save attack or save DC |
-| [Deadly Darkness](../../Magic/Spells/Alter%20Light/Deadly%20Darkness.md) | Old saves |
 | [Fearful Darkness](../../Magic/Spells/Alter%20Light/Fearful%20Darkness.md) | Save attack or save DC |
 | [Hungry Darkness](../../Magic/Spells/Alter%20Light/Hungry%20Darkness.md) | Save attack or save DC |
 | [Looming Darkness](../../Magic/Spells/Alter%20Light/Looming%20Darkness.md) | Save attack or save DC |
-| [Searing Light](../../Magic/Spells/Alter%20Light/Searing%20Light.md) | Old saves |
 | [Alter Other](../../Magic/Spells/Alter%20Self/Alter%20Other.md) | Save attack or save DC |
 | [Agile Undead](../../Magic/Spells/Animate%20Dead/Agile%20Undead.md) | AC |
 | [Grasping Corpse](../../Magic/Spells/Animate%20Dead/Grasping%20Corpse.md) | Base Attack Bonus, Resist or old DR format |
@@ -397,7 +375,6 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Transfer Blight](../../Magic/Spells/Blight%20Touch/Transfer%20Blight.md) | Save attack or save DC |
 | [Virulent Blight](../../Magic/Spells/Blight%20Touch/Virulent%20Blight.md) | Attack rolls, Save attack or save DC |
 | [Bone Shield](../../Magic/Spells/Bone%20Shield/Bone%20Shield.md) | Resist or old DR format |
-| [Call Lightning](../../Magic/Spells/Call%20Lightning/Call%20Lightning.md) | Save attack or save DC, Old saves |
 | [Cause Fear](../../Magic/Spells/Cause%20Fear/Cause%20Fear.md) | Save attack or save DC |
 | [Deeper Fear](../../Magic/Spells/Cause%20Fear/Deeper%20Fear.md) | Save attack or save DC |
 | [Suppress Curse](../../Magic/Spells/Cleanse/Suppress%20Curse.md) | Save attack or save DC |
@@ -406,19 +383,13 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Grand Domination](../../Magic/Spells/Command/Grand%20Domination.md) | Save attack or save DC |
 | [Suggestion](../../Magic/Spells/Command/Suggestion.md) | Save attack or save DC |
 | [Battering Shout](../../Magic/Spells/Concussive%20Shout/Battering%20Shout.md) | Save attack or save DC |
-| [Concussive Shout](../../Magic/Spells/Concussive%20Shout/Concussive%20Shout.md) | Base Attack Bonus, Save attack or save DC, Old saves |
-| [Howl of the Banshee](../../Magic/Spells/Concussive%20Shout/Howl%20of%20the%20Banshee.md) | Save attack or save DC, Old saves |
+| [Concussive Shout](../../Magic/Spells/Concussive%20Shout/Concussive%20Shout.md) | Base Attack Bonus |
 | [Rallying Shout](../../Magic/Spells/Concussive%20Shout/Rallying%20Shout.md) | Attack rolls, AC |
 | [Confusion](../../Magic/Spells/Confusion/Confusion.md) | Save attack or save DC |
 | [Greater Confusion](../../Magic/Spells/Confusion/Greater%20Confusion.md) | Save attack or save DC |
 | [Ablative Barrier](../../Magic/Spells/Conjure%20Barrier/Ablative%20Barrier.md) | AC |
 | [Conjure Barrier](../../Magic/Spells/Conjure%20Barrier/Conjure%20Barrier.md) | AC |
-| [Lava Wall](../../Magic/Spells/Conjure%20Wall/Lava%20Wall.md) | Save attack or save DC, Old saves |
 | [Wall of Darkness](../../Magic/Spells/Conjure%20Wall/Wall%20of%20Darkness.md) | Save attack or save DC |
-| [Wall of Earth](../../Magic/Spells/Conjure%20Wall/Wall%20of%20Earth.md) | Save attack or save DC, Old saves |
-| [Wall of Fire](../../Magic/Spells/Conjure%20Wall/Wall%20of%20Fire.md) | Old saves |
-| [Wall of Ice](../../Magic/Spells/Conjure%20Wall/Wall%20of%20Ice.md) | Old saves |
-| [Copy Burst](../../Magic/Spells/Decoy/Copy%20Burst.md) | Save attack or save DC, Old saves |
 | [Decoy](../../Magic/Spells/Decoy/Decoy.md) | Attack rolls, AC |
 | [Shadow Duplicity](../../Magic/Spells/Decoy/Shadow%20Duplicity.md) | Attack rolls, Save attack or save DC |
 | [Counterpsell](../../Magic/Spells/Dispel%20Magic/Counterpsell.md) | Save attack or save DC |
@@ -434,22 +405,22 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Weakening Touch](../../Magic/Spells/Disruptive%20Touch/Weakening%20Touch.md) | Save attack or save DC |
 | [Compound Blast](../../Magic/Spells/Elemental%20Blast/Compound%20Blast.md) | AC |
 | [Decaying Miasma](../../Magic/Spells/Elemental%20Blast/Decaying%20Miasma.md) | AC, Save attack or save DC |
-| [Entangling Vines](../../Magic/Spells/Elemental%20Blast/Entangling%20Vines.md) | Base Attack Bonus, AC, Old saves |
-| [Forceful Winds](../../Magic/Spells/Elemental%20Blast/Forceful%20Winds.md) | Base Attack Bonus, AC, Old saves |
-| [Frigid Blast](../../Magic/Spells/Elemental%20Blast/Frigid%20Blast.md) | AC, Save attack or save DC, Old saves |
-| [Pressure Cutter](../../Magic/Spells/Elemental%20Blast/Pressure%20Cutter.md) | AC, Old saves |
-| [Sand Tear](../../Magic/Spells/Elemental%20Blast/Sand%20Tear.md) | Base Attack Bonus, AC, Old saves |
-| [Searing Flames](../../Magic/Spells/Elemental%20Blast/Searing%20Flames.md) | AC, Save attack or save DC, Old saves |
+| [Entangling Vines](../../Magic/Spells/Elemental%20Blast/Entangling%20Vines.md) | Base Attack Bonus, AC |
+| [Forceful Winds](../../Magic/Spells/Elemental%20Blast/Forceful%20Winds.md) | Base Attack Bonus, AC |
+| [Frigid Blast](../../Magic/Spells/Elemental%20Blast/Frigid%20Blast.md) | AC, Save attack or save DC |
+| [Pressure Cutter](../../Magic/Spells/Elemental%20Blast/Pressure%20Cutter.md) | AC |
+| [Sand Tear](../../Magic/Spells/Elemental%20Blast/Sand%20Tear.md) | Base Attack Bonus, AC |
+| [Searing Flames](../../Magic/Spells/Elemental%20Blast/Searing%20Flames.md) | AC |
 | [Void Strike](../../Magic/Spells/Elemental%20Blast/Void%20Strike.md) | AC, Save attack or save DC |
 | [Elemental Shell](../../Magic/Spells/Elemental%20Shell/Elemental%20Shell.md) | Resist or old DR format |
 | [Elemental Echo](../../Magic/Spells/Elemental%20Weapon/Elemental%20Echo.md) | Attack rolls |
-| [Elemental Sweep](../../Magic/Spells/Elemental%20Weapon/Elemental%20Sweep.md) | Attack rolls, Save attack or save DC, Old saves |
+| [Elemental Sweep](../../Magic/Spells/Elemental%20Weapon/Elemental%20Sweep.md) | Attack rolls |
 | [Elemental Weapon](../../Magic/Spells/Elemental%20Weapon/Elemental%20Weapon.md) | Attack rolls |
-| [Magnify](../../Magic/Spells/Enhance%20Senses/Magnify.md) | Attack rolls, AC, Old saves |
+| [Magnify](../../Magic/Spells/Enhance%20Senses/Magnify.md) | Attack rolls |
 | [Blur](../../Magic/Spells/Fade/Blur.md) | Attack rolls |
 | [Glimpse Danger](../../Magic/Spells/Glimpse/Glimpse%20Danger.md) | AC |
 | [Glimpse Failure](../../Magic/Spells/Glimpse/Glimpse%20Failure.md) | Save attack or save DC |
-| [Grasping Vines](../../Magic/Spells/Grasping%20Vines/Grasping%20Vines.md) | Save attack or save DC, Old saves |
+| [Grasping Vines](../../Magic/Spells/Grasping%20Vines/Grasping%20Vines.md) | Save attack or save DC |
 | [Sickening Vines](../../Magic/Spells/Grasping%20Vines/Sickening%20Vines.md) | Save attack or save DC |
 | [Snagging Vines](../../Magic/Spells/Grasping%20Vines/Snagging%20Vines.md) | Save attack or save DC |
 | [Thorny Vines](../../Magic/Spells/Grasping%20Vines/Thorny%20Vines.md) | Save attack or save DC |
@@ -464,14 +435,13 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Searing Armaments](../../Magic/Spells/Searing%20Armaments/Searing%20Armaments.md) | Save attack or save DC |
 | [Searing Armor](../../Magic/Spells/Searing%20Armaments/Searing%20Armor.md) | Attack rolls |
 | [Sleep](../../Magic/Spells/Sleep/Sleep.md) | Save attack or save DC |
-| [Ice Slick](../../Magic/Spells/Sleet%20Storm/Ice%20Slick.md) | Save attack or save DC, Old saves |
+| [Ice Slick](../../Magic/Spells/Sleet%20Storm/Ice%20Slick.md) | Save attack or save DC |
 | [Greater Orbit](../../Magic/Spells/Telekinetic%20Aura/Greater%20Orbit.md) | Range increment |
 | [Telekinetic Catch](../../Magic/Spells/Telekinetic%20Aura/Telekinetic%20Catch.md) | Base Attack Bonus |
 | [Telekinetic Leap](../../Magic/Spells/Telekinetic%20Aura/Telekinetic%20Leap.md) | Charge |
 | [Telekinetic Shield](../../Magic/Spells/Telekinetic%20Aura/Telekinetic%20Shield.md) | AC |
 | [Telekinetic Sphere](../../Magic/Spells/Telekinetic%20Aura/Telekinetic%20Sphere.md) | Save attack or save DC |
 | [Foe Throw](../../Magic/Spells/Telekinetic%20Grasp/Foe%20Throw.md) | Base Attack Bonus, Attack rolls |
-| [Implosion](../../Magic/Spells/Telekinetic%20Grasp/Implosion.md) | Save attack or save DC, Old saves |
 | [Telekinetic Grasp](../../Magic/Spells/Telekinetic%20Grasp/Telekinetic%20Grasp.md) | Base Attack Bonus |
 | [Telekinetic Lift](../../Magic/Spells/Telekinetic%20Grasp/Telekinetic%20Lift.md) | Save attack or save DC |
 | [Distant Lift](../../Magic/Spells/Telekinetic%20Throw/Distant%20Lift.md) | Range increment |
@@ -482,24 +452,21 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Lingering Shield](../../Magic/Spells/Wave%20Shield/Lingering%20Shield.md) | Extra attacks |
 | [Wave Shield](../../Magic/Spells/Wave%20Shield/Wave%20Shield.md) | Resist or old DR format |
 | [Wave Surge](../../Magic/Spells/Wave%20Surge/Wave%20Surge.md) | Base Attack Bonus |
-| [Strangulating Web](../../Magic/Spells/Web/Strangulating%20Web.md) | Attack rolls, AC, Save attack or save DC, Old saves |
-| [Web](../../Magic/Spells/Web/Web.md) | Save attack or save DC, Old saves |
+| [Web](../../Magic/Spells/Web/Web.md) | Save attack or save DC |
 | [Wield Element](../../Magic/Spells/Wield%20Element/Wield%20Element.md) | AC, Range increment |
 | [Agile Reflexes](../../Magic/Universal%20Talents/Alter%20Talents/Agile%20Reflexes.md) | Attack rolls, AC, Charge |
 | [Alter Limbs](../../Magic/Universal%20Talents/Alter%20Talents/Alter%20Limbs.md) | Extra attacks |
 | [Bestial Spirit](../../Magic/Universal%20Talents/Alter%20Talents/Bestial%20Spirit.md) | Charge |
 | [Prickly](../../Magic/Universal%20Talents/Alter%20Talents/Prickly.md) | Range increment |
-| [Aquatic Form](../../Magic/Universal%20Talents/Form%20Talents/Aquatic%20Form.md) | Attack rolls, Save attack or save DC, Range increment, Old saves |
+| [Aquatic Form](../../Magic/Universal%20Talents/Form%20Talents/Aquatic%20Form.md) | Attack rolls, Range increment |
 | [Beast Form](../../Magic/Universal%20Talents/Form%20Talents/Beast%20Form.md) | AC |
-| [Draconic Form](../../Magic/Universal%20Talents/Form%20Talents/Draconic%20Form.md) | AC, Save attack or save DC, Old saves |
-| [Elemental Form](../../Magic/Universal%20Talents/Form%20Talents/Elemental%20Form.md) | Save attack or save DC, Charge, Resist or old DR format, Old saves |
+| [Draconic Form](../../Magic/Universal%20Talents/Form%20Talents/Draconic%20Form.md) | AC |
+| [Elemental Form](../../Magic/Universal%20Talents/Form%20Talents/Elemental%20Form.md) | Charge, Resist or old DR format |
 | [Anchored Spell](../../Magic/Universal%20Talents/Meta/Anchored%20Spell.md) | Charge |
 | [Focused Spell](../../Magic/Universal%20Talents/Meta/Focused%20Spell.md) | Attack rolls, Save attack or save DC |
 | [Spellstrike](../../Magic/Universal%20Talents/Meta/Spellstrike.md) | AC, Save attack or save DC |
-| [Accelerate](../../Magic/Spells/Manipulate%20Time/Time%20Type/Accelerate.md) | Attack rolls, AC, Save attack or save DC, Charge, 5-foot step, Old saves |
+| [Accelerate](../../Magic/Spells/Manipulate%20Time/Time%20Type/Accelerate.md) | Attack rolls, Charge, 5-foot step |
 | [Chronosink](../../Magic/Spells/Manipulate%20Time/Time%20Type/Chronosink.md) | Save attack or save DC |
-| [Haste](../../Magic/Spells/Manipulate%20Time/Time%20Type/Haste.md) | Attack rolls, AC, Old saves |
-| [Slow](../../Magic/Spells/Manipulate%20Time/Time%20Type/Slow.md) | Attack rolls, AC, Old saves |
 | [Stasis](../../Magic/Spells/Manipulate%20Time/Time%20Type/Stasis.md) | Attack rolls, Save attack or save DC |
 | [Temporal Decree](../../Magic/Spells/Manipulate%20Time/Time%20Type/Temporal%20Decree.md) | Save attack or save DC |
 
@@ -520,7 +487,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Graceless](../../Perks/Drawbacks/Minor%20Drawbacks/Graceless.md) | Attack rolls, AC |
 | [Vice](../../Perks/Drawbacks/Minor%20Drawbacks/Vice.md) | Attack rolls |
 
-## Races (58)
+## Races (55)
 
 | Note | Uses |
 | ---- | ---- |
@@ -546,7 +513,6 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Elven Memory](../../Races/Elf/Elf%20Feats/Elven%20Memory.md) | Charge |
 | [Dusk Elf](../../Races/Elf/Elf%20Heritages/Dusk%20Elf.md) | Attack rolls |
 | [Avalanche Stopper](../../Races/Giant/Giant%20Feats/Avalanche%20Stopper.md) | Attack rolls |
-| [Burning Blood](../../Races/Giant/Giant%20Feats/Burning%20Blood.md) | Save attack or save DC, Old saves |
 | [Rockslide](../../Races/Giant/Giant%20Feats/Rockslide.md) | Charge |
 | [Ash-Skin Giant](../../Races/Giant/Giant%20Heritages/Ash-Skin%20Giant.md) | Resist or old DR format |
 | [Tundra Giant](../../Races/Giant/Giant%20Heritages/Tundra%20Giant.md) | Resist or old DR format |
@@ -559,7 +525,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Cautious Swing](../../Races/Halfling/Halfling%20Feats/Cautious%20Swing.md) | Total Defense |
 | [Shireling Halfling](../../Races/Halfling/Halfling%20Heritages/Shireling%20Halfling.md) | Attack rolls |
 | [Augmented Human](../../Races/Human/Human%20Feats/Augmented%20Human.md) | Range increment |
-| [Born Leader](../../Races/Human/Human%20Feats/Born%20Leader.md) | Base Attack Bonus, Old saves |
+| [Born Leader](../../Races/Human/Human%20Feats/Born%20Leader.md) | Base Attack Bonus |
 | [Kheldzean Suplex](../../Races/Human/Human%20Feats/Kheldzean%20Suplex.md) | Base Attack Bonus |
 | [Latent Potential](../../Races/Human/Human%20Feats/Latent%20Potential.md) | AC |
 | [Kheldzean](../../Races/Human/Human%20Heritages/Kheldzean.md) | Attack rolls |
@@ -576,9 +542,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Nephilim](../../Races/Planesborn/Planesborn%20Heritages/Nephilim.md) | Resist or old DR format |
 | [Sylph](../../Races/Planesborn/Planesborn%20Heritages/Sylph.md) | Resist or old DR format |
 | [Undine](../../Races/Planesborn/Planesborn%20Heritages/Undine.md) | Resist or old DR format |
-| [Cold Blooded](../../Races/Scalekin/Scalekin%20Feats/Cold%20Blooded.md) | Attack rolls, AC, Old saves |
 | [Colorful Scales](../../Races/Scalekin/Scalekin%20Feats/Colorful%20Scales.md) | Resist or old DR format |
-| [Dragonspit](../../Races/Scalekin/Scalekin%20Feats/Dragonspit.md) | Save attack or save DC, Old saves |
 | [Slip Away](../../Races/Scalekin/Scalekin%20Feats/Slip%20Away.md) | Attack rolls |
 | [Unfair Fighting](../../Races/Scalekin/Scalekin%20Feats/Unfair%20Fighting.md) | Base Attack Bonus |
 | [Venom Gland](../../Races/Scalekin/Scalekin%20Feats/Venom%20Gland.md) | Save attack or save DC |
@@ -616,7 +580,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Elemental](../../Rules/NPC%20and%20Monster%20Rules/Creature%20Classes/Elemental.md) | Base Attack Bonus, Attack rolls, AC, Save attack or save DC, Resist or old DR format |
 | [Humanoid](../../Rules/NPC%20and%20Monster%20Rules/Creature%20Classes/Humanoid.md) | Base Attack Bonus |
 | [Skeleton](../../Rules/NPC%20and%20Monster%20Rules/Creature%20Classes/Skeleton.md) | Base Attack Bonus, Resist or old DR format |
-| [Zombie](../../Rules/NPC%20and%20Monster%20Rules/Creature%20Classes/Zombie.md) | Base Attack Bonus, Save attack or save DC, Resist or old DR format, Old saves |
+| [Zombie](../../Rules/NPC%20and%20Monster%20Rules/Creature%20Classes/Zombie.md) | Base Attack Bonus, Save attack or save DC, Resist or old DR format |
 | [Muddled](../../Rules/Basic%20Rules/Status%20Conditions/Tier%201/Muddled.md) | Save attack or save DC, Total Defense |
 
 ## Skills (6)

@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Maneuver Training, 1 rank in Melee or Ranged
+prerequisite: Maneuver Training, 2 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

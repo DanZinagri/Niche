@@ -10,7 +10,7 @@ title: Earth Realm
 - **Casting Modifier**: Focus
 
 ## Root Power
-The druid may create her ironwood equipment out of stone. Ironwood armor made of stone grants the druid a +1 bonus to Physical saves against combat maneuvers, while stone weapons grant her a +1 bonus to MSB for combat maneuvers made with these weapons.  These bonuses increase by an additional 1 at 5th level and every 5 levels thereafter.
+The druid may create her ironwood equipment out of stone. Ironwood armor made of stone grants the druid a +1 bonus to MSB when resisting combat maneuvers, while stone weapons grant her a +1 bonus to MSB for combat maneuvers made with these weapons.  These bonuses increase by an additional 1 at 5th level and every 5 levels thereafter.
 
 The hardness and hit points of any ironwood equipment made of stone is increased by 50%, but weighs twice as much as well. Any weapon made of stone has its damage converted to bludgeoning if it normally deals Piercing or Slashing damage, and armor has its strength rating increased by 1.
 

@@ -49,7 +49,7 @@ Sort Type ascending, file.name ascending
 ```
 ## Shape Talents
 
-Some spells may have shape talents applied to them, causing them to target an area rather than a single creature. These may only be applied to spells with the Shaped keyword. This uses the same saving throw as the spell does already. If the spell has no saving throw and deals damage the spell gains a Physical(Agi) save attack causing creatures within the area to take half damage on a failed save attack.
+Some spells may have shape talents applied to them, causing them to target an area rather than a single creature. These may only be applied to spells with the Shaped keyword. This uses the same saving throw as the spell does already. If the spell has no saving throw and deals damage creatures within the area may attempt to Dodge for half damage.
 
 ```dataview
 Table without ID  file.name AS "Name", benefit AS "Ranmge", special AS "Special", prerequisite AS "Prerequisite"

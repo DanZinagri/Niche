@@ -10,7 +10,7 @@ title: Hunter Realm
 - **Bonus Affinity**: Nature (Essnece) Affinity
 - **Casting Modifier**: Focus
 ## Root Power
-When the druid uses her ironwood ability she may choose to summon any equipment onto a companion she controls within 30 feet. In addition the druid may use this ability to harden a natural weapon the creature possesses granting any benefits of the ironwood to the natural weapon. In addition, natural weapons targeted by this ironwood deal damage as if they were 1 size category larger and grant a +1 bonus to Physical saves against sunder combat maneuvers made against them. This bonus to Physical saves improves by an additional 1 at 10th and every 10 levels thereafter.
+When the druid uses her ironwood ability she may choose to summon any equipment onto a companion she controls within 30 feet. In addition the druid may use this ability to harden a natural weapon the creature possesses granting any benefits of the ironwood to the natural weapon. In addition, natural weapons targeted by this ironwood deal damage as if they were 1 size category larger and grant a +1 bonus to MSB when resisting sunder combat maneuvers made against them. This bonus improves by an additional 1 at 10th and every 10 levels thereafter.
 
 The druid may also use an instance of her Ironwood to grant her companion a natural armor bonus or enhance an existing natural armor bonus by 1 improving by 1 at 5th level and every 5 levels thereafter.
 

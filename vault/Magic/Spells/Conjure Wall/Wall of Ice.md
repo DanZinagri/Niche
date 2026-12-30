@@ -4,7 +4,7 @@ tags: ['Spell-Talents', 'Wall-Type']
 fileClass: ['Talent'] 
 share:  
 Prerequisite: Cold(Fire-Anima) Affinity, Conjure Wall 
-Saving Throw: Physical(Agi) Negates 
+Saving Throw: Dodge Negates 
 Duration: 1 minute per BCB 
 Benefit: |-
   A sheet of strong, hard ice appears blocking movement of creatures attempting to move through squares it occupies. The wall is 1 inch thick per four BCB. The plane can be oriented in any fashion as long as it is anchored. A vertical wall need only be anchored on the floor, while a horizontal or slanting wall must be anchored on at least one side.

@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Unarmed Strike Proficiency, 1 rank in Melee or Ranged
+prerequisite: Unarmed Strike Proficiency, 2 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

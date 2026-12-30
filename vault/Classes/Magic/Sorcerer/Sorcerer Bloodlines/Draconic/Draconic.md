@@ -40,11 +40,11 @@ The sorcerer’s pupils become more reptilian in look. In addition the sorcerer 
 The sorcerer’s skin begins to grow scales in various locations across his body; granting him a +1 natural armor bonus, or increasing his existing natural armor by additional 1. For every 3 levels after 3rd this bonus improves by an additional 1.
 
 ## Emerging Power - Draconic Breath
-You learn to access your draconic lineage’s breath weapon. This breath weapon deals 1d8 points of damage of your elemental type per 2 BCB; though the sorcerer may choose to spend a spell point to improve the damage of this ability to 1d8 per BCB.  Make a Physical(Agi) save attack against all creatures within the area; a failed save attack deals half damage. The shape of the breath weapon may have shape talents applied to it as if it was a spell with the shaped keyword, but does not incur the associated spell point cost if using the shape talent granted by his draconic lineage.
+You learn to access your draconic lineage’s breath weapon. This breath weapon deals 1d8 points of damage of your elemental type per 2 BCB; though the sorcerer may choose to spend a spell point to improve the damage of this ability to 1d8 per BCB.  Creatures within the area may attempt to Dodge for half damage. The shape of the breath weapon may have shape talents applied to it as if it was a spell with the shaped keyword, but does not incur the associated spell point cost if using the shape talent granted by his draconic lineage.
 
 The sorcerer may use this ability twice per day plus an additional time per day for every 4 levels of sorcerer after 5th the sorcerer possesses; the sorcerer must wait 1d4 rounds between uses.
 
-The sorcerer otherwise treats this ability as a natural spell of his chosen affinity for the purposes of determining his BCB of the shape talent and the save attack of this ability; but is otherwise treated as an extraordinary ability.
+The sorcerer otherwise treats this ability as a natural spell of his chosen affinity for the purposes of determining his BCB of the shape talent; but is otherwise treated as an extraordinary ability.
 
 ## Bloodline Senses - Draconic Senses
 Your senses become more like that of a Dragon gaining Darkvision 60 feet and blindsense of 10. If you already possessed Darkvision your darkvision improves by 30 feet. For every 3 levels after 7th the range of your blindsense improves by 10 feet.

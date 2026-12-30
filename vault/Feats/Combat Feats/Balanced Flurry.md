@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: 1 rank in Melee or Ranged, Agi 13, Weapon Finesse
+prerequisite: 2 ranks in Melee or Ranged, Agi 13, Weapon Finesse
 share: 
 tags:
   - Feat

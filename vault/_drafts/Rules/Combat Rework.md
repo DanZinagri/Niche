@@ -75,6 +75,23 @@ Stances:
 
 27. **Stances may need to be allowed after moving.** They can only be adopted at the beginning of your turn, so a creature that wins initiative has to pick one before it reaches anyone. The prototype game allows it any time before your first attack of the turn. The [stance rule](../../Feats/Stance%20Feats/List%20of%20Stance%20Feats.md) itself hasn't been changed.
 
+Converting old saves in 80 notes:
+
+28. **Area damage always allows a Dodge for half.** A few notes only dealt damage on a successful save attack, such as the Demonic bloodline's pillar. They now deal half damage on a successful Dodge, as the area rule says.
+29. **Implosion uses Resilience**, as the target is already held and being crushed. Every other Physical save became a Dodge, or MSB against maneuvers.
+30. **Breaking free of a spell** (Web, Grasping Vines, Frigid Blast) and crossing an Ice Slick were rolled against the save attack. They now have a DC of 10 + half the save penalty of the spell.
+31. Abilities lost their own save attack formulas, so the power of the attacker no longer matters when a creature Dodges an area. Where an ability added an enhancement bonus, that bonus now counts as Dodge Reduction.
+32. Haste, Slow, Magnify, Accelerate, Cold Blooded, Jockey, Alcohol, and Strangulating Web had their attack and AC modifiers converted at the same time, at 5% per point. Accelerate reaches +55 to Dodge at 20 BCB, which may be too much.
+33. Mist Wall and Pressure Cutter list MSB(Str) in place of Physical(Str), and Sand Tear, Wall of Fire, Wall of Ice, and Searing Light list Dodge, but their text doesn't say what it's for. It didn't before either.
+
+Rank cap of twice your level:
+
+34. **The cap applies to every skill**, including Mental, Resilience, and normal skills. Free ranks count towards it, so a martial character can buy 1 more rank of Melee each level. Casting levels count half as much for Melee and Ranged, as before, and martial levels count half as much for Spellcraft.
+35. **Extra Melee ranks only help against Parry.** They do nothing against Dodge, so a creature that only Dodges is as hard to hit as before. If ranks should help against everything, half of your ranks could also count as Dodge Reduction. That isn't in the rules yet.
+36. **Everything that scales with ranks arrives sooner** for a character that keeps Melee at the cap: Power Stance's first increase comes at 4th level instead of 8th. MSB is half your ranks, so it grows twice as fast too. The same goes for Spellcraft and save penalties.
+37. The 17 feats that needed 1 rank now need 2. A fighter has to buy a rank at 1st level to take one. A character with only casting levels can't until 2nd level.
+38. Creatures don't buy ranks, so theirs haven't changed. The Math section below still assumes 1 rank each level.
+
 # Still Uses the Old Rules
 
 The [list of notes to convert](Combat%20Rework%20-%20Notes%20to%20Convert.md) links to each one. These need a decision rather than a simple conversion:
@@ -87,14 +104,13 @@ The [list of notes to convert](Combat%20Rework%20-%20Notes%20to%20Convert.md) li
 - **Lightspeed Dash**, which still mentions running and charging.
 - **Static Defenses**, a variant rule based on taking 10 on defense rolls. It doesn't work with percentile checks.
 - **Maneuvers** still use a d20.
-- **Physical saves** in spells, class features, and items. Read them using the table below.
+- **Save attacks**: 119 notes have the attacker roll a Mental or Resilience save attack, or list a save DC. Read a successful save attack as the target failing its save.
 
 Until a note is converted, read it using the table below.
 
 | Existing Text                                           | Read As                                       |
 | ------------------------------------------------------- | --------------------------------------------- |
-| Prerequisite: Base Attack Bonus +1                      | 1 rank in Melee or Ranged                     |
-| Prerequisite: Base Attack Bonus +2 or higher            | Twice that many ranks in Melee or Ranged      |
+| Prerequisite: Base Attack Bonus                         | Twice that many ranks in Melee or Ranged      |
 | An effect that scales with Base Attack Bonus            | Half your ranks in the combat skill used      |
 | A lasting +1 to attack rolls (enhancement, training, size) | 1%                                         |
 | A temporary +1 to attack rolls                          | 5%                                            |
@@ -103,10 +119,6 @@ Until a note is converted, read it using the table below.
 | DR 5/slashing                                           | DR 5 (physical, except slashing)              |
 | DR 5/-                                                  | DR 5 (physical)                               |
 | Resist 3 Fire                                           | DR 15 (fire)                                  |
-| Physical or Reflex save                                 | Dodge                                         |
-| Physical save against a maneuver                        | MSB                                           |
-| Will save                                               | Mental save                                   |
-| Fortitude save                                          | Resilience save                               |
 | Spell or class ability costing AP                       | 1 AP less, minimum 1                          |
 
 # Older Problems I Noticed
@@ -143,8 +155,8 @@ This is calculated from the rules, not playtested. It assumes same-level opponen
 
 | Target                                   |        | 1st | 5th | 10th | 20th | 30th | 40th |
 | ---------------------------------------- | ------ | --- | --- | ---- | ---- | ---- | ---- |
-| Maximum ranks, best ability              | Before | 62% | 66% | 70%  | 81%  | 86%  | 93%  |
+| One rank each level, best ability        | Before | 62% | 66% | 70%  | 81%  | 86%  | 93%  |
 |                                          | Now    | 56% | 58% | 60%  | 65%  | 70%  | 75%  |
-| Half the maximum ranks, no ability       | Before | 34% | 26% | 20%  | 9%   | 4%   | 0%   |
+| One rank every 2 levels, no ability      | Before | 34% | 26% | 20%  | 9%   | 4%   | 0%   |
 |                                          | Now    | 41% | 38% | 34%  | 25%  | 19%  | 10%  |
 | No ranks, no ability                     | Now    | 35% | 30% | 24%  | 10%  | 0%   | 0%   |

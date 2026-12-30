@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: 1 rank in Melee or Ranged, Dwarf(Any)
+prerequisite: 2 ranks in Melee or Ranged, Dwarf(Any)
 share: 
 tags:
   - Feat

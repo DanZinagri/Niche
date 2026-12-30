@@ -3,7 +3,7 @@ name: Alcohol
 share: true
 type: Ingested
 onset_time: 1 minute
-onset_effect: 1 Focus damage, -1 Physical(agi) saves
+onset_effect: 1 Focus damage, -5 to Dodge
 duration: 1 hour
 dc: 10
 save_type: Resilience

@@ -3,7 +3,7 @@ name: Fortified Position (Ex)
 share: false
 prerequisite: Rogue 4th
 tags: ['Rogue-Talent', 'Rogue']
-description: Whenever the rogue gains a bonus on Physical saves due to cover, she gains an equal bonus on Resilience saves.
+description: Whenever the rogue gains a bonus to Dodge due to cover, she gains an equal bonus on Resilience saves.
 special: 
 ---
 ```dataviewjs

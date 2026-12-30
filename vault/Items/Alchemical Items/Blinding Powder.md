@@ -8,7 +8,7 @@ rarity: Uncommon
 complexity: Difficult(+5)
 weight: 1 lb
 tags: ['Alchemical-Items']
-effect: The creature impacted by this powder must make a Physical save or gain the Blind condition for rounds equal to the powder’s rank.
+effect: The creature impacted by this powder must succeed at a Dodge or gain the Blind condition for rounds equal to the powder’s rank.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

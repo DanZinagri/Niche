@@ -3,7 +3,7 @@ name: Arcane Might
 share: false
 prerequisite: Wizard 6th
 tags: ['Wizard-Studies', 'Wizard']
-description: You may spend an arcane reservoir point as a reaction to add half your casting ability modifier to your MSB and Physical saves against Maneuvers. This effect lasts until the start of the wizard’s next turn.
+description: You may spend an arcane reservoir point as a reaction to add half your casting ability modifier to your MSB, including when resisting maneuvers. This effect lasts until the start of the wizard’s next turn.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

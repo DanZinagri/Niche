@@ -121,7 +121,7 @@ The armor’s strength rating is the representation of how much strength the wea
 If your strength modifier is equal to or above the strength rating of the armor you wear the armor without penalty. If your strength modifier is below the strong rating of the armor you take the following penalties:
 
 - For each point your strength modifier is below the strength rating of the armor you take a 5 foot penalty to your movement speed, to a minimum of 5 feet.
-- For each point your strength modifier is below the strength rating of the armor you take a -5 penalty to attacks and a -1 penalty to MSB rolls and Physical saves made while wearing the armor.
+- For each point your strength modifier is below the strength rating of the armor you take a -5 penalty to attacks and a -1 penalty to MSB and Dodge while wearing the armor.
 - For each point your strength modifier is below the strength rating of the armor you take a -1 penalty to strength or agility based skill checks.
 
 ## Spellcasting and Armor

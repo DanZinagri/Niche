@@ -13,7 +13,7 @@ SORT SkillTyp ASC, file.name ASC
 
 Skills represent various basic abilities a character possesses. As you gain hit dice, including your first, you gain new skill points to invest in your skills.
 
-Skill ranks are broken up into two types, physical and mental. You gain a number of physical skill ranks equal to the highest of your Strength, Endurance, or Agility modifier; and a number of mental skill ranks equal to the highest of your Intelligence, Focus, or Psyche modifier. You gain a minimum 1 rank per level of both physical and mental even if you would have a 0 or lower in your modifiers. A character can then invest these skill ranks into a specific skill as long as the skill is from the proper category with physical skill ranks only being able to be spent on physical skills and mental skill ranks on mental skills. Ranks represent one’s training and experience in a skill. You can never have more ranks in a skill than your total number of HIt Dice.
+Skill ranks are broken up into two types, physical and mental. You gain a number of physical skill ranks equal to the highest of your Strength, Endurance, or Agility modifier; and a number of mental skill ranks equal to the highest of your Intelligence, Focus, or Psyche modifier. You gain a minimum 1 rank per level of both physical and mental even if you would have a 0 or lower in your modifiers. A character can then invest these skill ranks into a specific skill as long as the skill is from the proper category with physical skill ranks only being able to be spent on physical skills and mental skill ranks on mental skills. Ranks represent one’s training and experience in a skill. You can never have more ranks in a skill than twice your total number of Hit Dice.
 
 ### Combat Skills
 
@@ -41,10 +41,12 @@ A creature gains free ranks in combat skills depending on the type of each class
 
 A creature may also invest physical skill ranks into Melee and Ranged, and mental skill ranks into Spellcraft.
 
-Rather than being limited by its total number of Hit Dice, a creature’s maximum ranks in a combat skill are limited by its class levels (rounded down, minimum 1):
+Rather than being limited by its total number of Hit Dice, a creature’s maximum ranks in a combat skill are limited by its class levels:
 
-- Melee and Ranged: Levels in martial and hybrid classes + half its levels in casting classes.
-- Spellcraft: Levels in casting and hybrid classes + half its levels in martial classes.
+- Melee and Ranged: Twice its levels in martial and hybrid classes + its levels in casting classes.
+- Spellcraft: Twice its levels in casting and hybrid classes + its levels in martial classes.
+
+Free ranks count towards this maximum.
 
 ### Save Skills
 
@@ -57,7 +59,7 @@ Save skill bonus = ranks + three times the ability modifier + 5 if trained + oth
 | Mental     | Focus     | Mental saves      |
 | Resilience | Endurance | Resilience saves  |
 
-At each level, including 1st, a creature gains 1 free rank in either Mental or Resilience, chosen when the level is gained. This is in addition to its normal skill ranks. A creature may also invest mental skill ranks into Mental, and physical skill ranks into Resilience. As with other skills, a creature can never have more ranks in a save skill than its total number of Hit Dice.
+At each level, including 1st, a creature gains 1 free rank in either Mental or Resilience, chosen when the level is gained. This is in addition to its normal skill ranks. A creature may also invest mental skill ranks into Mental, and physical skill ranks into Resilience. As with other skills, a creature can never have more ranks in a save skill than twice its total number of Hit Dice, including its free ranks.
 
 A perk that changes the ability modifier of skills of your choice, such as Knowledge of Ages, cannot be used to select a save skill.
 
