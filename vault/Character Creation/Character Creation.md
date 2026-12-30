@@ -124,18 +124,19 @@ Once you’ve selected your class you will need to note down any class features 
 
 ## Allocate Skill Ranks:
 
-Now that you’ve selected a class you are given your skill ranks per level. This is usually either 2+intelligence modifier or 4+intelligence modifier. If your modifier would be a negative you still will at minimum gain 1 skill rank per level. A single skill cannot have more skill ranks in it than your character’s level, as such even if a character had 8 skill ranks to allocate, they would need to allocate those ranks among 8 skills at level 1 as each cannot go above 1. Once a skill has a rank in it, it is considered a trained skill, granting the character a +2 bonus to the related skill. In addition note your class’s features as some classes may grant additional skill ranks in a specific skill, usually this skill is thematic or vital to the operation of the class.
+At each level you gain two types of skill ranks. You gain physical skill ranks equal to 1 + the highest of your Strength, Endurance, or Agility modifier, and mental skill ranks equal to 1 + the highest of your Intelligence, Focus, or Psyche modifier. You always gain at least 2 of each. Physical ranks can only be spent on physical skills, and mental ranks on mental skills. A single skill cannot have more skill ranks in it than twice your character’s level, as such even if a character had 5 physical skill ranks to allocate, they would need to allocate those ranks among at least 3 skills at level 1 as each cannot go above 2. See the [[Skills]] page for more information. Once a skill has a rank in it, it is considered a trained skill, granting the character a +2 bonus to the related skill. In addition note your class’s features as some classes may grant additional skill ranks in a specific skill, usually this skill is thematic or vital to the operation of the class.
 
 ## Choose Feats:
 
 1st level for a character involves many choices and some of the most important ones happen at this step. While a class will determine your advancement, most classes are open enough in their way to be played that you can still make important decisions at this point that will change how you play it versus another.
 
-**Feats**: A character gains 5 feats at their first level, in addition to any feats their class may also grant them. Sometimes a character’s race may grant the character an additional feat slot, but bare minimum a character selects the following:
+**Feats**: A character gains 4 feats at their first level, in addition to any feats their class may also grant them. Sometimes a character’s race may grant the character an additional feat slot, but bare minimum a character selects the following. They may be chosen in any order, but it is easiest to start with the skill and racial feats, as they have fewer options:
 
 - **Skill Feat**: A skill feat is a category of feat that grants a character additional prowess and versatility in a skill. At first level a character must select a single skill feat, and usually this choice would be in a skill that is important to your character’s function; such as for example stealth for a rogue, or concentration for a caster. Many skill feats also grant additional bonuses based on how many ranks a character has in a skill, granting additional bonuses as they level.
 - **Racial Feat**: A racial feat is a feat that only your race or lineage may take. These usually represent a focus on a physical trait or cultural training you may have that would be beneficial to your progression. Additionally a character may choose mixed heritage or mixed blood race feats; these feats must be selected at first level, and cost a feat, but grant a character access to additional options in their feats as they level, and allow for unique combinations such as a Human-Elf hybrid, or simply a hybrid between Wood elf and High Elf.
-- **Any Feat**: This slot may be taken up by any feat of the character’s choice that they qualify for, general, martial, combat, race, skll, and so on. This is usually an important feat slot as it can help a character progress in many different ways and grants a lot of flexibility.
-- **Two Bonus Feats**: These may also be any feat the character qualifies for. This is a good place to choose a feat that lets a character use a different ability score than normal. For example, Weapon Finesse allows a character to use Agility in place of Strength for the Melee skill with certain weapons, and Analytical Mind uses Intelligence in place of Psyche for Willpower saves. One of these feats may be given up to take [[Drawbacks/Drawbacks|drawbacks]].
+- **Two Any Feats**: These slots may be taken up by any feat of the character’s choice that they qualify for, general, martial, combat, race, skill, and so on. These are usually important feat slots as they can help a character progress in many different ways and grant a lot of flexibility. This is a good place to choose a feat that lets a character use a different ability score than normal. For example, Weapon Finesse allows a character to use Agility in place of Strength for the Melee skill with certain weapons, and Analytical Mind uses Intelligence in place of Psyche for Willpower saves.
+
+**Drawbacks (Optional)**: A character may also take a [[Drawbacks/Drawbacks|drawback]], which has both a downside and a benefit. This doesn’t cost a feat.
 
 ## Determine Starting Hit Points:
 
@@ -157,7 +158,7 @@ All character start with 100 gp and, each character begins play with a single ba
 
 Saving throws are determined by two skills. [[Willpower]] uses Psyche and [[Resilience]] uses Endurance, though certain feats allow a different ability score to be used.
 
-At each level, including 1st, a character gains 1 free rank in either Willpower or Resilience. They may also spend mental skill ranks on Willpower, and physical skill ranks on Resilience. This is up to personal choice and a character’s confidence in their saving throws based on their stats. See [[Saving Throws]] for how a save is made.
+Mental skill ranks may be spent on Willpower, and physical skill ranks on Resilience. This is up to personal choice and a character’s confidence in their saving throws based on their stats. See [[Saving Throws]] for how a save is made.
 
 ## Determine Initiative, Defenses, and Combat Skills:
 

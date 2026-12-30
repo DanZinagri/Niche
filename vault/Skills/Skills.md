@@ -13,7 +13,7 @@ SORT SkillTyp ASC, file.name ASC
 
 Skills represent various basic abilities a character possesses. As you gain hit dice, including your first, you gain new skill points to invest in your skills.
 
-Skill ranks are broken up into two types, physical and mental. You gain a number of physical skill ranks equal to the highest of your Strength, Endurance, or Agility modifier; and a number of mental skill ranks equal to the highest of your Intelligence, Focus, or Psyche modifier. You gain a minimum 1 rank per level of both physical and mental even if you would have a 0 or lower in your modifiers. A character can then invest these skill ranks into a specific skill as long as the skill is from the proper category with physical skill ranks only being able to be spent on physical skills and mental skill ranks on mental skills. Ranks represent one’s training and experience in a skill. You can never have more ranks in a skill than twice your total number of Hit Dice.
+Skill ranks are broken up into two types, physical and mental. At each level, you gain a number of physical skill ranks equal to 1 + the highest of your Strength, Endurance, or Agility modifier; and a number of mental skill ranks equal to 1 + the highest of your Intelligence, Focus, or Psyche modifier. You gain a minimum of 2 ranks per level of both physical and mental, even if your modifiers would give you less. A character can then invest these skill ranks into a specific skill as long as the skill is from the proper category with physical skill ranks only being able to be spent on physical skills and mental skill ranks on mental skills. Ranks represent one’s training and experience in a skill. You can never have more ranks in a skill than twice your total number of Hit Dice.
 
 ### Combat Skills
 
@@ -60,7 +60,7 @@ Save skill bonus = ranks + three times the ability modifier + 5 if trained + oth
 | Willpower  | Psyche    | Willpower saves   |
 | Resilience | Endurance | Resilience saves  |
 
-At each level, including 1st, a creature gains 1 free rank in either Willpower or Resilience, chosen when the level is gained. This is in addition to its normal skill ranks. A creature may also invest mental skill ranks into Willpower, and physical skill ranks into Resilience. As with other skills, a creature can never have more ranks in a save skill than twice its total number of Hit Dice, including its free ranks.
+Save skills gain ranks as other skills do, by investing mental skill ranks into Willpower and physical skill ranks into Resilience. As with other skills, a creature can never have more ranks in a save skill than twice its total number of Hit Dice.
 
 A feat that changes the ability modifier of skills of your choice, such as Knowledge of Ages, cannot be used to select a save skill or a combat skill.
 

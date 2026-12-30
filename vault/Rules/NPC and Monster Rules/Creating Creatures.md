@@ -145,7 +145,7 @@ A young creature should have its CR reduced by 1; in the case of a creature who 
 
 ## 5. Saving Throws
 
-Unlike player characters, creatures have a good save and a bad save rather than choosing where to place their free ranks. Choose which of [[Willpower]] and [[Resilience]] is the good save. Usually this should reflect the strengths and weaknesses of a creature; for example a bear might have a good Resilience, but a poor Willpower due to its animal level intelligence.
+Unlike player characters, creatures have a good save and a bad save rather than spending skill ranks on them. Choose which of [[Willpower]] and [[Resilience]] is the good save. Usually this should reflect the strengths and weaknesses of a creature; for example a bear might have a good Resilience, but a poor Willpower due to its animal level intelligence.
 
 - Good save: Ranks equal to its Hit Dice.
 - Bad save: Ranks equal to half its Hit Dice (rounded down, minimum 1).

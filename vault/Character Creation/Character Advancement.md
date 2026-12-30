@@ -5,45 +5,45 @@ Table: Character Advancement
 
 | Character Level | Ability Score Points (maximum) | Feat(Type)                                                                                               | Initiative Bonus |
 | --------------- | ------------------------------ | -------------------------------------------------------------------------------------------------------- | ---------------- |
-| 1st             | 1 (1)                          | 1st (Any), 1st(Racial), 1st(Skill), 2 bonus feats(Any); (1 Major or 2 Minor Drawbacks in place of a bonus feat) | +0               |
+| 1st             | 1 (1)                          | 1st(Racial), 1st(Skill), 1st(Any), 2nd(Any)                                                              | +0               |
 | 2nd             | 3(1)                           | 1st(Talent)                                                                                              | +0               |
-| 3rd             | 4(2)                           | 2nd(Any)                                                                                                 | +0               |
+| 3rd             | 4(2)                           | 3rd(Any)                                                                                                 | +0               |
 | 4th             | 6(2)                           | 2nd(Racial), 2nd(Talent)                                                                                 | +0               |
-| 5th             | 7(3)                           | 3rd(Any), 2nd(Skill)                                                                                     | +1               |
+| 5th             | 7(3)                           | 4th(Any), 2nd(Skill)                                                                                     | +1               |
 | 6th             | 9(3)                           | 3rd(Talent)                                                                                              | +1               |
-| 7th             | 10(4)                          | 4th(Any), 3rd(Racial)                                                                                    | +1               |
+| 7th             | 10(4)                          | 5th(Any), 3rd(Racial)                                                                                    | +1               |
 | 8th             | 12(4)                          | 4th(Talent)                                                                                              | +1               |
-| 9th             | 13(5)                          | 5th(Any)                                                                                                 | +1               |
+| 9th             | 13(5)                          | 6th(Any)                                                                                                 | +1               |
 | 10th            | 15(5)                          | 4th(Racial), 3rd(Skill), 5th(Talent)                                                                     | +2               |
-| 11th            | 16(6)                          | 6th(Any)                                                                                                 | +2               |
+| 11th            | 16(6)                          | 7th(Any)                                                                                                 | +2               |
 | 12th            | 18(6)                          | 6th(Talent)                                                                                              | +2               |
-| 13th            | 19(7)                          | 7th(Any), 5th(Racial)                                                                                    | +2               |
+| 13th            | 19(7)                          | 8th(Any), 5th(Racial)                                                                                    | +2               |
 | 14th            | 21(7)                          | 7th(Talent)                                                                                              | +2               |
-| 15th            | 22(8)                          | 8th(Any), 4th(Skill)                                                                                     | +3               |
+| 15th            | 22(8)                          | 9th(Any), 4th(Skill)                                                                                     | +3               |
 | 16th            | 24(8)                          | 6th(Racial), 8th(Talent)                                                                                 | +3               |
-| 17th            | 25(9)                          | 9th(Any)                                                                                                 | +3               |
+| 17th            | 25(9)                          | 10th(Any)                                                                                                 | +3               |
 | 18th            | 27(9)                          | 9th(Talent)                                                                                              | +3               |
-| 19th            | 28(10)                         | 7th(Racial), 10th(Any)                                                                                   | +3               |
+| 19th            | 28(10)                         | 7th(Racial), 11th(Any)                                                                                   | +3               |
 | 20th            | 30(10)                         | 5th(Skill), 10th(Talent)                                                                                 | +4               |
-| 21st            | 31(11)                         | 11th(Any)                                                                                                | +4               |
+| 21st            | 31(11)                         | 12th(Any)                                                                                                | +4               |
 | 22nd            | 33(11)                         | 8th(Racial), 11th(Talent)                                                                                | +4               |
-| 23rd            | 34(12)                         | 12th(Any)                                                                                                | +4               |
+| 23rd            | 34(12)                         | 13th(Any)                                                                                                | +4               |
 | 24th            | 36(12)                         | 12th(Talent)                                                                                             | +4               |
-| 25th            | 37(13)                         | 9th(Racial), 13th(Any),6th(Skill)                                                                        | +5               |
+| 25th            | 37(13)                         | 9th(Racial), 14th(Any),6th(Skill)                                                                        | +5               |
 | 26th            | 39(13)                         | 13th(Talent)                                                                                             | +5               |
-| 27th            | 40(14)                         | 14th(Any)                                                                                                | +5               |
+| 27th            | 40(14)                         | 15th(Any)                                                                                                | +5               |
 | 28th            | 42(14)                         | 10th(Racial), 14th(Talent)                                                                               | +5               |
-| 29th            | 43(15)                         | 15th(Any)                                                                                                | +5               |
+| 29th            | 43(15)                         | 16th(Any)                                                                                                | +5               |
 | 30th            | 45(15)                         | 7th(Skill), 15th(Talent)                                                                                 | +6               |
-| 31st            | 46(16)                         | 11th(Racial),16th(Any)                                                                                   | +6               |
+| 31st            | 46(16)                         | 11th(Racial),17th(Any)                                                                                   | +6               |
 | 32nd            | 48(16)                         | 16th(Talent)                                                                                             | +6               |
-| 33rd            | 49(17)                         | 17th(Any)                                                                                                | +6               |
+| 33rd            | 49(17)                         | 18th(Any)                                                                                                | +6               |
 | 34th            | 51(17)                         | 12th(Racial), 17th(Talent)                                                                               | +6               |
-| 35th            | 52(18)                         | 18th(Any), 8th(Skill)                                                                                    | +7               |
+| 35th            | 52(18)                         | 19th(Any), 8th(Skill)                                                                                    | +7               |
 | 36th            | 54(18)                         | 18th(Talent)                                                                                             | +7               |
-| 37th            | 55(19)                         | 13th(Racial),19th(Any)                                                                                   | +7               |
+| 37th            | 55(19)                         | 13th(Racial),20th(Any)                                                                                   | +7               |
 | 38th            | 57(19)                         | 19th(Talent)                                                                                             | +7               |
-| 39th            | 58(20)                         | 20th(Any)                                                                                                | +7               |
+| 39th            | 58(20)                         | 21st(Any)                                                                                                | +7               |
 | 40th            | 60(20)                         | 14th(Racial), 9th(Skill). 20th(Talent)                                                                   | +8               |
 
 
@@ -55,9 +55,9 @@ Below is the description of various character advancement aspects,
 
 At each level (including 1st) a character may allocate points into their ability scores as an inherent  bonus to represent their continued growth as a character. A character gains a point each level to add to his ability scores, as well as an additional point every even level, as an inherent bonus to his stats. This means a character at 1st level will have 1 point, while a character will have 30 points to allocate at level 20; and 60 points at 40th. A single ability score cannot have an inherent bonus to a single ability score for more than half the character's hit dice (rounded up) (maximum +10 inherent bonus to a single stat at 20th, and +20 at 40th)
 
-### Save Skills
+### Skill Ranks
 
-Saving throws are the [[Willpower]] and [[Resilience]] skills. At each level (including 1st) a character gains 1 free rank in either of them, in addition to their normal skill ranks. Mental skill ranks may also be spent on Willpower, and physical skill ranks on Resilience. See the [[Skills]] page for more information.
+At each level (including 1st) a character gains physical skill ranks equal to 1 + the highest of their Strength, Endurance, or Agility modifier, and mental skill ranks equal to 1 + the highest of their Intelligence, Focus, or Psyche modifier. They gain a minimum of 2 of each. Saving throws are the [[Willpower]] and [[Resilience]] skills, and gain ranks as other skills do. See the [[Skills]] page for more information.
 
 ## Class Talent Progression
 
@@ -70,18 +70,18 @@ In addition there's a number of generic talents available to a character. See [[
 ## Feat Progression
 
 Characters gain a basic progression as they level of Racial, Skill, any a category of any feat.
-### Starting Feats
-
-At 1st level a character gains 2 bonus feats in addition to those listed below. These can be any type of feat that the character meets the prerequisites for. One of them may be given up to take [[Drawbacks/Drawbacks|drawbacks]].
 ### Any Feats
 
-A character gains a feat of any type they qualify for at every odd level (1st, 3rd, 5th, etc..). This type of feat can be any feat from Magic, Martial, Combat, Racial, Skill, or any other feat that the character meets the prerequisites for. Granting a character a total of 10 “Any” feats by 20th level.
+A character gains 2 feats of any type they qualify for at 1st level, and another at every odd level thereafter (3rd, 5th, 7th, etc..). This type of feat can be any feat from Magic, Martial, Combat, Racial, Skill, or any other feat that the character meets the prerequisites for. Granting a character a total of 11 “Any” feats by 20th level.
 ### Skill Feats
 
 Skill feats are gained at 1st, 5th, and every 5 levels thereafter (1, 5, 10, 15, 20, 25, 30, 35, 40) gaining a total of 9 skill feats by 40th level. These feats must always be selected from the skill feat category.
 ### Racial Feats
 
 Racial feats are gained at 1st, 4th, and every 3 levels thereafter (1, 4, 7, 10, etc..) gaining a total of 14 racial feats by 40th level. These feats must always be selected from the racial feat category, either for your specific race/heritage, or the general race feats that can be taken by any race.
+### Drawbacks
+
+A character may also choose to take a [[Drawbacks/Drawbacks|drawback]] at 1st level. This is optional and doesn't cost a feat.
 ### Bonus Feats
 As a character advances in level, they may gain bonus feats from class features or other sources. Unless otherwise specified, when a bonus feat is granted the character must meet all prerequisites for that feat; this does not change regardless of whether a specific feat is granted or if the character is allowed to select a feat (whether from a category such as martial feats, or a list of specific feats).
 

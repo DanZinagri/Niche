@@ -16,12 +16,12 @@ The combat rework is now written into the live pages. This page is the review li
 | [Two-Weapon Fighting](../../Rules/Combat%20Rules/Two-Weapon%20Fighting.md) | Off-Hand Attack replaces the penalty table |
 | [Speed and Movement](../../Rules/Combat%20Rules/Speed%20and%20Movement.md) | Movement costs in MP |
 | [Saving Throws](../../Rules/Basic%20Rules/Saving%20Throws.md) | The defender rolls, and the save penalty table |
-| [Skills](../../Skills/Skills.md) | Combat skills, free ranks, maximum ranks |
+| [Skills](../../Skills/Skills.md) | Ranks each level, combat skills, save skills, maximum ranks |
 | [Magic Statistics](../../Rules/Magic%20Rules/Magic%20Statistics.md) | Resolving spells, spell save penalty |
 | [Armor and Shields](../../Items/Armor%20and%20Shields/Armor%20and%20Shields.md) | Armor Rating, Block, special features |
 | [Weapons](../../Items/Weapons/Weapons.md) | Range, reloading, nonproficiency |
-| [Character Creation](../../Character%20Creation/Character%20Creation.md) | Perks are gone, and 2 bonus feats at 1st level |
-| [Drawbacks](../../Drawbacks/Drawbacks.md) | Taken in place of a bonus feat |
+| [Character Creation](../../Character%20Creation/Character%20Creation.md) | Perks are gone, 4 feats at 1st level, skill ranks |
+| [Drawbacks](../../Drawbacks/Drawbacks.md) | Optional, and no longer major or minor |
 | [Fighter](../../Classes/Martial/Fighter/Fighter.md) | Signature Feat, Armed Expertise |
 | [Sense Motive](../../Skills/Mental%20Skills/Sense%20Motive.md) | Lowers Dodge, in place of Perception |
 
@@ -68,7 +68,7 @@ Actions and gear:
 
 Saves as skills:
 
-21. **Willpower (first named Mental) and Resilience are now skills**, and Physical is gone. They work like combat skills: ranks + three times the ability modifier + 5 if trained. A character gets 1 free rank each level for either one, in place of the 2 save points per level, and can spend normal skill ranks on them. The free rank is my own number.
+21. **Willpower (first named Mental) and Resilience are now skills**, and Physical is gone. They work like combat skills: ranks + three times the ability modifier + 5 if trained. They gain ranks from normal skill ranks (items 76 and 77).
 22. **Maneuvers are resisted with MSB.** They were the main use of Physical saves, and still roll a d20 while Dodge is a percentage, so Dodge couldn't replace them directly. MSB(Agi) lets a creature use Agility in place of Strength.
 23. **Undead and constructs are immune to more.** They were immune to Resilience(End) but not Resilience(Psy). As there is only one Resilience now, they are immune to all of it.
 24. Analytical Mind (Intelligence for Willpower) is new, and is now a skill feat. Force of Personality and Force of Spirit are gone (item 71).
@@ -118,7 +118,7 @@ Converting the remaining save attacks (110 notes):
 
 Perks became feats (all decided):
 
-53. (Decided) **Characters gain 2 bonus feats at 1st level** in place of 1 major perk and 2 minor perks. This is the rate the Extra Perk feat used: 1 major perk or 2 minor perks for a feat. Creatures start with 4 feats in place of 2 feats and the same perks.
+53. (Decided) **Characters gain 2 bonus feats at 1st level** in place of 1 major perk and 2 minor perks. This is the rate the Extra Perk feat used: 1 major perk or 2 minor perks for a feat. Creatures start with 4 feats in place of 2 feats and the same perks. (Later lowered for characters, see item 78.)
 54. **Where each perk went:**
     - Combat: Weapon Finesse, Agile Strike, Combat Reflexes, Guided Hand, Hulking Hurler.
     - Martial: Canny Defense, Insightful Dodge, Steel Body, Supernatural Fortification, Mental Alacrity, Agile Maneuvers, Martial Focus, Efficient Packer, Undaunted.
@@ -126,7 +126,7 @@ Perks became feats (all decided):
     - Skill: the other 15.
 55. **Removed**: Additional Feat, Additional Perks, Extra Perk, Wisdom of the Ages (skill points already use your best mental score), and the Armor Master and Weaponmaster perks (the proficiency feats cover them). They're in [_drafts](../Perks/Perks.md).
 56. **Only one unarmored defense feat works at a time** (Canny Defense, Insightful Dodge, Steel Body, Supernatural Fortification). They could all be taken as feats, and would add up to more Dodge than the cap.
-57. **Drawbacks** are kept: 1 major or up to 2 minor, in place of one of the 2 bonus feats.
+57. **Drawbacks** are kept, see item 79.
 58. Feats that change the ability of skills of your choice can't pick combat skills. Otherwise Wisdom in the Flesh could do more than Weapon Finesse.
 
 Base Attack Bonus and attack rolls (all decided except 64):
@@ -158,6 +158,14 @@ Ranged damage:
 73. (Decided) **All ranged weapons add Agility to damage**: bows, crossbows, firearms, slings, and thrown weapons. Spells don't.
 74. (Decided) **Thrown weapons add half of the Strength modifier**, with no maximum, on top of Agility.
 75. **Details I filled in for items 73 and 74:** Splash weapons still add neither. Agility isn't multiplied for two hands. Throwing with two hands still adds half Strength, and a Strength penalty applies in full. Slings have the Throwing keyword, so they add half Strength too. Offensive Summon uses Psyche in place of Strength, so it adds half of Psyche.
+
+Skill ranks and starting feats:
+
+76. (Decided) **Skill ranks each level are 1 + the highest modifier**, for physical and mental ranks alike, with a minimum of 2.
+77. (Decided) **The free save rank is removed.** Willpower and Resilience are only raised with normal skill ranks. The free ranks of combat skills are unchanged, and so are the good and bad saves of creatures and companions.
+78. (Decided) **Characters gain 4 feats at 1st level**: 1 racial, 1 skill, and 2 of any type. It was 5. Later feats of any type are still gained at every odd level, so they count one higher in the advancement table.
+79. (Decided) **Drawbacks are optional and no longer major or minor.** They don't cost a feat. The limit of one, unless the GM allows more, is my number. Three may need another look, as their benefit is much smaller than their downside: Fear of Failure, Mute, and Old Wound.
+80. **Not changed, to check:** Creatures still start with 4 feats, now as many as a character. Companions still gain 2 + Intelligence modifier skill ranks per Hit Die, which is the old formula.
 
 # Still Uses the Old Rules
 
