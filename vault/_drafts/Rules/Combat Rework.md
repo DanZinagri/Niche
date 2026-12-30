@@ -79,7 +79,8 @@ Until a note is converted, read it using the table below.
 
 | Existing Text                                           | Read As                                       |
 | ------------------------------------------------------- | --------------------------------------------- |
-| Prerequisite: Base Attack Bonus +N                      | Twice N ranks in Melee or Ranged              |
+| Prerequisite: Base Attack Bonus +1                      | 1 rank in Melee or Ranged                     |
+| Prerequisite: Base Attack Bonus +2 or higher            | Twice that many ranks in Melee or Ranged      |
 | An effect that scales with Base Attack Bonus            | Half your ranks in the combat skill used      |
 | A lasting +1 to attack rolls (enhancement, training, size) | 1%                                         |
 | A temporary +1 to attack rolls                          | 5%                                            |
