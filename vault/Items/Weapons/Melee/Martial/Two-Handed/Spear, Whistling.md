@@ -5,7 +5,7 @@ weight: 10 lb
 damage: 1d8
 critical: x2
 type: P
-range_increment: 20 ft
+range: 40/80 ft
 category: Two-Handed
 proficiency: Martial
 tags: ['Weapons', 'Melee', 'Two-Handed','Martial-Weapon']

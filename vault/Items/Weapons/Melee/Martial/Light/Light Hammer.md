@@ -5,7 +5,7 @@ weight: 2lb
 damage: 1d6
 critical: 20/x3
 type: B
-range_increment: 20 ft.
+range: 40/80 ft
 category: Light
 proficiency: Martial
 special:

@@ -5,7 +5,7 @@ weight: 10 lb
 damage: 2d6
 critical: 20 / x2
 type: B
-range_increment: 30 ft
+range: 60/120 ft
 category: Two-Handed
 proficiency: Exotic
 tags: ['Weapons', 'Melee', 'Two-Handed','Exotic-Weapon']

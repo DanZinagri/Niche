@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Stamina or Mystic Pool; Dash, Base Attack Bonus +10
+prerequisite: Stamina or Mystic Pool, Base Attack Bonus +10
 share: 
 tags:
   - Feat

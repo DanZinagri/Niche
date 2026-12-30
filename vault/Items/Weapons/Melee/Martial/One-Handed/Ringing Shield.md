@@ -11,7 +11,8 @@ proficiency: Martial
 tags: ['Weapons', 'Melee', 'One-Handed','Martial-Weapon','Shield']
 special: "Blocking, Integrated, Heavy Shield, Tool (Perform: Percussion)"
 keywords: Balanced, Metal, Performance, Shield
-shield_bonus: 3
+block: 20%
+damage_reduction: DR 2 (physical)
 strength_rating: 2
 additonal_effects:  "The shield can be struck with a separate bludgeoning weapon to make a Perform: Percussion check."
 description: 

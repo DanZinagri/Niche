@@ -11,7 +11,8 @@ proficiency: Simple
 special: Blocking, Distracting, Strong
 tags: ['Weapons', 'Melee', 'Light','Simple-Weapon','Shield']
 keywords: Shield, Light, Dueling, Hammer, Wood or Metal
-shield_bonus: 1
+block: 10%
+damage_reduction: "-"
 strength_rating: 0
 additonal_effects:
 description: "A small parrying shield, a buckler is the lightest of shields. Used best in a dueling environment and held in one hand. It does not offer as great of protection, but it is also easy to carry."

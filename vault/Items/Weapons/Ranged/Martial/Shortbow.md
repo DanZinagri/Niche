@@ -6,7 +6,7 @@ weight: 2 lb
 damage: 1d6
 critical: 19-20 / x2
 type: P
-range_increment: 60 ft
+range: 120/240 ft
 category: 
 capacity: 1
 tags: ['Weapons', 'Ranged', 'Martial-Weapon']

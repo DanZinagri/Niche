@@ -1,6 +1,7 @@
 ---
 cost: 2400 gp
-armor_bonus: 13
+armor_rating: 6
+damage_reduction: DR 3 (physical)
 strength_rating: 9
 weight: 95 lb
 special: Double-Plated, Vital-Guard, Metal

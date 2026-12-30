@@ -25,15 +25,15 @@ Some spells are restricted to willing targets only. A creature may declare thems
 
 #### Melee Touch Spells
 
-If a spell has a range of touch, they are cast and then must touch the subject. If within the same round the spell was cast you may touch the target as a free action, allowing for the caster to take another action in-between the action of casting and touching. If the caster does not deliver the spell within the same round it is cast they must use a 3 AP action to make a touch attack to deliver the spell on the subsequent round.
+If a spell has a range of touch, they are cast and then must touch the subject. If within the same round the spell was cast you may touch the target as a free action, allowing for the caster to take another action in-between the action of casting and touching. If the caster does not deliver the spell within the same round it is cast they must use the Focused Attack action to make a touch attack to deliver the spell on the subsequent round.
 
-A spell that has been cast is charged and automatically affects the next valid target the creature touches; but until it is discharged it lasts indefinitely. Failure to touch a target does not discharge a spell, allowing for multiple attempts to deliver the spell’s charge. If another spell before the charge is delivered the spell harmlessly dissipates. A creature may always willingly dismiss the spell harmlessly as a free action on their turn if they do not wish to continue holding the charge.
+A spell that has been cast is charged and automatically affects the next valid target the creature touches; but until it is discharged it lasts indefinitely. A touch that is avoided does not discharge a spell, allowing for multiple attempts to deliver the spell’s charge. If another spell before the charge is delivered the spell harmlessly dissipates. A creature may always willingly dismiss the spell harmlessly as a free action on their turn if they do not wish to continue holding the charge.
 
 A spell charge may be delivered with an unarmed strike or natural weapon possesed by the caster, but must be made as a separate action and not as the free action normally allowed for delivering a touch spell.
 
 #### Ranged Touch Spells
 
-A ranged touch attack is made as part of casting a spell rather than as a separate action. Unlike melee touch spells a ranged touch spell cannot be held until a later turn and is fired as part of the spell. Unlike ranged weapons spells do not have range increments and thus ranged touch attacks simply travel up to the maximum distance listed for the spell required to hit their target.
+A ranged touch attack is made as part of casting a spell rather than as a separate action. Unlike melee touch spells a ranged touch spell cannot be held until a later turn and is fired as part of the spell. Unlike ranged weapons spells do not have an effective range and thus ranged touch attacks simply travel up to the maximum distance listed for the spell required to hit their target.
 
 ### Area Spells
 
@@ -96,7 +96,7 @@ Similar to permanent duration spells, the spell is vulnerable to dispelling magi
 
 ### Concentration
 
-A concentration spell is one that lasts as long as the caster concentrates on it. Concentrating to maintain a spell is a 3 AP action that does not provoke attacks of opportunity. Anything that could interrupt a caster’s concentration when casting a spell can also break their concentration while maintaining one, causing the spell to end. Unless otherwise specified a creature cannot concentrate on more than one spell at a time even if they would have enough AP to concentrate on multiple at once.
+A concentration spell is one that lasts as long as the caster concentrates on it. Concentrating to maintain a spell is a 2 AP action that does not provoke attacks of opportunity. Anything that could interrupt a caster’s concentration when casting a spell can also break their concentration while maintaining one, causing the spell to end. Unless otherwise specified a creature cannot concentrate on more than one spell at a time even if they would have enough AP to concentrate on multiple at once.
 
 If a spell with a duration of concentration allows the caster to spend a spell point to allow it to continue without concentration, they may decide to do so as a free action at the start of their turn rather than spending the action required to concentrate.
 
@@ -104,7 +104,7 @@ Some spells may have a limited amount of time the spell can be concentrated on, 
 
 ## Dismissible Spells
 
-Some spells can be dismissed at will. The caster must be within range of the spell’s effect and must be able to speak words of dismissal, which are usually a modified form of the spell’s verbal component. If the spell has no verbal component, the caster can dismiss the effect with a gesture. Dismissing a spell is a 3 AP action that does not provoke attacks of opportunity. A spell that depends on concentration is dismissible by its very nature, and dismissing it does not take an action, since the caster only needs to stop concentrating on the spell.
+Some spells can be dismissed at will. The caster must be within range of the spell’s effect and must be able to speak words of dismissal, which are usually a modified form of the spell’s verbal component. If the spell has no verbal component, the caster can dismiss the effect with a gesture. Dismissing a spell is a 2 AP action that does not provoke attacks of opportunity. A spell that depends on concentration is dismissible by its very nature, and dismissing it does not take an action, since the caster only needs to stop concentrating on the spell.
 
 Unless otherwise specified most spells may not be inherently dismissable by the caster, and require either dispelling or their duration to run their course.
 
@@ -114,7 +114,7 @@ Spells and effects usually work as described, no matter how many other spells or
 
 ### Stacking Effects
 
-Spells that provide bonuses or penalties on attack rolls, damage rolls, saving throws, and other attributes usually do not stack with themselves. More generally, two bonuses of the same type don’t stack even if they come from different spells.
+Spells that provide bonuses or penalties on attacks, damage rolls, saving throws, and other attributes usually do not stack with themselves. More generally, two bonuses of the same type don’t stack even if they come from different spells.
 
 ### Same Effect More than Once in Different Strengths
 

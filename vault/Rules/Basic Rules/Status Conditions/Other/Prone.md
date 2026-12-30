@@ -5,4 +5,4 @@ type: "Other"
 ---
 **Type**: N/A
 
-A creature who becomes prone on the ground takes a -4 penalty to attack rolls, Physical(Agi) saving throws, and becomes unable to use bow keyword ranged weapons to make attacks with. Prone defenders gain a +4 bonus to AC against ranged attacks, but take a -4 penalty to AC against melee attacks. Standing up from prone requires a 2 AP action, and provokes attacks of opportunity.
+A creature who becomes prone on the ground takes a -20 penalty to attacks, a -4 penalty to Physical(Agi) saving throws, and becomes unable to use bow keyword ranged weapons to make attacks with. Ranged attacks against a prone defender take a -20 penalty, but the defender takes a -20 penalty to all defenses against melee attacks. Standing up from prone requires a 1 AP action, and provokes attacks of opportunity.

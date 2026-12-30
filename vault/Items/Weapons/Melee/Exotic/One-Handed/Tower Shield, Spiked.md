@@ -12,7 +12,8 @@ proficiency: Exotic
 tags: ['Weapons', 'Melee', 'One-Handed','Exotic-Weapon','Shield']
 special: Blocking, Strong
 keywords: Shield, Balanced, Metal
-shield_bonus: 5
+block: 25%
+damage_reduction: DR 3 (physical)
 strength_rating: 4
 additonal_effects: 
 description: Similar to a tower shield, this weapon deals piercing damage instead of bludgeoning damage when used to make a shield bash.

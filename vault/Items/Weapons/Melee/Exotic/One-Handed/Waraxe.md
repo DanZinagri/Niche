@@ -6,7 +6,7 @@ weight: 8 lb
 damage: 1d10
 critical: 20 / x3
 type: S
-range_increment: 10 ft
+range: 20/40 ft
 category: One-Handed
 proficiency: Exotic
 tags: ['Weapons', 'Melee', 'One-Handed','Exotic-Weapon']

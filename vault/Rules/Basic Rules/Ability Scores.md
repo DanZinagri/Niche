@@ -9,7 +9,7 @@ The baseline of a character is their ability scores. They outline the strengths 
 Strength is a representation of a creature's physical power manifesting in their athletic capabilities and ability to strike foes in melee combat.
 
 - Determines carrying capacity
-- Bonus to attack rolls for melee attacks.
+- Bonus to the Melee skill, used to Parry and to overcome the Parry of others.
 - Damage rolls on melee, bow, or thrown weapons .
 - Bonus to Physical Saves
 
@@ -17,8 +17,8 @@ Strength is a representation of a creature's physical power manifesting in their
 
 Agility represents a character reflexes and finesse, usually manifesting in their ability to avoid damage, perform precise skills, and their aim with ranged weapons.
 
-- Bonus to attack rolls for ranged attacks.
-- Bonus to Armor Class
+- Bonus to the Ranged skill, used to hit with ranged attacks.
+- Bonus to Dodge
 - Bonus to Physical Saves
 
 ### Endurance (End)

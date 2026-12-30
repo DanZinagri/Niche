@@ -7,7 +7,7 @@ Creatures can attempt to perform various types of maneuvers to hinder, cripple, 
 
 A creature’s Maneuver Save Bonus (or MSB) value represents a creature’s aptitude at performing maneuvers, and is determined using the following formula:
 
-MSB = Base Attack Bonus(BAB) + Strength modifier + Size Modifier + Other Misc Bonuses.
+MSB = Half your ranks in Melee + Strength modifier + Size Modifier + Other Misc Bonuses.
 
 Any features (such as feats or class features) that grant a bonus to your MSB apply to all types of maneuvers performed. If a feature grants a bonus only to a specific type of maneuver, other maneuvers do not gain that bonus. Some types of maneuvers may gain bonuses from features on a held weapon (such as the Pushing special feature which grants a bonus to Reposition maneuvers), but general bonuses or penalties to weapon attack rolls (such as from an enhancement bonus on a weapon) do not also grant this bonus to MSB.
 
@@ -37,11 +37,11 @@ Each type of maneuver has its own rules and restrictions on how it may be used.
 
 Maneuvers that are separate, individual actions normally cannot be combined with other types of actions, though some features may allow these maneuvers to be performed as a part of, or as a Reaction following, another action.
 
-Some maneuvers can be performed in place of an attack roll (usually a melee attack); these types of maneuvers can be substituted in place of any attack that would normally be allowed (whether this was granted by a Focused Attack action, an attack of opportunity, or as part of another action) rather than making the attack normally. With the exception of the Sunder combat maneuver, most maneuvers do not deal damage and cannot be combined with features which modify attacks (such as Vital Strike and Power Stance). When performing a maneuver in place of an attack, the maneuver uses the base attack bonus value of the attack it is substituting to determine its MSB.
+Some maneuvers can be performed in place of an attack roll (usually a melee attack); these types of maneuvers can be substituted in place of any attack that would normally be allowed (whether this was granted by a Focused Attack action, an attack of opportunity, or as part of another action) rather than making the attack normally. With the exception of the Sunder combat maneuver, most maneuvers do not deal damage and cannot be combined with features which modify attacks (such as Vital Strike and Power Stance).
 
 | Example  |
 |---|
-|A 6th level Fighter with the Two-Weapon Fighting feat could spend 4 AP to make a Focused Attack with an extra set of attacks, to make attacks at a +6, +6, +1, and -4 BAB. If the Fighter decided to substitute the second attack with a Trip maneuver and the third attack with a Disarm maneuver, their Trip attempt would be made using +6 BAB and the Disarm attempt would be made using +1 BAB to determine the save attack values.|
+|A Fighter with the Two-Weapon Fighting feat could spend 1 AP to make a Focused Attack and 1 AP to make an Off-Hand Attack. The Fighter could substitute either attack with a Trip maneuver, a Disarm maneuver, or another maneuver that can be performed in place of an attack.|
 
 Unless otherwise noted, performing a maneuver provokes an attack of opportunity from the target of the maneuver; though some features (such as the Maneuver Training feat) may allow a maneuver to be performed without provoking. If the target of a maneuver is Unconscious or is otherwise helpless (such as from the Paralyzed condition), the maneuver automatically succeeds as if the defender had rolled a 1. If the defender has the Stunned condition, it receives a -4 penalty to its saving throws against maneuvers.
 
@@ -49,10 +49,10 @@ Some maneuvers may be used with weapons, others may require special circumstance
 
 |Maneuver|Usable With Weapons?|Action Cost|Save|
 |---|---|---|---|
-|Dirty Trick|No|3 AP|Physical(Agi)|
+|Dirty Trick|No|2 AP|Physical(Agi)|
 |Disarm|Yes|In place of any melee attack|Physical|
-|Grapple|No (Yes with grapple weapon)|3 AP|Physical(Str)|
-|Reposition|No (Yes with pushing weapon)|3 AP|Physical(Str)|
+|Grapple|No (Yes with grapple weapon)|2 AP|Physical(Str)|
+|Reposition|No (Yes with pushing weapon)|2 AP|Physical(Str)|
 |Sunder|Yes|In place of any melee attack|Physical|
 |Trip|Yes|In place of any melee attack|Physical(Agi)|
 
@@ -60,19 +60,19 @@ Some maneuvers may be used with weapons, others may require special circumstance
 
 A Dirty Trick maneuver attempts to hinder a foe in some way by manipulating the environment or a piece of equipment.
 
-A Dirty Trick maneuver can be attempted as for 3 AP against a foe within reach, and can apply the Blinded, Entangled, Fatigued, or Sickened condition to a target (or other options which may be granted by various features).
+A Dirty Trick maneuver can be attempted for 2 AP against a foe within reach, and can apply the Blinded, Entangled, Fatigued, or Sickened condition to a target (or other options which may be granted by various features).
 
 Dirty Trick maneuvers are opposed by Physical(Agi) saves.
 
 A Dirty Trick attempt is an invitation to creativity to describe the action taken and how it would result in the intended status ailment; this can take many forms, such as throwing sand into a foe’s eyes, kicking a sensitive spot, cutting an opponent’s belt, or other possibilities.
 
-On a success the target is afflicted with the chosen status ailment for 2 rounds, plus an additional round for each degree of success. As a 2-point action that provokes an attack of opportunity, the target may remove a single condition imposed by Dirty Trick; if multiple Dirty Trick maneuvers have applied separate penalties, a separate action must be taken to remove each.
+On a success the target is afflicted with the chosen status ailment for 2 rounds, plus an additional round for each degree of success. As a 1-point action that provokes an attack of opportunity, the target may remove a single condition imposed by Dirty Trick; if multiple Dirty Trick maneuvers have applied separate penalties, a separate action must be taken to remove each.
 
 ### Disarm
 
 A Disarm maneuver allows a creature to knock away an item that is held or carried by an opponent.
 
-A Disarm maneuver can be used in place of a melee attack, and may be performed with a melee weapon against a foe within that weapon’s reach. A creature may apply the bonus to attack rolls from performing a Charge (normally +2) to its MSB for this maneuver.
+A Disarm maneuver can be used in place of a melee attack, and may be performed with a melee weapon against a foe within that weapon’s reach.
 
 Disarm maneuvers are opposed by Physical saves.
 
@@ -84,7 +84,7 @@ If the maneuver is successful, the targeted item is knocked into a space adjacen
 
 A Grapple maneuver is utilized to restrain and potentially pin a foe, to hinder their mobility and available options in combat.
 
-A Grapple maneuver can be attempted for 3 AP against a foe within reach. Unless granted the ability to do so by a feature, creatures suffer a -10 penalty on the Grapple attempt if it does not have at least one free hand or a weapon with the grapple special feature. A creature that is bound or shackled but not helpless may attempt a Grapple maneuver but takes a -10 penalty to the attempt.
+A Grapple maneuver can be attempted for 2 AP against a foe within reach. Unless granted the ability to do so by a feature, creatures suffer a -10 penalty on the Grapple attempt if it does not have at least one free hand or a weapon with the grapple special feature. A creature that is bound or shackled but not helpless may attempt a Grapple maneuver but takes a -10 penalty to the attempt.
 
 Grapple maneuvers are opposed by Physical(Str) saves.
 
@@ -92,7 +92,7 @@ If the maneuver succeeds, the initiating creature and the target both gain the G
 
 When a creature successfully initiates a grapple, it is treated as in control of the grapple. The creature in control can always choose to immediately end the grapple as a free action taken on its turn, or as a Reaction taken outside of its turn. At the start of the controlling creature’s turn, it must choose to either release the grapple or maintain it.
 
-When in control of a grapple, a creature may maintain it as a 3-point action, making a Grapple check and gaining a +5 circumstance bonus to its MSB (although this may include different modifiers than initiating the grapple). A creature that is already grappled may make an Escape Artist skill check in place of its Physical(Str) save to oppose an attempt to maintain. If the attempt to maintain is unsuccessful, the opposing creature may choose either to immediately end the grapple or for it to become the controlling creature; or it may allow the creature which failed to maintain to remain in control (but this is not treated as successfully maintaining a grapple for the purpose of effects which trigger on successfully maintaining, and does not grant the additional actions listed below).
+When in control of a grapple, a creature may maintain it as a 2-point action, making a Grapple check and gaining a +5 circumstance bonus to its MSB (although this may include different modifiers than initiating the grapple). A creature that is already grappled may make an Escape Artist skill check in place of its Physical(Str) save to oppose an attempt to maintain. If the attempt to maintain is unsuccessful, the opposing creature may choose either to immediately end the grapple or for it to become the controlling creature; or it may allow the creature which failed to maintain to remain in control (but this is not treated as successfully maintaining a grapple for the purpose of effects which trigger on successfully maintaining, and does not grant the additional actions listed below).
 
 When a creature successfully maintains a grapple, it can also perform one of the following actions as a free action (which may be taken outside of its turn):
 
@@ -105,7 +105,7 @@ If the creature in control of a grapple is forcibly moved (such as through a Rep
 
 #### Escaping a Grapple
 
-If a creature is grappled (or pinned) and not in control, it can choose to attempt to escape the grapple or take control of it; or it may choose to do neither of those things and act normally (subject to the restrictions of the Grappled condition). Attempting to escape or take control uses the same action as maintaining a grapple (which is normally a 3-point action but may be modified by features such as the Improved Grapple feat).
+If a creature is grappled (or pinned) and not in control, it can choose to attempt to escape the grapple or take control of it; or it may choose to do neither of those things and act normally (subject to the restrictions of the Grappled condition). Attempting to escape or take control uses the same action as maintaining a grapple (which is normally a 2-point action but may be modified by features such as the Improved Grapple feat).
 
 When attempting to escape a grapple, a creature may roll its Physical(Str) save or an Escape Artist skill check against the opponent’s MSB roll (including the +5 circumstance bonus from maintaining the grapple, but failing to escape is not treated as the opponent successfully maintaining the grapple). If the escape attempt is successful, the grapple immediately ends (even if the creature is pinned).
 
@@ -123,7 +123,7 @@ If a creature that is in control of a grapple is forcibly moved (such as through
 
 ### Reposition
 
-The Reposition maneuver is utilized to quickly push, pull, or generally move a target to a different space. A Reposition maneuver may be attempted for 3 AP against a foe within reach. Reposition maneuvers are opposed by Physical(Str) saves.
+The Reposition maneuver is utilized to quickly push, pull, or generally move a target to a different space. A Reposition maneuver may be attempted for 2 AP against a foe within reach. Reposition maneuvers are opposed by Physical(Str) saves.
 
 If a creature succeeds at a reposition combat maneuver, it may decide if it wishes to move with the target or perform a Shove.
 
@@ -147,7 +147,7 @@ A target moved by Reposition does not provoke attacks of opportunity from the fo
 
 The Sunder maneuver allows a creature to target and destroy an opponent’s equipment rather than attacking it directly.
 
-A Sunder maneuver can be used in place of a melee attack, and may be performed with a melee weapon against a foe within that weapon’s reach (which may include a natural weapon or unarmed strike). In addition, as Sunder maneuvers deal damage, features that improve weapon damage rolls are compatible with Sunder maneuvers unless otherwise specified (such as Power Stance), but any feature that would apply a penalty to your attack roll also applies this penalty to your MSB. A creature may apply the bonus to attack rolls from performing a Charge (normally +2) to its MSB for this maneuver.
+A Sunder maneuver can be used in place of a melee attack, and may be performed with a melee weapon against a foe within that weapon’s reach (which may include a natural weapon or unarmed strike). In addition, as Sunder maneuvers deal damage, features that improve weapon damage rolls are compatible with Sunder maneuvers unless otherwise specified (such as Power Stance), but any feature that would apply a penalty to your attack roll also applies this penalty to your MSB.
 
 Sunder maneuvers are opposed by Physical saves.
 

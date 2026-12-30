@@ -5,7 +5,7 @@ weight: 6lb
 damage: 1d8
 critical: 20/x3
 type: P
-range_increment: 20ft
+range: 40/80 ft
 category: Two-Handed
 proficiency: Simple
 special: Brace

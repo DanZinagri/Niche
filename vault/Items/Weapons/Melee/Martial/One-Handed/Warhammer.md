@@ -5,7 +5,7 @@ weight: 5 lb
 damage: 1d8
 critical: 20 / x3
 type: B
-range_increment: 10 ft
+range: 20/40 ft
 category: One-Handed
 proficiency: Martial
 tags: ['Weapons', 'Melee', 'One-Handed','Martial-Weapon']

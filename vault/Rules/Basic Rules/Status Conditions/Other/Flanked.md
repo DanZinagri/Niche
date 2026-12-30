@@ -5,4 +5,4 @@ type: "Other"
 ---
 **Type**: N/A
 
-Flanked creatures take a -2 penalty to all AC rolls.
+Flanked creatures take a -10 penalty to all defenses.

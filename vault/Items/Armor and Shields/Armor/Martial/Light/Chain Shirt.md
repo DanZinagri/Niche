@@ -1,6 +1,7 @@
 ---
 cost: 110 gp
-armor_bonus: 4
+armor_rating: 2
+damage_reduction: DR 1 (physical)
 strength_rating: 1
 weight: 18 lb
 special: Nimble, Metal

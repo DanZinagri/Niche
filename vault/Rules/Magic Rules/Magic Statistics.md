@@ -55,7 +55,7 @@ If an effect would reduce a caster’s BCB below 1 a creature becomes unable to 
 
 ### Casting Ability Modifier
 
-Casting ability modifier (CAM) is usually determined by your class, either given depending on the class or a choice made within the class. Casters generally use Intelligence, Focus, or Psyche. Casting ability modifier is used to determine the spell’s save attack roll and number of spell points per day you possess. Some spells and other effects may have more uses for Casting Ability Modifiers.
+Casting ability modifier (CAM) is usually determined by your class, either given depending on the class or a choice made within the class. Casters generally use Intelligence, Focus, or Psyche. Casting ability modifier is used to determine your Spellcraft bonus, the save penalty of your spells, and the number of spell points per day you possess. Some spells and other effects may have more uses for Casting Ability Modifiers.
 
 #### Casting Ability Modifier From Multiple Sources
 
@@ -67,17 +67,25 @@ When gaining levels in a class that allows for the choice of casting ability mod
 
 ### Spell Prowess Bonus
 
-Spell Prowess Bonus (SPB) is a representation of one level in casting classes. Similar to Martial Prowess Bonus (MPB) this helps determine a portion of the scaling on spells and abilities between classes. This is usually used to determine what the foe must roll against for saves; meaning as long as one continues taking levels in casting classes their spells may remain the appropriate power for the level they’re at.
+Spell Prowess Bonus (SPB) is a representation of one level in casting classes. Similar to Martial Prowess Bonus (MPB) this helps determine a portion of the scaling on spells and abilities between classes. The strength of a spell against a creature’s saves is instead determined by the caster’s Spellcraft (see below).
 
-### Spell Save Attack Rolls
+### Resolving Spells
 
-Usually when casting a spell with a save attached one makes a “Save Attack Roll” this is usually 1d20 + ½ SPB + CAM. The foe then rolls their appropriate saving throw against this resulting value. If a spell targets multiple creatures or lingers for multiple turns, roll the save attack roll once when the spell is cast and each creature rolls their saving throw against this value; each additional round the spell lingers a new save attack should be rolled if the spell calls for or allows additional saving throws against its effect, unless specified otherwise.
+A spell that affects an unwilling creature is usually resolved in one of three ways:
 
-Save attacks behave as normal for automatic successes and failures as normal attacks. Spells normally cannot get a critical success effect for a natural 20, and instead simply determines automatic success and failure of the spell.
+- **Attack**: The spell launches a projectile or requires a touch. It is resolved as an attack, using the Spellcraft skill in place of Ranged if it is a ranged attack. The target may attempt its defenses. Casting the spell counts as this turn’s Focused Attack action, and Ends Movement.
+- **Area**: The spell fills an area. Each creature in the area may attempt to Dodge. On a success it takes half damage and avoids any other effect.
+- **Save**: The spell affects a creature directly. The creature attempts a saving throw.
 
-Creatures may always choose to willingly fail a saving throw treating themselves as having rolled a 1 on their saving throw.
+### Spell Save Penalty
 
-Creatures making a save attack always know if their save attacks are successful, unless specified otherwise by the spell or the target has an ability that allows it to deceive the attacker.
+When a spell calls for a saving throw the caster does not roll. Instead each target rolls the appropriate saving throw, reduced by the save penalty of the spell. The save penalty of a spell is three times the caster’s casting ability modifier + half the caster’s ranks in Spellcraft. See [[Saving Throws]] for more information.
+
+If a spell lingers for multiple turns, the target attempts a new saving throw each additional round if the spell calls for or allows additional saving throws against its effect, unless specified otherwise.
+
+Creatures may always choose to willingly fail a saving throw.
+
+The caster of a spell always knows if a creature succeeded at its saving throw, unless specified otherwise by the spell or the target has an ability that allows it to deceive the caster.
 
 ### Opposed Checks
 
@@ -138,10 +146,10 @@ Spell Resistance is a creature’s ability to avoid being affected by spells. So
 
 Spell resistance is represented as SR 5%, SR 10%; the number representing the creature’s level of spell resistance. Spell resistance similar to the miss chance of concealment requires the attacking creature to roll a d100 (or percentile dice), to determine success. If the value is equal to or lower than the creature’s SR value then the spell immediately fails to affect the creature.
 
-Spell resistance is rolled before a creature would need to make an opposed saving throw against a spell, but after any required attack rolls have occurred to determine if the spell would hit or not. This is because if a spell misses a creature it would not be subject to the spell, while a saving throw is a representation of a creature’s ability to shrug off a spell that has already begun to affect them.
+Spell resistance is rolled before a creature would need to make a saving throw or Dodge against a spell, but after any required attacks have been resolved to determine if the spell would hit or not. This is because if a spell misses a creature it would not be subject to the spell, while a saving throw is a representation of a creature’s ability to shrug off a spell that has already begun to affect them.
 
 In the case of targeted spells this will prevent the spell or any effect related to the spell from occurring. Area of effect spells treat it as if the creature succeeded against any save related to the spell, and negates any initial damage or conditions caused by the spell; but lingering effects such as difficult or hazardous terrain may still affect the creature as normal for damage and saving throws.
 
 Every spell details if it is affected by spell resistance or not as Spell Resistance generally only affects initial detriments, or conjured effects, but some spells simply launch objects, conjure hazards, or perform other mundane effects that don’t allow spell resistance to react against it.
 
-Spell resistance is not an effect a creature normally willingly has available and instead is considered always on; meaning it may occur against both beneficial and detrimental effects regardless of the creature’s will at the time. A creature may spend 3 AP to suppress their spell resistance up to a maximum number of rounds equal to their Psyche modifier (minimum 1), chosen at the time the spell resistance is suppressed.
+Spell resistance is not an effect a creature normally willingly has available and instead is considered always on; meaning it may occur against both beneficial and detrimental effects regardless of the creature’s will at the time. A creature may spend 2 AP to suppress their spell resistance up to a maximum number of rounds equal to their Psyche modifier (minimum 1), chosen at the time the spell resistance is suppressed.

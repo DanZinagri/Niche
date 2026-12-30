@@ -11,7 +11,8 @@ proficiency: Martial
 tags: ['Weapons', 'Melee', 'One-Handed','Martial-Weapon','Shield']
 special: integrated, blocking, strong
 keywords: Shield, Balanced, Wood or Metal
-shield_bonus: 3
+block: 20%
+damage_reduction: DR 2 (physical)
 strength_rating: 2
 additonal_effects: 
 description: “A heavy shield is one of the larger shields, due to the size and weight it is both strapped to the wielder’s arm and requires them to hold onto, resulting in a heavy shield disallowing that hand from being used to hold other items, but also being the most difficult to disarm. (see the integrated weapon feature).”

@@ -6,7 +6,7 @@ weight: 3 lbs
 damage: 1d4
 critical: 19-20 / x2
 type: P or S
-range_increment: 10 ft
+range: 20/40 ft
 category: Light
 proficiency: Exotic
 tags: ['Weapons', 'Melee', 'Light','Exotic-Weapon']

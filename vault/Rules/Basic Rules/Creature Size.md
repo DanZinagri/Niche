@@ -27,13 +27,13 @@ A creature can move through a square occupied by a creature at least two size ca
 
 ### Attacking Larger or Smaller Creatures
 
-Creatures larger or smaller than medium gain a bonus/penalty to AC, Attack rolls, MSB, and saves against maneuvers based on their size category, as seen on the creature size chart. This bonus/penalty applies when attacking and defending from other creatures, but does not apply when doing aid another checks or when attacking an object (such as hitting an AC 5 to hit a specific square).
+Creatures larger or smaller than medium gain a bonus/penalty to Dodge, attacks, MSB, and saves against maneuvers based on their size category, as seen on the creature size chart. This bonus/penalty applies when attacking and defending from other creatures, but does not apply when doing aid another checks or when attacking an object (such as when attacking a specific square).
 
 ### Creature Size chart
 
-All creatures above or below medium receive the following bonuses and penalties based on their size. Bonuses/Penalties to AC and Attack do not apply to MSB or Saves against maneuvers and rather have their own separate bonus/penalty to be applied instead.
+All creatures above or below medium receive the following bonuses and penalties based on their size. Bonuses/Penalties to Dodge and attacks do not apply to MSB or Saves against maneuvers and rather have their own separate bonus/penalty to be applied instead.
 
-|Creature Size|Size Modifier to Attack Rolls and AC|Size Modifier to MSB and Saves vs Maneuvers|Size Modifier to Stealth and Flying|Space|Natural Reach|
+|Creature Size|Size Modifier to Attacks and Dodge|Size Modifier to MSB and Saves vs Maneuvers|Size Modifier to Stealth and Flying|Space|Natural Reach|
 |---|---|---|---|---|---|
 |Fine|+4|-4|+16|1/2 ft.|0|
 |Diminutive|+3|-3|+12|1 ft.|0|

@@ -12,20 +12,20 @@ Below is a list of various weapons available within the Niche system. See the [[
 #### Light Weapons
 
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #Light AND #Simple-Weapon AND #Melee
 Sort Name ascending
 ```
 #### One-Handed
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #One-Handed AND #Simple-Weapon AND #Melee
 Sort Name ascending
 ```
 
 #### Two-Handed
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #Two-Handed AND #Simple-Weapon AND #Melee
 Sort Name ascending
 ```
@@ -33,19 +33,19 @@ Sort Name ascending
 
 #### Light Weapons
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #Light AND #Martial-Weapon AND #Melee
 Sort Name ascending
 ```
 #### One-Handed Weapons
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #One-Handed AND #Martial-Weapon AND #Melee 
 Sort Name ascending
 ```
 #### Two-Handed Weapons
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #Two-Handed AND #Martial-Weapon AND #Melee  
 Sort Name ascending
 ```
@@ -53,19 +53,19 @@ Sort Name ascending
 
 #### Light Weapons
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #Light AND #Exotic-Weapon AND #Melee  
 Sort Name ascending
 ```
 #### One-Handed
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #One-Handed AND #Exotic-Weapon AND #Melee  
 Sort Name ascending
 ```
 #### Two-Handed
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #Two-Handed AND #Exotic-Weapon AND #Melee  
 Sort Name ascending
 ```
@@ -74,21 +74,21 @@ Sort Name ascending
 
 ### Simple
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #Ranged AND #Simple-Weapon
 Sort Name ascending
 ```
 
 ### Martial
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #Ranged AND #Martial-Weapon
 Sort Name ascending
 ```
 
 ### Exotic
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range_increment AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage AS "Dmg", critical AS "Crit", range AS "Range", type AS "Type", special AS "Special", keywords AS "Keywords"
 FROM #Weapons AND #Ranged AND #Exotic-Weapon
 Sort Name ascending
 ```
@@ -97,9 +97,9 @@ Sort Name ascending
 
 | Name                     | Cost  | Description & Effects                                                                                                                                                                                                                                                                                                                                                                                                                                           | Weapon Type | Weight | Keywords              |
 | ------------------------ | ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ------ | --------------------- |
-| Alchemical Cartridge(30) | 10 gp | This advanced form of bullet allows for quick loading of a firearm, reducing the action required to reload it by one step.<br><br>When the wielder rolls a natural 1 on an attack roll with a firearm using an alchemical cartridge they must roll again, if the resulting dice roll is 5 or lower (without modifiers), the weapon has a catastrophic misfire and gains the broken condition; a firearm with the broken condition already is instead destroyed. | Firearm     | 1 lb   | Ammunition            |
-| Blunted Arrows(20)       | 2 gp  | This arrow has been modified to have a blunted tip instead of a sharp arrowhead. Such an arrow changes the damage type of the bow from piercing to bludgeoning when used, and causes the bow to deal nonlethal damage, without the usual penalty. When using such arrows the arrows reduce the range increment of the weapon by 10 feet (minimum 5 feet).                                                                                                       | Bow         | 4 lb.  | Ammunition, Nonlethal |
-| Blunted Bolts (40)       | 2 gp  | This bolt  has been modified to have a blunted tip instead of a sharp arrowhead. Such a bolt changes the damage type of the crossbow from piercing to bludgeoning when used, and causes the crossbow to deal nonlethal damage, without the usual penalty. When using such bolts the bolts reduce the range increment of the weapon by 10 feet (minimum 5 feet).                                                                                                 | Bow         | 4 lb.  | Ammunition, Nonlethal |
+| Alchemical Cartridge(30) | 10 gp | This advanced form of bullet allows for quick loading of a firearm, reducing the action required to reload it by one step.<br><br>When the wielder rolls a 96 or higher on the check to hit with a firearm using an alchemical cartridge they must roll again, if the resulting dice roll is 25 or lower, the weapon has a catastrophic misfire and gains the broken condition; a firearm with the broken condition already is instead destroyed. | Firearm     | 1 lb   | Ammunition            |
+| Blunted Arrows(20)       | 2 gp  | This arrow has been modified to have a blunted tip instead of a sharp arrowhead. Such an arrow changes the damage type of the bow from piercing to bludgeoning when used, and causes the bow to deal nonlethal damage, without the usual penalty. When using such arrows the effective range of the weapon is reduced by 20 feet (minimum 10 feet), and the maximum range by 40 feet (minimum 20 feet).                                                                                                       | Bow         | 4 lb.  | Ammunition, Nonlethal |
+| Blunted Bolts (40)       | 2 gp  | This bolt  has been modified to have a blunted tip instead of a sharp arrowhead. Such a bolt changes the damage type of the crossbow from piercing to bludgeoning when used, and causes the crossbow to deal nonlethal damage, without the usual penalty. When using such bolts the effective range of the weapon is reduced by 20 feet (minimum 10 feet), and the maximum range by 40 feet (minimum 20 feet).                                                                                                 | Bow         | 4 lb.  | Ammunition, Nonlethal |
 | Common Arrows(20)        | 1 gp  | Basic arrows made for a bow.                                                                                                                                                                                                                                                                                                                                                                                                                                    | Bow         | 3 lb.  | Ammunition            |
 | Common Bolts(40)         | 1 gp  | Basic bolts made for a crossbow.                                                                                                                                                                                                                                                                                                                                                                                                                                | Crossbow    | 3 lb.  | Ammunition            |
 | Common Bullets(30)       | 2 gp  | Bullets with gunpowder necessary for the common firearm.                                                                                                                                                                                                                                                                                                                                                                                                        | Firearm     | 0.5 lb | Ammunition            |
@@ -109,33 +109,33 @@ Sort Name ascending
 
 The weapons presented here should be relatively easy to find and purchase in most towns and cities, although GMs might wish to restrict the availability of some of the more expensive and exotic items.
 
-All weapons deal hit point damage. This damage is subtracted from the current hit points of any creature struck by the weapon. When the result of the die roll to make an attack is a natural 20 (that is, the die actually shows a 20), this is known as a critical threat (although some weapons can score a critical threat on a roll of less than 20). If a critical threat is scored, another attack roll is made, using the same modifiers as the original attack roll. If this second attack roll exceeds the target’s AC, the hit becomes a critical hit, dealing additional damage.
+All weapons deal hit point damage. This damage is subtracted from the current hit points of any creature struck by the weapon. Attacks may also score a critical hit, dealing additional damage. See [[Combat Statistics]] for how critical hits are determined.
 
 Weapons are grouped into several interlocking sets of categories. These categories pertain to what training is needed to become proficient in a weapon’s use (simple, martial, or exotic), the weapon’s usefulness either in close combat (melee) or at a distance (ranged, which includes both thrown and projectile weapons), its relative encumbrance (light, one-handed, or two-handed), and its size (Small, Medium, Large, etc...).
 
 ### Simple, Martial, and Exotic Weapons
 
-Most character classes are proficient with all simple weapons. Combat-oriented classes such as barbarians, cavaliers, and fighters are proficient with all simple and all martial weapons. Characters of other classes are proficient with an assortment of simple weapons and possibly some martial or even exotic weapons. All characters are proficient with any natural weapons they gain from their race. A character who uses a weapon with which he is not proficient takes a –2 penalty on attack rolls and provokes an attack of opportunity when attacking with that weapon from the creature they are attacking.
+Most character classes are proficient with all simple weapons. Combat-oriented classes such as barbarians, cavaliers, and fighters are proficient with all simple and all martial weapons. Characters of other classes are proficient with an assortment of simple weapons and possibly some martial or even exotic weapons. All characters are proficient with any natural weapons they gain from their race. A character who uses a weapon with which he is not proficient takes a -10 penalty on attacks and provokes an attack of opportunity when attacking with that weapon from the creature they are attacking.
 
 ### Melee and Ranged Weapons
 
 Melee weapons are used for making melee attacks, though some of them can be thrown as well. Ranged weapons are thrown weapons or projectile weapons that are not effective in melee.
 
-Reach Weapons: A reach weapon is a melee weapon that allows its wielder to strike at targets that aren’t adjacent to him.You may once per round as a free action on your turn change your grip to treat the weapon as if it lacked the reach feature but take a -2 penalty on attack rolls when wielded this way. Most reach weapons double the wielder’s natural reach, meaning that a typical Small or Medium wielder of such a weapon can attack a creature 10 feet away, but not a creature in an adjacent square. A typical Large character wielding a reach weapon of the appropriate size can attack a creature 15 or 20 feet away, but not adjacent creatures or creatures up to 10 feet away.
+Reach Weapons: A reach weapon is a melee weapon that allows its wielder to strike at targets that aren’t adjacent to him. You may once per round as a free action on your turn change your grip to treat the weapon as if it lacked the reach feature but take a -10 penalty on attacks when wielded this way. Most reach weapons double the wielder’s natural reach, meaning that a typical Small or Medium wielder of such a weapon can attack a creature 10 feet away, but not a creature in an adjacent square. A typical Large character wielding a reach weapon of the appropriate size can attack a creature 15 or 20 feet away, but not adjacent creatures or creatures up to 10 feet away.
 
-Double Weapons: A character can fight with both ends of a double weapon as if fighting with two weapons, but he incurs all the normal attack penalties associated with two-weapon combat, just as though the character were wielding a one-handed weapon and a light weapon. The character can also choose to use a double weapon two-handed, attacking with only one end of it. A creature wielding a double weapon in two-hands can’t use it as a double weapon—only one end of the weapon can be used in any given round. A double weapon adds 1.5x their strength modifier to damage with the main hand and 1x strength modifier with off hand attacks when used in two-weapon fighting, unlike normal one-handed weapon attacks.
+Double Weapons: A character can fight with both ends of a double weapon as if fighting with two weapons. Each end of the weapon is treated as a different weapon for the purposes of making an Off-Hand Attack.
 
 Combination Weapons: A character can fight with a combination weapon by alternating between the part of the weapon he is using. This is not considered two-weapon fighting (though two combination weapons may be used to do so), this simply allows a character to freely alternate the attack or weapons provided by the combination weapon (usually ranged and melee) for attacks made by the limb holding it (as such a off-hand weapon cannot be part of the alternating attacks of the main-hand though may still make its own attacks as per the rules for fighting with two weapons).
 
-Thrown Keyword Weapons: When making a thrown weapon attack the wielder applies his Agility to hit, but his Strength modifier to damage dealt by thrown weapons (except for splash weapons). It is possible to throw a weapon that isn’t designed to be thrown (that is, a melee weapon that doesn’t have a numeric entry in the Range column on Table: Weapons), and a character who does so takes a –2 penalty on the attack roll and provokes an attack of opportunity when throwing. Throwing a light or one-handed weapon is a standard action, while throwing a two-handed weapon is a full-round action. Regardless of the type of weapon, such an attack scores a threat only on a natural 20 and deals double damage on a critical hit. Such a weapon has a range increment of 10 feet.
+Thrown Keyword Weapons: When making a thrown weapon attack the wielder uses the Ranged skill to hit, but his Strength modifier to damage dealt by thrown weapons (except for splash weapons). It is possible to throw a weapon that isn’t designed to be thrown (that is, a melee weapon that doesn’t have a numeric entry in the Range column on Table: Weapons), and a character who does so takes a -10 penalty on the attack and provokes an attack of opportunity when throwing. Throwing a light or one-handed weapon uses the Focused Attack action, while throwing a two-handed weapon is a 4 AP action that counts as this turn’s Focused Attack action and Ends Movement. Regardless of the type of weapon, such an attack has a critical threat range of 20 and deals double damage on a critical hit. Such a weapon has an effective range of 20 feet and a maximum range of 40 feet.
 
 Bow Keyword Weapons: Bow weapons require two hands to use. A character gets their Strength bonus on damage rolls with a bow weapon unless it’s a composite shortbow or longbow, increasing the bonus to 1.5x Strength bonus. If the character has a penalty for low Strength, apply it to damage rolls when he uses a bow.
 
-Trigger Keyword Weapons: Most trigger weapons require two hands to fire or reload, but may be fired with one hand at a -2 penalty to the attack roll; some trigger weapons are designed to be one-handed and negate this penalty. A character gets no Strength bonus on damage rolls with a trigger weapon.
+Trigger Keyword Weapons: Most trigger weapons require two hands to fire or reload, but may be fired with one hand at a -10 penalty to the attack; some trigger weapons are designed to be one-handed and negate this penalty. A character gets no Strength bonus on damage rolls with a trigger weapon.
 
-Crossbow & Firearm Keyword Weapons: Crossbow and Firearm weapons ignore half the armor bonus granted by any armor a creature wears (other bonuses such as natural armor, shield, or other bonuses to AC are unaffected by this), when firing within the first range increment. A crossbow or firearm may be stored loaded with ammunition, allowing it to be drawn and fired without requiring an action to load it on draw.
+Crossbow & Firearm Keyword Weapons: Crossbow and Firearm weapons ignore half the Armor Rating granted by any armor a creature wears (other sources such as natural armor, shields, or damage reduction are unaffected by this), when firing within half of their effective range. A crossbow or firearm may be stored loaded with ammunition, allowing it to be drawn and fired without requiring an action to load it on draw.
 
-Ammunition: Projectile weapons use ammunition: arrows (for bows), bolts (for crossbows), or sling bullets (for slings). When using one of these weapons each one requires an action for reloading the specific weapon (as noted in their descriptions), drawing and performing the reload as part of the specific action (A bow would be a free action to both draw and reload, while a heavy crossbow requires a single full-round action to draw and reload the weapon). Reloading a weapon, even a bow as a free action, provokes an attack of opportunity unless specifically noted otherwise. If a weapon allows for reloading as a reaction, the creature must still perform this reload on their own turn.
+Ammunition: Projectile weapons use ammunition: arrows (for bows), bolts (for crossbows), or sling bullets (for slings). When using one of these weapons each one requires an action for reloading the specific weapon (as noted in their descriptions), drawing and performing the reload as part of the specific action (A bow would be a free action to both draw and reload, while a heavy crossbow requires a single 4 AP action to draw and reload the weapon). Reloading a weapon, even a bow as a free action, provokes an attack of opportunity unless specifically noted otherwise. If a weapon allows for reloading as a reaction, the creature must still perform this reload on their own turn.
 
 ### Light, One-Handed, and Two-Handed Melee Weapons
 
@@ -155,13 +155,13 @@ Weapons are usually listed for a creature of medium size for size, weight, and c
 
 A weapon’s size category isn’t the same as its size as an object. Instead, a weapon’s size category is keyed to the size of the intended wielder. In general, a light weapon is an object two size categories smaller than the wielder, a one-handed weapon is an object one size category smaller than the wielder, and a two-handed weapon is an object of the same size category as the wielder. Having additional hands/limbs does not allow a character to wield a two-handed weapon a size category above them. This is important as some abilities may refer to object size when interacting with such objects, while most interactions a character has with a weapon are dependent upon its size category for creatures.
 
-Inappropriately Sized Weapons: A creature is usually at a disadvantage using a weapon that is not sized for them, be it big or small. A stacking -2 penalty applies to attack rolls for each size category difference between the creature and the size the weapon was intended for. This penalty stacks with the standard nonproficiency penalty as well.
+Inappropriately Sized Weapons: A creature is usually at a disadvantage using a weapon that is not sized for them, be it big or small. A stacking -10 penalty applies to attacks for each size category difference between the creature and the size the weapon was intended for. This penalty stacks with the standard nonproficiency penalty as well.
 
-The category of light, one-handed, and two-handed is altered by one step for each size category of difference between the wielder and the size the weapon was designed for. For example a small creature may treat a medium light weapon as a one-handed weapon and a one-handed weapon as a two-handed weapon, but would be incapable of wielding a two-handed weapon sized for a medium creature. Some feats such as Giant’s Grip may allow a creature to bypass this limitation, though usually at the cost of additional penalty to attack rolls.
+The category of light, one-handed, and two-handed is altered by one step for each size category of difference between the wielder and the size the weapon was designed for. For example a small creature may treat a medium light weapon as a one-handed weapon and a one-handed weapon as a two-handed weapon, but would be incapable of wielding a two-handed weapon sized for a medium creature. Some feats such as Giant’s Grip may allow a creature to bypass this limitation, though usually at the cost of additional penalty to attacks.
 
 ### Improvised Weapons
 
-Many objects are not designed for use as a weapon, but may be used in combat. A creature that uses such a weapon in combat is considered to not be proficient, taking a -2 penalty on attack rolls, and provoking when making attacks with the object. To determine size category and appropriate damage when using an improvised weapon, compare its object size and damage potential to to find a reasonable match. An improvised weapon scores a threat on a natural roll of 20 and deals x2 damage on a critical hit. An improvised thrown weapon has a range increment of 10 feet.  The following table is the rough damage an improvised weapon should have. A GM may determine a weapon to have higher damage, or even special abilities depending on the object used. In addition the weapon may receive the Hammer or Blade keyword depending on the type of damage it deals (Hammer usually does bludgeoning and Blade can be Piercing or Slashing).
+Many objects are not designed for use as a weapon, but may be used in combat. A creature that uses such a weapon in combat is considered to not be proficient, taking a -10 penalty on attacks, and provoking when making attacks with the object. To determine size category and appropriate damage when using an improvised weapon, compare its object size and damage potential to to find a reasonable match. An improvised weapon has a critical threat range of 20 and deals x2 damage on a critical hit. An improvised thrown weapon has an effective range of 20 feet and a maximum range of 40 feet.  The following table is the rough damage an improvised weapon should have. A GM may determine a weapon to have higher damage, or even special abilities depending on the object used. In addition the weapon may receive the Hammer or Blade keyword depending on the type of damage it deals (Hammer usually does bludgeoning and Blade can be Piercing or Slashing).
 
 Some feats and class features may improved improvised weapons as well as reduce the penalties for using such awkward objects.
 
@@ -215,7 +215,7 @@ Extra damage over and above a weapon’s normal damage is not multiplied when yo
 
 19–20 / ×3: The weapon scores a critical on a natural roll of 19 or 20 (instead of just 20) and deals triple damage on a critical hit.
 
-Range: Any attack at more than this distance is penalized for range. Beyond this range, the attack takes a cumulative –2 penalty for each full range increment (or fraction thereof) of distance to the target. For example, a dagger (with a range of 10 feet) thrown at a target that is 25 feet away would incur a –4 penalty. A thrown weapon has a maximum range of five range increments. A projectile weapon can shoot to 10 range increments.
+Range: Ranged weapons list two distances, their effective range followed by their maximum range. An attack up to the effective range uses the full chance to hit, while an attack beyond it halves the chance to hit. A weapon cannot attack a target beyond its maximum range. For example, a dagger (20/40 ft) thrown at a target that is 25 feet away would halve its chance to hit.
 
 Weight: This column gives the weight of a Medium version of the weapon. Halve this number for Small weapons and double it for Large weapons. Some weapons have a special weight. See the weapon’s description for details.
 
@@ -236,12 +236,12 @@ A weapon or attack that deals 2d4 should be treated as a weapon dealing 1d8 for 
 |   |   |
 |---|---|
 |Name|Effect|
-|Attached|The weapon is attached to the wielder’s arm in some way and gains a +2 against disarm attempts. The wielder can not wield weapons but may carry items in the hand in which this weapon is attached, and she takes a –2 penalty on all precision-based tasks involving that hand (such as opening locks). An attached weapon does not interfere with spellcasting in that hand, though it raises the DC of all concentration checks by 2. It requires a 3 AP action to equip or remove an attached weapon; this may be reduced to a 1 AP action with quick draw.|
+|Attached|The weapon is attached to the wielder’s arm in some way and gains a +2 against disarm attempts. The wielder can not wield weapons but may carry items in the hand in which this weapon is attached, and she takes a –2 penalty on all precision-based tasks involving that hand (such as opening locks). An attached weapon does not interfere with spellcasting in that hand, though it raises the DC of all concentration checks by 2. It requires a 2 AP action to equip or remove an attached weapon; this may be reduced to a 1 AP action with quick draw.|
 |Concealed|You gain a +2 bonus on sleight of hand checks to conceal this weapon.|
-|Concussive|You add additional damage equal to half your base attack bonus (minimum 1) to attacks made with the weapon to deal nonlethal damage.|
+|Concussive|You add additional damage equal to a quarter of your ranks in Melee (minimum 1) to attacks made with the weapon to deal nonlethal damage.|
 |Compact|A trigger or thrown projectile weapon with this feature can be fired (but not reloaded) with a single hand at no penalty.|
 |Counterbalance|A counterbalance weapon grants the wielder a +2 against trip attempts, either when performing a save or using acrobatics to avoid the trip; this effect does not stack for having multiple weapons with the same feature.|
-|Blocking|When you use this weapon to fight defensively or use the total defense action, you gain a +1 shield bonus to AC or increase your existing shield bonus by 1.|
+|Blocking|When you use this weapon to fight defensively, you gain an additional +5 bonus to all defenses.|
 |Brace|If you are not flat footed, while wielding a brace weapon you may spend an reaction to make a melee attack against a creature who is attempting to charge you. You may only use this reaction once against the creature charging you per charge they perform.|
 |Deadly|Deadly weapons deal an additional +2 damage on a critical hit. This damage is not multiplied by the critical multiplier of the weapon and is instead added after.|
 |Disarm|When you use a disarm weapon, you get a +2 bonus on disarm attempts with that weapon.|
@@ -250,13 +250,13 @@ A weapon or attack that deals 2d4 should be treated as a weapon dealing 1d8 for 
 |Combination|You can use a combination weapon to change between the different weapons on that combination weapon (such as a gun and a sword allowing you to make both melee and ranged attacks with that limb, decided with each attack you make).|
 |Ease of Grip|The weapon can be wielded as a two-handed martial weapon. Only one-handed exotic weapons can have this quality. If the weapon has the finesse feature or the short grip feature it loses both of these properties when wielded this way.|
 |Finesse|The weapon can be used with Weapon Finesse as if it were a light weapon.|
-|Folding|You may fold the weapon gaining a +4 bonus on sleight of hand checks to conceal the weapon when folded. It may be folded as a move action and released as a free action. A weapon is treated as a category smaller for the purposes of concealing it (two handed becomes one handed, and one handed is considered light).|
+|Folding|You may fold the weapon gaining a +4 bonus on sleight of hand checks to conceal the weapon when folded. It may be folded as a 1 AP action and released as a free action. A weapon is treated as a category smaller for the purposes of concealing it (two handed becomes one handed, and one handed is considered light).|
 |Grapple|You may use this weapon to perform grapple attempts, adding any bonuses to hit for that weapon to your grapple combat maneuver check. This does not allow a grapple check to be made in place of a melee attack.|
-|Integrated|The creature gains a +15 to saves against disarm attempts with the specific weapon, but is unable to carry or wield other weapons nor can they perform other tasks using that hand. It requires a 4 AP action to equip or remove an integrated weapon; this may be reduced by 1 AP with quick draw.|
+|Integrated|The creature gains a +15 to saves against disarm attempts with the specific weapon, but is unable to carry or wield other weapons nor can they perform other tasks using that hand. It requires a 3 AP action to equip or remove an integrated weapon; this may be reduced by 1 AP with quick draw.|
 |Lightweight|A weapon with this feature is treated as a light weapon for the purposes of two-weapon fighting.|
-|Nonlethal|These weapons may deal nonlethal damage without the normal penalty to attack rolls.|
+|Nonlethal|These weapons may deal nonlethal damage without the normal penalty to the attack.|
 |Pushing|A weapon with this feature may be used in reposition combat maneuvers.|
-|Reach|You use a reach weapon to strike opponents 10 feet away (if medium), but you can’t use it against an adjacent foe. You may, as a 1 AP action on your turn, change your grip to treat the weapon as if it lacked the reach feature but take a -2 penalty on attack rolls when wielded this way. If not medium reach is treated as doubling the character’s natural reach with the weapon with all other adjustments to reach being applied after the reach feature. For creatures larger than medium the area adjacent they cannot attack also doubles, but for sizes below small they cannot attack creatures who occupy the same square as them. If a creature has a natural reach of 0, a reach weapon improves this to a reach of 5 allowing them to attack adjacent squares.|
+|Reach|You use a reach weapon to strike opponents 10 feet away (if medium), but you can’t use it against an adjacent foe. You may, as a 1 AP action on your turn, change your grip to treat the weapon as if it lacked the reach feature but take a -10 penalty on attacks when wielded this way. If not medium reach is treated as doubling the character’s natural reach with the weapon with all other adjustments to reach being applied after the reach feature. For creatures larger than medium the area adjacent they cannot attack also doubles, but for sizes below small they cannot attack creatures who occupy the same square as them. If a creature has a natural reach of 0, a reach weapon improves this to a reach of 5 allowing them to attack adjacent squares.|
 |Serrated|Your weapon is designed in some way to cause more vicious wounds upon a creature. Creatures hit with a serrated weapon take 2 bleed; the weapon deals an additional +1 bleed per size category above medium.|
 |Short Grip|You cannot wield this weapon in two hands.|
 |Sunder|When you use a sunder weapon, you get a +2 bonus to MSB on sunder attempts.|
@@ -287,7 +287,7 @@ You must choose which keyword that belongs to the weapon to determine the group 
 |Trigger|Crossbows and Firearms fall into this category. While likely closer to a bow the firing style and longer reloads of crossbows make them share combat-wise a style closer to a firearm. Most ranged weapons with a reload speed above a free action are likely trigger weapons.|
 |Firearm|Firearms are a unique creation, they are always projectile and trigger weapons, and should almost always be exotic weapons due to their extra features, power, and rarity.|
 |Polearm|Any weapon with the reach property (except in special circumstances) has the polearm keyword. A weapon with the polearm category generally can still fall into other categories such as heavy blade, spear, and axe. (example a glaive is a heavy blade and polearm)|
-|Throwing|Melee weapons with a range increment gain the throwing tag. A weapon can be part of multiple keywords even if it's part of a throwing group. (example a dagger is light blade and thrown)<br><br>Some throwing weapons are ranged only and cannot be used as melee weapons.|
+|Throwing|Melee weapons with a listed range gain the throwing tag. A weapon can be part of multiple keywords even if it's part of a throwing group. (example a dagger is light blade and thrown)<br><br>Some throwing weapons are ranged only and cannot be used as melee weapons.|
 |Performance|These weapons have a flashy design or an integrated feature that allows them to be used as a tool to make a specific Perform check. The tool portion may be separately improved to masterwork or enchanted with an enhancement bonus.|
 |Projectile|A tag thrown onto ranged weapons to indicate they utilize ammunition. This is usually universally applied to Bow and Trigger weapons, but when applied to Thrown this indicates it uses ammunition to throw rather than throwing the weapon itself.|
 |Monastic|Weapons designed for a monk. This can include almost any weapon, though generally for Unarmed weapons or eastern themed weapons.|

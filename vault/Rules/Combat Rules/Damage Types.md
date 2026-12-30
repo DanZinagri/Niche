@@ -49,7 +49,7 @@ Untyped Damage is a special type of damage that may sometimes occur. This damage
 The following damage types are types that can be made separately or in addition to the existing type. For example a longsword that deals additional precision damage or has its damage converted to precision damage still deals slashing damage for the purposes of determining this damage's interaction with DR or other effects.
 ### Precision Damage
 
-Precision damage is a special type of damage that functions like normal damage with a few additional details. Firstly precision damage done by a creature cannot be redirected to armor through the basic armor redirection and armor sacrifice abilities. Additionally creatures immune to critical hits are immune to precision damage.
+Precision damage is a special type of damage that functions like normal damage with a few additional details. Firstly precision damage done by a creature is not reduced by the target’s Armor Rating. Additionally creatures immune to critical hits are immune to precision damage.
 
 ### Nonlethal Damage
 
@@ -61,7 +61,7 @@ Nonlethal damage may be caused by attacks, environmental effects such as heat, o
 
 ##### Nonlethal Damage with a Weapon that Deals Lethal Damage
 
-Unless stated otherwise, any melee or thrown weapon may be used to deal nonlethal damage, but if it lacks the nonlethal weapon property you take a -4 penalty on your attack roll to do so.
+Unless stated otherwise, any melee or thrown weapon may be used to deal nonlethal damage, but if it lacks the nonlethal weapon property you take a -20 penalty on your attack to do so.
 
 ##### Nonlethal, Temporary Hit Points and Damage Reduction
 

@@ -1,6 +1,7 @@
 ---
 cost: 1 gp
-armor_bonus: 1
+armor_rating: 1
+damage_reduction: "-"
 strength_rating: 0
 weight: 1 lb
 special: Impact Absorbing, Natural

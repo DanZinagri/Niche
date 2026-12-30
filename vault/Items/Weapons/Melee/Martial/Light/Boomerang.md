@@ -5,7 +5,7 @@ weight: 2lb
 damage: 1d3
 critical: 20/x2
 type: B
-range_increment: 30 ft.
+range: 60/120 ft
 category: Light
 proficiency: Martial
 special: Nonlethal, Concussive

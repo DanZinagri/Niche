@@ -14,7 +14,7 @@ So you wish to dive into the world of the Niche tabletop RPG and as a player you
 7. Determine Starting Hit Points
 8. Choose Equipment
 9. Determine Saving Throws
-10. Determine Initiative, AC, and Attack Values
+10. Determine Initiative, Defenses, and Combat Skills
 11. Description and Personality
 
 ## Character Sheet:
@@ -168,7 +168,7 @@ From here a character adds the appropriate ability modifier. Saving throws each 
 
 Physical saves use Strength or Agility, Mental use Intelligence or Focus, and Resilience use Constitution or Psyche. This of course may be different based on certain major perk changes; and even some minor perks granting bonuses situationally.
 
-## Determine Initiative, AC, and Attack Values:
+## Determine Initiative, Defenses, and Combat Skills:
 
 All of these numbers are determined by the decisions made in previous steps, usually determined by your class choice, equipment choices, and ability scores. Consult the Combat Rules page for a more detailed breakdown of how to determine these values.
 

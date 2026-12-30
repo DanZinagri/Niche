@@ -1,6 +1,7 @@
 ---
 cost: 200 gp
-armor_bonus: 6
+armor_rating: 3
+damage_reduction: DR 1 (physical)
 strength_rating: 4
 weight: 25 lb
 special: Vital-Guard, Weather Ready(Hot), Metal

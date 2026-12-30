@@ -1,6 +1,7 @@
 ---
 cost: 1500 gp
-armor_bonus: 10
+armor_rating: 5
+damage_reduction: DR 2 (physical)
 strength_rating: 6
 weight: 50 lb
 special: Double-Plated, Metal

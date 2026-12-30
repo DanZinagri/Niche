@@ -6,7 +6,7 @@ weight: 5 lb
 damage: 1d8 / 1d4
 critical: 20 / x3 / 19-20 x2
 type: B / P
-range_increment: 50 ft
+range: 100/200 ft
 category: 
 capacity: 1
 tags: ['Weapons', 'Ranged', 'Exotic-Weapon']

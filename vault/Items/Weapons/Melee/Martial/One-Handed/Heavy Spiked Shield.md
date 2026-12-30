@@ -12,7 +12,8 @@ proficiency: Martial
 tags: ['Weapons', 'Melee', 'One-Handed','Martial-Weapon', 'Shield']
 special: integrated, blocking, strong
 keywords: Shield, Balanced, Metal
-shield_bonus: 3
+block: 20%
+damage_reduction: DR 2 (physical)
 strength_rating: 2
 additonal_effects: 
 description: “Similar to a heavy shield, this weapon deals piercing damage instead of bludgeoning damage when used to make a shield bash.”
