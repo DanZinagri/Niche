@@ -6,6 +6,6 @@ share:
 tags:
   - Feat
 feat_type: Combat
-benefit: While under the benefit of the Strike True feat, increase the range increment of a wielded weapon by 5 feet + 5 feet per 10 Base Attack Bonus.
+benefit: While under the benefit of the Strike True feat, increase the range increment of a wielded weapon by 5 feet + 5 feet per 20 ranks in Ranged.
 special:
 ---

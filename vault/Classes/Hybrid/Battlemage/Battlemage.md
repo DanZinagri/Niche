@@ -6,7 +6,6 @@ tags:
 PageType: Class
 HitDie: d12
 Type: Hybrid
-BAB: 1
 BCB: 0.5
 title: Battlemage
 ---
@@ -82,7 +81,7 @@ For a complete listing of elemental stances, see [[List of Elemental Stances]]
 At 2nd level, and at every 4 levels thereafter, a battlemage gains a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as Martial feats or Magic feats. The Battlemage may also choose feats from those listed as combat feats, but is limited to one combat feat for every 4 battlemage levels he possesses for the number of combat feats he may select with this class feature.
 ## Elemental Blending (Su)
 
-At 3rd level, when a battlemage changes stances he retains the benefits and abilities of the stance he just left for 1 round. In addition each time the battlemage enters a new stance without repeating a stance in sequence he gains a cumulative +1 morale bonus to all attack and damage rolls. This bonus is reset to +0 when he enters a stance he has already entered in the sequence or does not enter a new stance for 2 rounds.
+At 3rd level, when a battlemage changes stances he retains the benefits and abilities of the stance he just left for 1 round. In addition each time the battlemage enters a new stance without repeating a stance in sequence he gains a cumulative +5 morale bonus to attacks and +1 morale bonus to damage rolls. This bonus is reset to +0 when he enters a stance he has already entered in the sequence or does not enter a new stance for 2 rounds.
 
 For example if a battlemage has 3 stances he may start with Roaring Flames stance, then change to Rushing Winds stance gaining the +1 morale bonus; then switching to Umbral Stance would improve this bonus to +2. If the battlemage then entered Roaring Flames stance the bonus would reset to +0 and he would begin accruing the bonus again upon entering Rushing Winds or Umbral stance.
 ## Stance Spell (Su)

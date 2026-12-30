@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Base Attack Bonus +4
+prerequisite: 8 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

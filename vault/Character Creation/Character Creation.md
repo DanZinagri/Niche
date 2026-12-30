@@ -41,7 +41,7 @@ The baseline of a character is their ability scores. They outline the strengths 
 
 |   |
 |---|
-|Authors Note: In other systems a 20 point buy is usually said to be high fantasy, but for most campaigns this ends up being the better numbers. This is due to multi-ability-dependent classes having troubles at lower values; while single-stat-focused classes can thrive in the lower points. This number can allow those multi-stat-depdenant characters to be more functional especially at lower levels, while due to the nature of point buy the single-stat characters will gain much less from the jump in points. Usually as most characters tend to focus their offensive stats first (either for casting or attack rolls), a raise in point-buy usually means durability and skill versatility but rarely any direct damage or power increase.<br><br>As such this is why niche recommends a 20 point buy for most games, as this is what the system is more balanced around.|
+|Authors Note: In other systems a 20 point buy is usually said to be high fantasy, but for most campaigns this ends up being the better numbers. This is due to multi-ability-dependent classes having troubles at lower values; while single-stat-focused classes can thrive in the lower points. This number can allow those multi-stat-depdenant characters to be more functional especially at lower levels, while due to the nature of point buy the single-stat characters will gain much less from the jump in points. Usually as most characters tend to focus their offensive stats first (either for casting or attacks), a raise in point-buy usually means durability and skill versatility but rarely any direct damage or power increase.<br><br>As such this is why niche recommends a 20 point buy for most games, as this is what the system is more balanced around.|
 
 |Score|Total Points|
 |---|---|
@@ -126,19 +126,16 @@ Once you’ve selected your class you will need to note down any class features 
 
 Now that you’ve selected a class you are given your skill ranks per level. This is usually either 2+intelligence modifier or 4+intelligence modifier. If your modifier would be a negative you still will at minimum gain 1 skill rank per level. A single skill cannot have more skill ranks in it than your character’s level, as such even if a character had 8 skill ranks to allocate, they would need to allocate those ranks among 8 skills at level 1 as each cannot go above 1. Once a skill has a rank in it, it is considered a trained skill, granting the character a +2 bonus to the related skill. In addition note your class’s features as some classes may grant additional skill ranks in a specific skill, usually this skill is thematic or vital to the operation of the class.
 
-## Choose Major Perks, Minor Perks, and Feats:
+## Choose Feats:
 
 1st level for a character involves many choices and some of the most important ones happen at this step. While a class will determine your advancement, most classes are open enough in their way to be played that you can still make important decisions at this point that will change how you play it versus another.
 
-**Major Perks**: You gain a single major perk, this usually involves a major stat replacement for a core function of a character or may add a stat in a place where it usually would not be. For example a character could select Force of Personality to use their Psyche modifier in place of Focus for Mental saves. The character would still want some Focus for their reactions per round or any Focus based skill checks, but this major use of Focus would be lost and granted to Psyche instead. Alternatively a character could choose Insightful dodge granting themselves their Wisdom bonus to their AC while unarmored; this would be a major character decision to be a character who relies on their ability to avoid incoming attacks rather than absorbing damage through their armor.
-
-**Minor Perks**: You gain 2 minor perks as part of character creation. These usually are more limited, but likely still important replacements that range from allowing a character to use a different stat than normal for certain skills, to the weapon finesse perk allowing a character to use certain weapon types with their dexterity modifier to hit rather than strength, usually allowing that character to focus more heavily into their dexterity.
-
-**Feats**: A character gains 3 feats at their first level, in addition to any feats their class may also grant them. Sometimes a character’s race or even major perk may grant the character an additional feat slot, but bare minimum a character selects the following:
+**Feats**: A character gains 5 feats at their first level, in addition to any feats their class may also grant them. Sometimes a character’s race may grant the character an additional feat slot, but bare minimum a character selects the following:
 
 - **Skill Feat**: A skill feat is a category of feat that grants a character additional prowess and versatility in a skill. At first level a character must select a single skill feat, and usually this choice would be in a skill that is important to your character’s function; such as for example stealth for a rogue, or concentration for a caster. Many skill feats also grant additional bonuses based on how many ranks a character has in a skill, granting additional bonuses as they level.
 - **Racial Feat**: A racial feat is a feat that only your race or lineage may take. These usually represent a focus on a physical trait or cultural training you may have that would be beneficial to your progression. Additionally a character may choose mixed heritage or mixed blood race feats; these feats must be selected at first level, and cost a feat, but grant a character access to additional options in their feats as they level, and allow for unique combinations such as a Human-Elf hybrid, or simply a hybrid between Wood elf and High Elf.
 - **Any Feat**: This slot may be taken up by any feat of the character’s choice that they qualify for, general, martial, combat, race, skll, and so on. This is usually an important feat slot as it can help a character progress in many different ways and grants a lot of flexibility.
+- **Two Bonus Feats**: These may also be any feat the character qualifies for. This is a good place to choose a feat that lets a character use a different ability score than normal. For example, Weapon Finesse allows a character to use Agility in place of Strength for the Melee skill with certain weapons, and Force of Personality uses Psyche in place of Focus for Mental saves. One of these feats may be given up to take [[Drawbacks/Drawbacks|drawbacks]].
 
 ## Determine Starting Hit Points:
 
@@ -158,7 +155,7 @@ All character start with 100 gp and, each character begins play with a single ba
 
 ## Determining Saving Throws:
 
-Saving throws are determined by two skills. [[Mental]] uses Focus and [[Resilience]] uses Endurance, though certain perks allow a different ability score to be used.
+Saving throws are determined by two skills. [[Mental]] uses Focus and [[Resilience]] uses Endurance, though certain feats allow a different ability score to be used.
 
 At each level, including 1st, a character gains 1 free rank in either Mental or Resilience. They may also spend mental skill ranks on Mental, and physical skill ranks on Resilience. This is up to personal choice and a character’s confidence in their saving throws based on their stats. See [[Saving Throws]] for how a save is made.
 

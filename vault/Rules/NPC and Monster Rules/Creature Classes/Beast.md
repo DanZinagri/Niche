@@ -3,7 +3,6 @@ tags: ['CreatureClass', 'Beast']
 PageType: 'Class'
 HitDie: 'd10'
 Type: 'Creature'
-BAB: 0.75
 share: true
 title: Beast
 ---
@@ -91,7 +90,7 @@ At 1st level, and every 2 levels thereafter the beast gains one of the following
 - Powerful Jaws(requires Bite): The beast’s natural weapon damage for their bite improves by 1 step. In addition their bite natural weapon gains the Grab feat as a bonus feat, even if they would not meet the prerequisites.
 - Bear Hug(requires Claws): The beast’s natural weapon damage for their claws improves by 1 step. In addition their claw natural weapons gain the Grab feat as a bonus feat, even if they would not meet the prerequisites. In addition the creature may choose to use both of their claws in a grapple gaining a +2 bonus to CMB/CMD to maintain a grapple.
 - Animalistic Maneuvers: The beast gains the Reckless Maneuvers feat as a bonus feat.
-- True Bull Rush: The beast gains Forceful Bull rush as a bonus feat. In addition the creature may use their Hit Dice in place of their BAB for determining the bonuses from this feat.
+- True Bull Rush: The beast gains Forceful Bull rush as a bonus feat. In addition the creature may treat their ranks in Melee as equal to twice their Hit Dice for determining the bonuses from this feat.
 - Tracker: The beast gains the scent ability.
 - Giant(Requires Beast 3): If taken by a creature below medium size, this adjusts their size to medium. If taken by a creature at medium or above, their size is increased by one step. This may be taken twice to a maximum of Large.
 
@@ -109,7 +108,7 @@ At 3rd level, the beast selects a single type of terrain that they naturally occ
 
 ### Cornered Animal (Ex)
 
-At 4th level, once per day when the beast is reduced to an amount equal to or fewer than a quarter of their maximum hit points, the beast may spend an reaction to gain 2 temporary hit points per level of Beast it possesses, and it gains a +3 Class bonus to AC, Attack rolls, and damage rolls; in addition once per round it may roll twice and take the better result on one attack rolls it makes. This effect lasts for 1d4+2 rounds, after this duration has elapsed the beast becomes exhausted for 1 hour thereafter.
+At 4th level, once per day when the beast is reduced to an amount equal to or fewer than a quarter of their maximum hit points, the beast may spend an reaction to gain 2 temporary hit points per level of Beast it possesses, and it gains a +15 Class bonus to all defenses and attacks, and a +3 Class bonus to damage rolls; in addition once per round it may roll twice and take the better result on one attack it makes. This effect lasts for 1d4+2 rounds, after this duration has elapsed the beast becomes exhausted for 1 hour thereafter.
 
 At 5th level, the beast may use this an additional time per day; if the beast’s current duration is about to expire they may choose to use their second use per day to extend the duration of this effect by an additional 1d4+2 rounds instead of becomes exhausted; but choosing to do so causes the beast to be exhausted for a number of hours equal to the number of rounds they used this ability.
 

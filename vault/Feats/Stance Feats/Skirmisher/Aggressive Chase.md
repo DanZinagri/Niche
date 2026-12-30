@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Skirmisher Stance, No Escape, Base Attack Bonus +4
+prerequisite: Skirmisher Stance, No Escape, 8 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

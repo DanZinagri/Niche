@@ -4,5 +4,5 @@ tags:
   - Barbarian
 share: false
 Prerequisite: 
-Description: The barbarian may ignore the penalties to attack rolls for wielding a weapon with the broken condition. In addition he treats any weapon with the broken condition as having the serrated weapon property.
+Description: The barbarian may ignore the penalties to attacks for wielding a weapon with the broken condition. In addition he treats any weapon with the broken condition as having the serrated weapon property.
 ---

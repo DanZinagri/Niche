@@ -5,7 +5,6 @@ tags:
 PageType: Class
 HitDie: d12
 Type: Martial
-BAB: 1
 share: true
 title: Barbarian
 ---
@@ -44,13 +43,13 @@ If this is the character’s first level in a martial class, the barbarian gains
 
 A barbarian can call upon inner reserves of strength and ferocity, granting him additional combat prowess. Starting at 1st level, a barbarian can spend 1 point of stamina to rage for 1 minute. A barbarian can enter rage as a free action.
 
-While in rage, a barbarian gains a +1 bonus to his Attack, MSB, and Damage rolls. In addition, he takes a –2 penalty to Armor Class. In addition at the beginning of each turn the Barbarian gains 2 temporary hit points plus an additional temporary hit point per two levels of barbarian he possesses; these temporary hit points last for 1 round or until the barbarian’s rage ends. While in rage, a barbarian cannot use any Psyche, Focus, or Intelligence based skills (except Acrobatics, Intimidate, and Ride) or any ability that requires patience or concentration (such as taking a 10 or 20, or casting a spell).
+While in rage, a barbarian gains a +5 bonus to his attacks and a +1 bonus to his MSB and damage rolls. In addition, he takes a -10 penalty to all defenses. In addition at the beginning of each turn the Barbarian gains 2 temporary hit points plus an additional temporary hit point per two levels of barbarian he possesses; these temporary hit points last for 1 round or until the barbarian’s rage ends. While in rage, a barbarian cannot use any Psyche, Focus, or Intelligence based skills (except Acrobatics, Intimidate, and Ride) or any ability that requires patience or concentration (such as taking a 10 or 20, or casting a spell).
 
 A barbarian can end his rage as a free action and is fatigued after raging for a number of rounds equal to 2 times the number of rounds spent in the rage. A barbarian cannot enter a new rage while fatigued or exhausted but can otherwise enter rage multiple times during a single encounter or combat. If a barbarian falls unconscious, his rage immediately ends.
 
 At 3rd level the barbarian may spend an additional stamina when his rage is about to end, to instead allow it to continue for an additional minute. The barbarian may do this once per rage plus an additional time for every 6 levels after 3rd. These continued rounds of rage stack with the original for the purposes of determining how long the barbarian would be fatigued at the end of this rage. Allowing the rage to continue does not refill the barbarian’s fury pool, and must still be refilled as normal.
 
-At 5th level and every 5 levels thereafter the barbarian’s bonus to attack and damage increases by an additional 1 while raging. Starting at 10th level, a barbarian no longer becomes fatigued at the end of his rage.
+At 5th level and every 5 levels thereafter the barbarian’s bonus to attacks increases by an additional 5, and his bonus to MSB and damage by an additional 1, while raging. Starting at 10th level, a barbarian no longer becomes fatigued at the end of his rage.
 
 ## Barbaric Vitality
 
@@ -93,7 +92,7 @@ At 8th level, the barbarian may enter a rage even if fatigued, and is immune to 
 
 At 9th level, the barbarian learns to channel their rage in a more controlled way. When entering rage the barbarian can still use Intelligence, Focus, and Psyche based skills. 
 
-In addition, once per day the Barbarian may apply the attack bonus granted by his Range to a single Intelligence, Focus, or Psyche skill check made while in a rage.
+In addition, once per day the Barbarian may apply the MSB bonus granted by his Rage to a single Intelligence, Focus, or Psyche skill check made while in a rage.
 ## Unstoppable
 
 At 10th level, the barbarian becomes more of an unstoppable force. The barbarian gains DR 2/-; if the barbarian already possesses DR or energy resistance from their race or a barbarian class feature, instead increase it by 1. While raging the barbarian gains a +2 bonus to saves against maneuvers and ignores the effects of difficult terrain when attempting to charge or run.

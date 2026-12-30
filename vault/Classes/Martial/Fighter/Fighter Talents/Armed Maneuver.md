@@ -2,7 +2,7 @@
 share: false
 prerequisite: Fighter 9th, Weapon Training
 tags: ['Fighter-Talents', 'Fighter']
-description: The fighter choses reposition, grapple or dirty trick. The fighter may use his weapon with the chosen combat maneuver as long as it has a keyword chosen from his Weapon Training class feature. When using a weapon this way the fighter adds any enhancement or other bonuses to hit he would have with attacks on that weapon to his CMB for his chosen maneuver.
+description: The fighter choses reposition, grapple or dirty trick. The fighter may use his weapon with the chosen combat maneuver as long as it has a keyword chosen from his Weapon Training class feature. When using a weapon this way the fighter adds the enhancement bonus and Weapon Training bonus of that weapon to his MSB for his chosen maneuver.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

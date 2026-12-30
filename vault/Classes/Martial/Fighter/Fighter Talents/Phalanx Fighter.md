@@ -2,7 +2,7 @@
 share: false
 prerequisite: Phalanx Brace feat, Exotic Weapon Proficiency(Tower Shield)
 tags: ['Fighter-Talents', 'Fighter']
-description: When wielding a tower shield and a weapon with the polearm or spear keyword you do not take the -2 penalty to attack rolls from the Phalanx Brace feat.
+description: When wielding a tower shield and a weapon with the polearm or spear keyword you do not take the penalty to attacks from the Phalanx Brace feat.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

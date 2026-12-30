@@ -3,7 +3,7 @@ share: false
 stance: Reckless Stance
 tags: ['Battlemage','Elemental-Stances']
 affinity: Air (Essence) Affinity
-description: At 3rd level while in lightning strikes stance, when making a focused attack action, the battlemage may choose to take a -2 penalty on all attack rolls until the start of his next turn to make a single bonus attack.<br><br>At 8th level while in lightning strikes stance, the battlemage treats any dodge bonuses a creature possesses to AC a 2 lower. For every 6 levels after 8th the battlemage possesses he may treat the creature's dodge bonus an additional 1 lower.
+description: At 3rd level while in lightning strikes stance, when making a focused attack action, the battlemage may choose to take a -10 penalty on all attacks until the start of his next turn to make a single bonus attack.<br><br>At 8th level while in lightning strikes stance, the battlemage treats any dodge bonuses a creature possesses as 10 lower. For every 6 levels after 8th the battlemage possesses he may treat the creature's dodge bonuses as an additional 5 lower.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

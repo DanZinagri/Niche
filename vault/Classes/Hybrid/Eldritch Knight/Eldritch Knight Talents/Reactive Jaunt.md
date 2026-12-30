@@ -4,7 +4,7 @@ prerequisite: Eldritch Jaunt, Eldritch Knight 3rd
 tags:
   - Eldritch-Knight
   - Eldritch-Knight-Talents
-description: The Eldritch Knight may increase the Mystic Pool cost by 1 to use her Eldritch Jaunt as a reaction when a creature makes an attack roll against them, teleporting to a space adjacent to the attacking creature, only if the attacking creature would be within range of their Eldritch Jaunt. The Eldritch Knight gains a dodge bonus equal to her CAM against the triggering attack.
+description: The Eldritch Knight may increase the Mystic Pool cost by 1 to use her Eldritch Jaunt as a reaction when a creature makes an attack against them, teleporting to a space adjacent to the attacking creature, only if the attacking creature would be within range of their Eldritch Jaunt. The Eldritch Knight gains a dodge bonus equal to five times her CAM against the triggering attack.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

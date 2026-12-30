@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Skirmisher Stance, Skirmisher’s Patrol, Base Attack Bonus +6
+prerequisite: Skirmisher Stance, Skirmisher’s Patrol, 12 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

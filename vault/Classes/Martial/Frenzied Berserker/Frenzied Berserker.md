@@ -5,7 +5,6 @@ tags:
 PageType: Class
 HitDie: d12
 Type: Martial
-BAB: 1
 share: true
 title: Frenzied Berserker
 Prerequisites: Barbarian 8th, Power Stance
@@ -39,7 +38,7 @@ Frenzied Berserker gain no additional proficiencies with any weapon or armor.
 At 1st level, a Frenzied Berserker gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
 ## Berserker
 
-At 1st level, The Frenzied Berserker learns to throw caution to the wind, choosing to explore the depths of your rage. While raging and in power stance you gain an additional +1 to damage for every -1 penalty you take on your attack rolls with power stance (this is added to the damage of power stance before it is increased by an additional 50% for a weapon in 2h or a 1-1/2x Str damage weapon)
+At 1st level, The Frenzied Berserker learns to throw caution to the wind, choosing to explore the depths of your rage. While raging and in power stance you gain an additional +1 to damage for every -5 penalty you take on your attacks with power stance (this is added to the damage of power stance before it is increased by an additional 50% for a weapon in 2h or a 1-1/2x Str damage weapon)
 
 In addition, he may treat his levels in Frenzied Berserker as Barbarian levels for the purposes of determining the bonuses and effects of your Barbarian Rage class feature.
 ## Berserker's Vitality
@@ -52,7 +51,7 @@ At 2nd level the Frenzied Berserker gains access to Frenzied Berserker Talents w
 See [[Frenzied Berserker Talents]] for a listing of Talents available for the Frenzied Berserker class.
 ## Haunted (Ki)
 
-At 2nd level, the souls of the slain and dead surround the Frenzied Berserker, as the moans of his victims follow him. The penalties from the shaken condition from foes the Frenzied Berserker has successfully used demoralize on are doubled, and the Frenzied Berserker gains a bonus to intimidate checks made to demoralize equal to his bonus to attack rolls from his rage. Creatures adjacent to the Frenzied Berserker take a -2 penalty to saves against fear effects originating from the Frenzied Berserker.
+At 2nd level, the souls of the slain and dead surround the Frenzied Berserker, as the moans of his victims follow him. The penalties from the shaken condition from foes the Frenzied Berserker has successfully used demoralize on are doubled, and the Frenzied Berserker gains a bonus to intimidate checks made to demoralize equal to his bonus to damage rolls from his rage. Creatures adjacent to the Frenzied Berserker take a -2 penalty to saves against fear effects originating from the Frenzied Berserker.
 ## Overwhelming Might
 
 At 3rd level, when raging you add an additional 50% of your strength modifier on damage rolls (for example a 1h weapon would add 1.5x strength modifier while a 2h weapon would add 2x now); this does not apply if the weapon did not already add an ability modifier to its damage rolls.  In addition the damage bonus from rage is increased by half (+50%) if you are making an attack with a melee weapon using two hands, or a weapon that adds 1-1/2 times your Strength modifier or more on damage rolls.
@@ -66,7 +65,7 @@ See [[Frenzied Berserker Aggressions]] for a listing of Aggression available to 
 At 4th level the Frenzied Berserker may use the Barbarian's Vigor class feature an additional time per day.
 ## Frenzy
 
-At 5th level, you have learned to take your rage even further beyond. Once per day when entering a rage you may instead enter a frenzy. Frenzy grants the same effects as rage and is treated as a rage for all effects that require rage. When in a frenzy you gain an additional +4 bonus to attack and damage rolls, and gain 1 additional AP each round. You take an additional -2 penalty to AC in addition to the normal effects of rage, and take 2 points of nonlethal damage for each round you remain in frenzy. This nonlethal damage automatically bypasses any DR, Temporary Hit points, or even Immunities the Frenzied Berserker might possess. While in a frenzy their fury pool's maximum capacity doubled.
+At 5th level, you have learned to take your rage even further beyond. Once per day when entering a rage you may instead enter a frenzy. Frenzy grants the same effects as rage and is treated as a rage for all effects that require rage. When in a frenzy you gain an additional +20 bonus to attacks and +4 bonus to damage rolls, and gain 1 additional AP each round. You take an additional -10 penalty to all defenses in addition to the normal effects of rage, and take 2 points of nonlethal damage for each round you remain in frenzy. This nonlethal damage automatically bypasses any DR, Temporary Hit points, or even Immunities the Frenzied Berserker might possess. While in a frenzy their fury pool's maximum capacity doubled.
 
 If you wish to end the frenzy early you must make a Mental save (against 12 + ½ your MPB) once per round as a free action, success ends the frenzy immediately and you are fatigued for 1 minute (this bypasses any immunities to fatigue).
 

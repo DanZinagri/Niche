@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Riposte, Base Attack Bonus +11
+prerequisite: Riposte, 22 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

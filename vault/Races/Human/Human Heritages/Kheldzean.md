@@ -6,7 +6,7 @@ size: Medium
 base_speed: 30 Feet
 starting_languages: Common or Kheldzean
 special_vision_types: 
-trait: Almost all Kheldzeans have had training or served in their military. All Kheldzeans gain proficiency in a single trigger keyword weapon. If they would gain proficiency from another source (such as a feat or class feature), they instead gain a +1 bonus on attack rolls made with trigger keyword weapons.
+trait: Almost all Kheldzeans have had training or served in their military. All Kheldzeans gain proficiency in a single trigger keyword weapon. If they would gain proficiency from another source (such as a feat or class feature), they instead gain a +5 bonus to attacks made with trigger keyword weapons.
 mixed_blood_trait: Mixed Blood Secondary Kheldzeans gain a +1 bonus on all damage rolls made with trigger keyword weapons.
 tags:
   - Races

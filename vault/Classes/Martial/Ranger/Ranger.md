@@ -4,7 +4,6 @@ tags: ['Class', 'Ranger']
 PageType: 'Class'
 HitDie: 'd10'
 Type: 'Martial'
-BAB: .75
 title: Ranger
 ---
 # Class Details:
@@ -43,11 +42,9 @@ If this is the character’s first level in a martial class, the ranger gains Po
 At 1st level, the ranger may select any two of the following: perception, ride, survival, stealth, or a knowledge skill; the ranger gains a +1 class bonus in the selected skills improving by an additional 1 at 4th level and levels thereafter.
 ## Aim
 
-At 1st level, the Ranger learns to focus their senses as a 2 AP action gaining a +1 insight bonus on all attack and damage rolls against a single target he can see, and treats their crit range of their weapon as 1 higher (20 becomes 19-20, 19-20 becomes 18-20, etc...). These bonuses only apply on ranged weapon attacks against this target, and last until the start of their next turn. The ranger may spend 1 stamina to reduce the AP cost of this action by 1 (minimum 0 AP).
+At 1st level, the Ranger learns to focus their senses as a 1 AP action gaining a +5 insight bonus to attacks and +1 insight bonus to damage rolls against a single target he can see, and treats their crit range of their weapon as 1 higher (20 becomes 19-20, 19-20 becomes 18-20, etc...). These bonuses only apply on ranged weapon attacks against this target, and last until the start of their next turn. The ranger may spend 1 stamina to reduce the AP cost of this action by 1 (minimum 0 AP).
 
-At 5th level and every 5 levels thereafter the ranger increases the insight bonus on attack and damage rolls with aim by an additional 1.
-
-At 10th level the ranger may use this ability as a 1 AP action.
+At 5th level and every 5 levels thereafter the ranger increases the insight bonus with aim by an additional 5 for attacks and an additional 1 for damage rolls.
 ## Animal Companion
 
 At 1st level, the Ranger forms a bond with an animal companion. It gains a companion as described on the companion page treating thier levels in ranger as SPB to determine the progression of this companion (this stacks with SPB gained from other sources for determining the progression of the companion). If any companion ability or talent would cost spell points from the caster, they instead cost an equal amount of the ranger’s stamina.
@@ -82,7 +79,7 @@ At 5th level the ranger learns to push their companion to even greater action al
 - **Frightening Howl**: You may spend 1 stamina to command your companion as a 3 AP action to make a frightening howl, roar, or other aggressive or unnerving action. Roll a Knowledge(Nature) check, enemies within 30 feet of your animal companion who can hear it are subject to a demoralize attempt using your Knowledge(Nature) check as the intimidate check. This action is a bonus action for the animal companion and does not spend any additional actions for the companion.
 ## Hunter's Mark
 
-At 7th level, the ranger gains further utility from their Ranger's Mark ability. Targets marked by the Ranger's Mark causes attacks against the creature made by the Ranger's allies to gain half the ranger's Aim bonus to all attack rolls against that target, though the Ranger's Animal Companion gains the full bonus to attack rolls instead of only half.
+At 7th level, the ranger gains further utility from their Ranger's Mark ability. Targets marked by the Ranger's Mark causes attacks against the creature made by the Ranger's allies to gain half the ranger's Aim bonus to all attacks against that target, though the Ranger's Animal Companion gains the full bonus to attacks instead of only half.
 
 In addition, the ranger gains additional bonuses from their Ranger's Mark. The ranger now ignores the detriments of cover and may roll twice and take the better result for any miss chance against the target. The bonus to survival checks to track the target now last 1 day per Ranger level even after the other bonuses from the Ranger's Mark have already ended. This bonus can still only affect one creature at a time, and targeting a new creature with a Ranger's Mark still immediately ends these bonuses.
 ## Hawkeye
@@ -92,8 +89,8 @@ At 9th level, the Ranger learns to further their prowess with ranged weapons inc
 
 At 10th level, a Ranger learns to take careful aim for a single deadly shot.
 
-The ranger gains Vital Strike feat as a bonus feat even if he would not meet the prerequisites; if the ranger already possesses this feat or later gains it the ranger may instead treat their base attack bonus from their ranger levels as equal to their levels in ranger for the purposes of determining the benefits of this feat, though this does not affect the attack roll made with this feat.
+The ranger gains Vital Strike feat as a bonus feat even if he would not meet the prerequisites; if the ranger already possesses this feat or later gains it the ranger may instead treat their ranks in Melee and Ranged as higher by half their levels in ranger for the purposes of determining the benefits of this feat, though this does not affect the attack made with this feat.
 
 When using the vital strike feat to make an attack the ranger automatically gains the benefit of their Aim ability against the target for no additional action. 
 
-In addition, when spending additional AP to add additional weapon damage dice to the vital strike you may instead choose to make an additional attack roll. This attack roll is against the same AC as the first vital strike attack roll. Each successful attack deals the ranger's aim bonus damage an additional time in addition to the normal effects of spending additional AP on the vital strike. A failed hit instead adds no additional damage or weapon damage effectively wasting the additional AP spent. Critical hits made this way turn the attack into a critical hit even if the original attack roll wasn't, this only multiplies the base damage of the weapon as normal and not the additional damage of the vital strike. For each additional critical beyond the first with this vital strike you may treat the critical multiplier of the weapon as 1 higher.
+In addition, when spending additional AP to add additional weapon damage dice to the vital strike you may instead choose to make an additional attack against the same target. Each successful attack deals the ranger's aim bonus damage an additional time in addition to the normal effects of spending additional AP on the vital strike. A failed hit instead adds no additional damage or weapon damage effectively wasting the additional AP spent. Critical hits made this way turn the attack into a critical hit even if the original attack wasn't, this only multiplies the base damage of the weapon as normal and not the additional damage of the vital strike. For each additional critical beyond the first with this vital strike you may treat the critical multiplier of the weapon as 1 higher.

@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Iaijutsu Strike, Base Attack Bonus +10
+prerequisite: Iaijutsu Strike, 20 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

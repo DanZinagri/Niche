@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Any three stance feats, Base Attack Bonus +8
+prerequisite: Any three stance feats, 16 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

@@ -12,7 +12,7 @@ title: Giant
 
 **Type**: Humanoid(Giant)
 
-**Race Feature**: Unless otherwise all Giants take a -1 penalty to weapon attack rolls and gain a +2 on weapon damage rolls to reflect their slower but more powerful movements.
+**Race Feature**: Unless otherwise all Giants take a -5 penalty to weapon attacks and gain a +2 on weapon damage rolls to reflect their slower but more powerful movements.
 
 ```dataviewjs
 //let pages = dv.pages('"docs"'); // dv.pages("#daily") if you use tags over folders

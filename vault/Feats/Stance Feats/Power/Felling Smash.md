@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Power Stance, Maneuver Training, Base Attack Bonus +4
+prerequisite: Power Stance, Maneuver Training, 8 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

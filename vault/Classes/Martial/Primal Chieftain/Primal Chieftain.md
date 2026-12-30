@@ -5,7 +5,6 @@ tags:
 PageType: Class
 HitDie: d12
 Type: Martial
-BAB: 1
 share: true
 title: Primal Chieftain
 Prerequisites: Barbarian 8th, Tribal Bond Barbaric Bond

@@ -152,19 +152,19 @@ Unlike player characters, creatures have a good save and a bad save rather than 
 
 These are only the ranks of the save skill, before ability scores and other modifiers are added in.
 
-## 6. Feats and Perks
+## 6. Feats
 
 Monsters are made similar to characters, but with a few adjustments for simplicity.
 
-First creatures gain 2 feats, 1 major perk, and 2 minor perks at 1st level. This is because most creatures don’t need or wouldn’t make sense thematically with the skill feat, and many creatures may not qualify for a race feat like a player character would.
+First creatures gain 4 feats at 1st level. This is because most creatures don’t need or wouldn’t make sense thematically with the skill feat, and many creatures may not qualify for a race feat like a player character would.
 
 As the creature levels, generally they should follow the character advancement chart except they do not gain skill feats as they level (but may still select them feats that may be of any type), and gaining a feat of any type anytime a racial feat would be gained.
 
-Creatures with feats beyond their normal allocation should have their CR adjusted to be 1 higher for every 2 additional feats granted; this goes for minor perks as well. Creatures with an additional major perk should automatically gain 1 additional CR.
+Creatures with feats beyond their normal allocation should have their CR adjusted to be 1 higher for every 2 additional feats granted.
 
 ## 7. Special Abilities
 
-If an ability seems non-relevant to a cretature, or would make it too complicated, always feel free to remove it from the creature. Otherwise generally these abilities are almost always provided by the creatures, race, class, creature class, feats, or perks. Be aware removing too many abilities may justify a drop in CR if this would cut the creature’s overall offensive or defensive power; while adding extras may have the effect of making a creature too complex or too powerful.
+If an ability seems non-relevant to a cretature, or would make it too complicated, always feel free to remove it from the creature. Otherwise generally these abilities are almost always provided by the creatures, race, class, creature class, or feats. Be aware removing too many abilities may justify a drop in CR if this would cut the creature’s overall offensive or defensive power; while adding extras may have the effect of making a creature too complex or too powerful.
 
 ## 8. Equipment
 

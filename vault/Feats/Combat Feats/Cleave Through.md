@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Cleave, Base Attack Bonus +6
+prerequisite: Cleave, 12 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

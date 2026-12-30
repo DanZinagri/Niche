@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Improved Feint, Base Attack Bonus +6
+prerequisite: Improved Feint, 12 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

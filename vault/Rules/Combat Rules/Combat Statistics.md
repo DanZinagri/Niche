@@ -41,6 +41,13 @@ Some effects and situations grant a bonus or penalty to an attack.
 - For a ranged attack, the bonus or penalty is applied to the chance to hit.
 - For a melee attack, a bonus is subtracted from all of the target's defenses against that attack, while a penalty is added to them.
 
+### Rolling an Attack Twice
+
+Some effects allow an attack to be rolled more than once, taking the better or worse result.
+
+- For a ranged attack, the check to hit is rolled more than once.
+- For a melee attack, the target rolls each of its defenses more than once. The better result for the attacker is the worse result for the target.
+
 ## Critical Hits
 
 An attack becomes a critical hit when the target's last defense roll fails and the result falls within the weapon's critical threat range. If the target does not attempt a defense, the attacker rolls a d100 and compares the result to the same range. An attack that is avoided by a defense is never a critical hit.
@@ -102,7 +109,7 @@ A creature that is Flat-Footed cannot Dodge, but may still Parry and Block. A cr
 
 The enhancement bonus of a weapon counts as both Dodge Reduction and Parry Reduction, as does the enhancement bonus of an implement when making an attack with a spell. Some weapons are harder to avoid and list an additional amount, which is added to this.
 
-Half of the attacker’s [[Perception]] skill bonus (rounded down, minimum 0) also counts as Dodge Reduction on any attack it makes, including attacks with a spell. This does not apply to area effects.
+Half of the attacker’s [[Sense Motive]] skill bonus (rounded down, minimum 0) also counts as Dodge Reduction on any attack it makes, including attacks with a spell. This does not apply to area effects.
 
 ### Dodge
 

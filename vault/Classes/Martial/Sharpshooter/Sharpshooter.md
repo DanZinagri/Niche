@@ -5,10 +5,9 @@ tags:
 PageType: Class
 HitDie: d10
 Type: Martial
-BAB: 1
 share: true
 title: Sharpshooter
-Prerequisites: Ranger 3rd, BAB +6
+Prerequisites: Ranger 3rd, 12 ranks in Melee or Ranged
 ---
 # Class Details
 Hit Die:  `= this.HitDie`
@@ -40,7 +39,7 @@ At 1st level, a Sharpshooter gains access to a pool of <a href="/Rules/Combat%20
 
 ## Sharpshooter's Aim
 
-At 1st level, a Sharpshooter adds his levels in Sharpshooter to his levels in Ranger for determining the effects of his Aim ability from Ranger. In addition whenever the ranger spends AP to perform the Aim action they may roll twice and take the better result of their next attack roll or sight-based perception check made against the creature until the start of their next turn.
+At 1st level, a Sharpshooter adds his levels in Sharpshooter to his levels in Ranger for determining the effects of his Aim ability from Ranger. In addition whenever the ranger spends AP to perform the Aim action they may roll twice and take the better result of their next attack or sight-based perception check made against the creature until the start of their next turn.
 ## Trained Spotter
 
 At 1st level, a Sharpshooter treats their levels as SPB to determine the progression of their Ranger animal companion (this stacks with SPB gained from other sources for determining the progression of the companion). In addition while adjacent to their Animal Companion they gain a bonus to vision-based perception checks equal to their levels in Sharpshooter for the purposes of spotting creatures.
@@ -71,7 +70,7 @@ At 7th level, the Sharpshooter learns to strike at a vital spot to deal extra da
 At 8th level, the Sharpshooter learns to become more accurate and even greater distances. You reduce the total penalty inured from range increment penalties by 1 for every 3 Sharpshooter levels you possess. This only applies to the final penalty and not the penalty for each separate range increment, for example a bow fired at 3 range increments beyond the first would usually take a -6 penalty, a 6th level sharpshooter would reduce this by 2 making it a -4 penalty. This cannot reduce the range increment penalty below 0.
 ## Twofold Flurry
 
-At 9th level, the ranger improves the damage of any ranged weapon wielded by learning to shoot an additional ammunition per shot. This attack adds an additional weapon damage die to every shot fired with a bow or trigger keyword weapon and consumes the appropriate amount of extra ammunition. When using this ability attacking in this way imparts an additional -2 penalty to all attacks made in this way and the additional damage is not multiplied on a critical or by abilities that multiply weapon damage dice (such as the Vital Strike feat).
+At 9th level, the ranger improves the damage of any ranged weapon wielded by learning to shoot an additional ammunition per shot. This attack adds an additional weapon damage die to every shot fired with a bow or trigger keyword weapon and consumes the appropriate amount of extra ammunition. When using this ability attacking in this way imparts an additional -10 penalty to all attacks made in this way and the additional damage is not multiplied on a critical or by abilities that multiply weapon damage dice (such as the Vital Strike feat).
 ## Impossible Shot (Ki)
 
 At 10th level the Sharpshooter learns to make ranged attacks that are seemingly impossible. The ranger may designate a single attack made against the target of his Ranger’s Mark to become unerring. The attack ignores total cover, or even lack of path as the attack may simply manifest at its destination. The attack ignores the penalties from range increment and may hit a target of up to 1 mile per MPB away as long as they remain affected by the Ranger’s Mark. Attacks made in this way must still roll against the targets defenses as normal. This may be applied to any attack but costs 1 stamina to do so and may only be used a number of times per day equal to the Sharpshooter's Focus modifier (minimum 1). If used in conjunction with the Sharpshooter's homing arrow ability he instead improves the range of this attack to a maximum of 10 miles per MPB.

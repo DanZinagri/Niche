@@ -6,7 +6,6 @@ tags:
 PageType: Class
 HitDie: d12
 Type: Martial
-BAB: 1
 title: Fighter
 ---
 # Class Details:
@@ -66,19 +65,19 @@ SORT file.name ASC
 ```
 ## Armed Expertise
 
-At 4th level, the fighter may treat his base attack bonus as 1 higher for the purposes of feats he may qualify for. This bonus increases by 1 at 5th level and every 5 levels thereafter.
+At 4th level, the fighter may treat his ranks in Melee and Ranged as 2 higher for the purposes of feats he may qualify for. This bonus increases by 2 at 5th level and every 5 levels thereafter.
 
 In addition the Fighter gains Quick Draw (Martial) as a bonus feat if he did not already possess it. If the Fighter already would have Quick Draw he instead gains a different martial feat of he choice he would qualify for.
 ## Weapon Training
 
 Starting at 5th level, a fighter selects one of the following keywords: Blade, Dueling, Hammer, Spear, Axe, Bow, Flail, Throwing, Trigger, Polearm, Monastic, Shield, or Sling.
 
-Whenever he attacks with a weapon with this keyword, he gains a +1 bonus on attack and damage rolls. Every four levels after 5th these bonuses increase by +1 each. This bonus also applies to MSB for maneuvers made with the weapon, as well as the fighter’s saves when defending against disarm and sunder attempts made against his weapons with this keyword.
+Whenever he attacks with a weapon with this keyword, he gains a +1 bonus to attacks and damage rolls. Every four levels after 5th these bonuses increase by +1 each. This bonus also applies to MSB for maneuvers made with the weapon, as well as the fighter’s saves when defending against disarm and sunder attempts made against his weapons with this keyword.
 
 At 10th level the fighter may select an additional weapon keyword to apply these bonuses to. Bonuses granted from multiple keywords on the same weapon do not stack.
 ## Signature Feat
 
-At 7th level, a fighter may select a single feat he possesses, he may treat his base attack bonus a 2 higher for the purposes of any effects of that feat that are dependent on base attack bonus. This does not increase the Fighter’s base attack bonus for the purposes of determining his bonus to attack rolls when using the chosen feat. At 10th level the fighter increases this bonus by an additional +2 as well as may select an additional feat. Each time the fighter selects a new feat he may also choose a different feat in place of a feat he’s previously selected.
+At 7th level, a fighter may select a single feat he possesses that has an effect dependent on his ranks in Melee or Ranged. He treats those ranks as 5 higher for the purposes of the effects of that feat. This does not increase his Melee or Ranged skill bonus, nor does it help him qualify for other feats. At 10th level the fighter increases this bonus by an additional 5 as well as may select an additional feat. Each time the fighter selects a new feat he may also choose a different feat in place of a feat he’s previously selected.
 ## Stance Expertise
 
 At 9th level, the fighter learns to maintain two stances at once; and may enter two stances at once using a single reaction when first entering a stance. If the fighter possesses the Stance Mastery combat feat or later gains it he may treat the number of stances he is attempting to maintain as one lower for the purposes of determining the number of reactions required the maintain the additional stances. 

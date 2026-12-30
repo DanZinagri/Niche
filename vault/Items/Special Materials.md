@@ -39,7 +39,7 @@ Mithral is a special type of metal with the ability to be as effective as steel 
 
 ### Armor
 
-Armor made of mithral has its weight reduced by half and gains the nimble special armor feature. Armor that already has the nimble property may treat the base attack bonus of its wearer as 10 higher for the purposes of how much of its armor bonus may be applied to touch AC.
+Armor made of mithral has its weight reduced by half and gains the nimble special armor feature. Armor that already has the nimble property may treat its wearer as having 20 more ranks in Melee or Ranged for the purposes of how much of its Armor Rating may be applied against touch attacks.
 
 |Armor Type|Hardness|Additional Cost.|
 |---|---|---|
@@ -50,7 +50,7 @@ Armor made of mithral has its weight reduced by half and gains the nimble specia
 
 One-handed weapons made of mithral weigh half as much and gain the lightweight special weapon feature. One-handed weapons already with the lightweight feature as well as light weapons reduce the penalty for two-weapon fighting by an additional 1 (minimum 0)
 
-Oversized weapons, or two-handed weapons wielded in one hand (such as from the giant’s grip feat) reduce the penalty to attack rolls by 1 (minimum 0).
+Oversized weapons, or two-handed weapons wielded in one hand (such as from the giant’s grip feat) reduce the penalty to attacks by 5 (minimum 0).
 
 |Weapon Type|Hardness|Additional Cost.|
 |---|---|---|

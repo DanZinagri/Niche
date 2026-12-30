@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Whirlwind Stance, Base Attack Bonus +6
+prerequisite: Whirlwind Stance, 12 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

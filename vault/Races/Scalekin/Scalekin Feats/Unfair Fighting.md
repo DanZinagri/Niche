@@ -7,6 +7,6 @@ tags:
   - Feat
   - Scalekin-Kobold
 feat_type: Race
-benefit: When attacking an opponent with the flanked condition, or is Flat-Footed, deal additional precision damage equal to half your Base Attack Bonus.
+benefit: When attacking an opponent with the flanked condition, or is Flat-Footed, deal additional precision damage equal to a quarter of your ranks in the combat skill used for the attack.
 special:
 ---

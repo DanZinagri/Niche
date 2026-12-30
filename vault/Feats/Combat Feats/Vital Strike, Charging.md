@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Vital Strike, Base Attack Bonus +3
+prerequisite: Vital Strike, 6 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

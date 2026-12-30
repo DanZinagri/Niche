@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Duelist Stance, Stamina, Base Attack Bonus +6
+prerequisite: Duelist Stance, Stamina, 12 ranks in Melee or Ranged
 share: 
 tags: 
 feat_type: Martial

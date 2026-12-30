@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Precision Stance, Base Attack Bonus +6
+prerequisite: Precision Stance, 12 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

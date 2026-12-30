@@ -5,7 +5,6 @@ tags:
 PageType: Class
 HitDie: d10
 Type: Creature
-BAB: 0.75
 share: true
 title: Skeleton
 ---

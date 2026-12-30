@@ -15,7 +15,7 @@ When attempting to hide you must not be in line of sight of a creature you are a
 
 When using stealth you may move up to half your normal speed when performing any movement as part of stealth, though may move up to your speed at a -5 penalty; if this would cause your stealth check to become lower than the perception check of the creature you’re attempting to hide from you are immediately spotted by that creature. You cannot use stealth as part of a run or charge action.
 
-Making an attack roll against a creature while hidden immediately ends your stealth, though the creature does treat you as if you were invisible for the attack; though the creature observes you as normal after this attack and as such takes no penalties from you being hidden anymore.
+Making an attack against a creature while hidden immediately ends your stealth, though the creature does treat you as if you were invisible for the attack; though the creature observes you as normal after this attack and as such takes no penalties from you being hidden anymore.
 
 While you may hide from one creature, other creatures who spot you may warn their allies of your approach and point you out if they have a chance.
 
@@ -37,7 +37,7 @@ You may attempt to hide behind another creature, using them to break line of sig
 
 #### Sniping
 
-When making ranged attack rolls while in stealth at least 10 feet away from a target, you may attempt to stealth again at a -10 penalty to maintain an obscured position. To attempt to re-stealth after making an attack roll is a 2 AP action.
+When making ranged attacks while in stealth at least 10 feet away from a target, you may attempt to stealth again at a -10 penalty to maintain an obscured position. To attempt to re-stealth after making an attack is a 2 AP action.
 
 A creature making a ranged attack with a firearm keyword weapon while sniping takes an additional -5 penalty to their stealth check to maintain their obscured position. Any effect that nullifies the sound from the firearm may remove this penalty.
 

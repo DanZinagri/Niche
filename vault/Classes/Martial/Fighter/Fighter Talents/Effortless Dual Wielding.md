@@ -2,7 +2,7 @@
 share: false
 prerequisite: Weapon Training
 tags: ['Fighter-Talents', 'Fighter']
-description: The fighter treats all one-handed weapons that belong to the chosen weapon keyword as though they were light weapons when determining his penalties on attack rolls for fighting with two weapons.
+description: The fighter treats all one-handed weapons that belong to the chosen weapon keyword as though they were light weapons when determining his penalties on attacks for fighting with two weapons.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

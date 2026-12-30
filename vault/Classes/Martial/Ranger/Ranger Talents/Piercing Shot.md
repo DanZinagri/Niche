@@ -4,7 +4,7 @@ prerequisite:
 tags:
   - Ranger-Hunter-Training
   - Ranger
-description: Anytime a ranger’s attack with a bow or trigger keyword weapon would slay a creature or reduce them to 0 or fewer hit points the ranger may choose to have the attack continue an additional 5 feet per ranger level beyond the target to strike another creature within a line from the ranger and the original creature. The next creature hit by this is subject to the same attack roll as the first but at a -2 penalty. This attack cannot pierce a second time and cannot exceed the maximum range increment of the weapon.
+description: Anytime a ranger’s attack with a bow or trigger keyword weapon would slay a creature or reduce them to 0 or fewer hit points the ranger may choose to have the attack continue an additional 5 feet per ranger level beyond the target to strike another creature within a line from the ranger and the original creature. The next creature hit by this is subject to the same attack as the first but at a -10 penalty. This attack cannot pierce a second time and cannot exceed the maximum range increment of the weapon.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

@@ -9,13 +9,13 @@ A creature’s Maneuver Save Bonus (or MSB) value represents a creature’s apti
 
 MSB = Half your ranks in Melee + Strength modifier + Size Modifier + Other Misc Bonuses.
 
-Any features (such as feats or class features) that grant a bonus to your MSB apply to all types of maneuvers performed. If a feature grants a bonus only to a specific type of maneuver, other maneuvers do not gain that bonus. Some types of maneuvers may gain bonuses from features on a held weapon (such as the Pushing special feature which grants a bonus to Reposition maneuvers), but general bonuses or penalties to weapon attack rolls (such as from an enhancement bonus on a weapon) do not also grant this bonus to MSB.
+Any features (such as feats or class features) that grant a bonus to your MSB apply to all types of maneuvers performed. If a feature grants a bonus only to a specific type of maneuver, other maneuvers do not gain that bonus. Some types of maneuvers may gain bonuses from features on a held weapon (such as the Pushing special feature which grants a bonus to Reposition maneuvers), but general bonuses or penalties to weapon attacks (such as from an enhancement bonus on a weapon) do not also grant this bonus to MSB.
 
-If a creature is capable of using another ability score when making attack rolls with a weapon that is used to perform a maneuver (such as with the Weapon Finesse minor perk, or if a ranged weapon can be used to perform the maneuver), or with an unarmed strike if no weapon was used to perform the maneuver, it may instead calculate its MSB using that ability score modifier rather its strength modifier.
+If a creature is capable of using another ability score for the Melee skill with a weapon that is used to perform a maneuver (such as with the Weapon Finesse feat, or if a ranged weapon can be used to perform the maneuver), or with an unarmed strike if no weapon was used to perform the maneuver, it may instead calculate its MSB using that ability score modifier rather its strength modifier.
 
 | Author's Note  |
 |---|
-| Why not allow all attack bonuses to apply to MSB? Maneuvers are opposed by MSB, which is more difficult to raise than attack bonuses or AC bonuses. If all potential bonuses that could apply to an attack roll were able to apply to a maneuver, it would quickly become almost impossible to resist maneuvers even on a character that invested every option to raise their MSB|
+| Why not allow all attack bonuses to apply to MSB? Maneuvers are opposed by MSB, which is more difficult to raise than bonuses to attacks or defenses. If all potential bonuses that could apply to an attack were able to apply to a maneuver, it would quickly become almost impossible to resist maneuvers even on a character that invested every option to raise their MSB|
 
 ## Performing a Maneuver
 
@@ -41,7 +41,7 @@ Each type of maneuver has its own rules and restrictions on how it may be used.
 
 Maneuvers that are separate, individual actions normally cannot be combined with other types of actions, though some features may allow these maneuvers to be performed as a part of, or as a Reaction following, another action.
 
-Some maneuvers can be performed in place of an attack roll (usually a melee attack); these types of maneuvers can be substituted in place of any attack that would normally be allowed (whether this was granted by a Focused Attack action, an attack of opportunity, or as part of another action) rather than making the attack normally. With the exception of the Sunder combat maneuver, most maneuvers do not deal damage and cannot be combined with features which modify attacks (such as Vital Strike and Power Stance).
+Some maneuvers can be performed in place of an attack (usually a melee attack); these types of maneuvers can be substituted in place of any attack that would normally be allowed (whether this was granted by a Focused Attack action, an attack of opportunity, or as part of another action) rather than making the attack normally. With the exception of the Sunder combat maneuver, most maneuvers do not deal damage and cannot be combined with features which modify attacks (such as Vital Strike and Power Stance).
 
 | Example  |
 |---|
@@ -151,7 +151,7 @@ A target moved by Reposition does not provoke attacks of opportunity from the fo
 
 The Sunder maneuver allows a creature to target and destroy an opponent’s equipment rather than attacking it directly.
 
-A Sunder maneuver can be used in place of a melee attack, and may be performed with a melee weapon against a foe within that weapon’s reach (which may include a natural weapon or unarmed strike). In addition, as Sunder maneuvers deal damage, features that improve weapon damage rolls are compatible with Sunder maneuvers unless otherwise specified (such as Power Stance), but any feature that would apply a penalty to your attack roll also applies this penalty to your MSB.
+A Sunder maneuver can be used in place of a melee attack, and may be performed with a melee weapon against a foe within that weapon’s reach (which may include a natural weapon or unarmed strike). In addition, as Sunder maneuvers deal damage, features that improve weapon damage rolls are compatible with Sunder maneuvers unless otherwise specified (such as Power Stance), but any feature that would apply a penalty to your attack also applies a -1 penalty to your MSB for every -5.
 
 Sunder maneuvers are opposed by MSB.
 
@@ -169,7 +169,7 @@ Rather than targeting an opponent’s equipment, a Sunder maneuver may be utiliz
 
 On a success, the Sunder deals half its damage to the opponent (minimum 1), which may be further reduced by any DR other abilities possessed by the opponent. If the Sunder deals at least 1 damage after all reductions, the Sunder is a success.
 
-When sundering a natural weapon, a creature must target a specific one of the opponent’s natural weapons. A sundered natural weapon suffers a -2 penalty on its attack rolls, plus an additional -1 for each degree of success. A natural weapon may be sundered multiple times, but this penalty does not stack with itself, and only the highest penalty applies. If the opponent has multiple natural weapons, even of the same type (such as 2 claws), Sunder affects each natural weapon separately. When the opponent regains hit points (whether through magical healing or natural rest) it may reduce the penalty on all of its natural weapons by 1 point; if the opponent returns to full hit points all penalties are fully removed.
+When sundering a natural weapon, a creature must target a specific one of the opponent’s natural weapons. A sundered natural weapon suffers a -10 penalty on its attacks, plus an additional -5 for each degree of success. A natural weapon may be sundered multiple times, but this penalty does not stack with itself, and only the highest penalty applies. If the opponent has multiple natural weapons, even of the same type (such as 2 claws), Sunder affects each natural weapon separately. When the opponent regains hit points (whether through magical healing or natural rest) it may reduce the penalty on all of its natural weapons by 5; if the opponent returns to full hit points all penalties are fully removed.
 
 When attempting to Sunder natural armor, the opponent may add its natural armor bonus to its saving throw. Sundering an opponent’s natural armor reduces the bonus it provides by 1 point, plus an additional point per degree of success (to a minimum of +0). If the opponent is wearing heavy armor, its natural armor cannot be sundered unless the armor is first Broken or destroyed. When the opponent regains hit points (whether through magical healing or natural rest) it may restore 1 point of its natural armor bonus (up to its normal maximum value); if the opponent returns to full hit points the bonus is fully restored.
 
@@ -185,6 +185,6 @@ If the Trip attempt is successful, the target gains the Prone condition. Swimmin
 
 #### Overrunning A Foe
 
-When performing a Trip maneuver as part of a Charge, a creature may choose to perform an Overrun and topple over one or more opponents in its path as it continues the Charge. The creature may apply the bonus to attack rolls from performing a Charge (normally +2) to its MSB for this maneuver.
+When performing a Trip maneuver as part of a Charge, a creature may choose to perform an Overrun and topple over one or more opponents in its path as it continues the Charge. The creature gains a +2 bonus to its MSB for this maneuver.
 
 On a success, the target is knocked prone as if performing a Trip normally, but the charging creature may continue the movement through the tripped creature’s space rather than being blocked by it (and may continue to attempt to Overrun other opponents in its path up to the maximum distance of the Charge). A Reaction must be spent for each creature beyond the first that a Trip attempt is made against during a Charge. On a failure, the target is not knocked prone and the movement immediately ends in front of the target. If the Trip fails by two degrees or more, the charging creature is also knocked prone.

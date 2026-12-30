@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Maneuver Training, Base Attack Bonus +4
+prerequisite: Maneuver Training, 8 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

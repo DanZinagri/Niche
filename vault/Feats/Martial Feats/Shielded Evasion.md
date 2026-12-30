@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Lightning Reflexes, Base Attack Bonus +8
+prerequisite: Lightning Reflexes, 16 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

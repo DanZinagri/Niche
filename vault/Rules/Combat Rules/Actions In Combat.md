@@ -123,7 +123,7 @@ A creature may attempt to distract a spellcaster with a readied Focused Attack a
 
 ### Throwing and Catching an Object
 
-A creature can attempt to throw an object to another creature for it to catch, if the creatures are too far away to simply hand off the object or directly apply the effect (such as an alchemical item). Throwing an object is a 2 AP action which requires a ranged attack check from the thrower, using all appropriate bonuses and penalties for a ranged attack. If the object is not a throwing weapon, this is treated as an improvised weapon throw which applies a -10 penalty to the attack and provokes attacks of opportunity as normal for nonproficiency. The thrower must be capable of lifting the object for it to be thrown.
+A creature can attempt to throw an object to another creature for it to catch, if the creatures are too far away to simply hand off the object or directly apply the effect (such as an alchemical item). Throwing an object is a 2 AP action which requires a ranged attack from the thrower, using all appropriate bonuses and penalties for a ranged attack. If the object is not a throwing weapon, this is treated as an improvised weapon throw which applies a -10 penalty to the attack and provokes attacks of opportunity as normal for nonproficiency. The thrower must be capable of lifting the object for it to be thrown.
 
 The creature catching the object must spend a Reaction and have at least one free hand to catch the object. If the thrower’s check succeeds, the object is caught.
 

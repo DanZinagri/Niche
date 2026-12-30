@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: End 15, Great Fortitude, Stalwart Base Attack Bonus +14
+prerequisite: End 15, Great Fortitude, Stalwart, 28 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

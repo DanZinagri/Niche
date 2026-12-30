@@ -7,7 +7,7 @@ HitDie: d12
 Type: Martial
 share: true
 title: Armor Master
-Prerequisites: Fighter 3rd, BAB +8
+Prerequisites: Fighter 3rd, 16 ranks in Melee or Ranged
 ---
 # Class Details
 Hit Die:  `= this.HitDie`

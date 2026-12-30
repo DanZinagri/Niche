@@ -27,6 +27,6 @@ The Magus may select one of the following bonus talents using their spellblade m
 ## Spellblade Arcana:
 Listed below are the spellblade arcana available to the arcane fencer spellblade focus:
 
-- **Dimensional Thrust (Magus 10th)**: The magus may spend 1 point from his ki pool reaction as part of making an attack roll to cause the target to be treated as being flanked for the purposes of the attack and any damage that occurs from that attack.
+- **Dimensional Thrust (Magus 10th)**: The magus may spend 1 point from his ki pool reaction as part of making an attack to cause the target to be treated as being flanked for the purposes of the attack and any damage that occurs from that attack.
 - **Arcane Lunge (Magus 10th)**: The magus may spend 1 point from his ki pool as a reaction to treat all attacks he makes as having a 5 foot longer reach until the start of his next turn. When using this ability all slashing or bludgeoning damage his weapons deal is converted to piercing damage. This reach improves by an additional 5 feet at 15th and 20th level.
 - **Arcane Pierce (Magus 15th)**: The magus may spend 1 point from his ki pool as a reaction to treat any DR and Resist a creature possesses as 1 lower for every 4 levels of magus he possesses. These benefits last until the start of his next turn.

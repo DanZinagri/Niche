@@ -2,7 +2,7 @@
 share: false
 prerequisite: Armor Focus(Light Armor Focus), Fighter 5th
 tags: ['Fighter-Talents', 'Fighter']
-description: When wearing light armor with a strength rating of 0 or lower you may treat it as if you were unarmored for the purposes of feats, perks, or abilities that require you to not be wearing armor.
+description: When wearing light armor with a strength rating of 0 or lower you may treat it as if you were unarmored for the purposes of feats or abilities that require you to not be wearing armor.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

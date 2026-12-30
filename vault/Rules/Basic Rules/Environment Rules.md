@@ -3,7 +3,7 @@ share: true
 ---
 # Breaking Objects
 
-A character may attempt to damage or even destroy objects in the environment such as doors, walls, desks, chairs, and many more. When breaking an object that is unattended you do not need to make a sunder check, rather you can simply make an attack and damage roll (against an AC of 5).
+A character may attempt to damage or even destroy objects in the environment such as doors, walls, desks, chairs, and many more. When breaking an object that is unattended you do not need to make a sunder check, rather you can simply make an attack, which hits automatically, and roll damage.
 
 When damaging a wall or other larger structure you only damage a segment as large as your character, as such a medium size character only will damage a wall in 5 foot segments. If you wish to destroy more of the wall at once you must treat the hardness of the object as double for each size category above your own.
 
@@ -150,9 +150,9 @@ Wind has the following tiers of effect.
 |---|---|---|---|---|
 |Tier 1 Wind|0-20 mph|-|-|-|
 |Tier 2 Wind|21-40 mph|5 feet|2|-|
-|Tier 3 Wind|41-60 mph|15 feet|4|-2|
-|Tier 4 Wind|61-80 mph|30 feet|8|-4|
-|Tier 5 Wind|81+ mph|60 feet|12|-8|
+|Tier 3 Wind|41-60 mph|15 feet|4|-10|
+|Tier 4 Wind|61-80 mph|30 feet|8|-20|
+|Tier 5 Wind|81+ mph|60 feet|12|-40|
 
 Wind has 5 tiers of force; tier 1 wind is what is usually considered normal wind levels, giving no penalties. The following adjustments should be taken into account based on the wind level of an area.
 
@@ -169,7 +169,7 @@ Speed Adjustment: Speed adjustment is the important part of how wind interacts w
 
 Fly Adjustment: Creatures within the wind gain a bonus to their acrobatics checks to fly when flying with the wind. When a creature is flying in any other direction they take a penalty to their acrobatics checks equal to the fly adjustment.
 
-Ranged Weapon Penalty: Ranged weapon projectiles from thrown weapons, arrows, bullets, bolts, etc.. take the listed penalty to their attack roll when fired within the windstorm conditions. For weapons sized for creatures category below medium these penalties are increased by 50% (rounded down) for each size category below medium. For weapons sized for creatures above medium these penalties are reduced by 50% (rounded down) for each size category above medium.
+Ranged Weapon Penalty: Ranged weapon projectiles from thrown weapons, arrows, bullets, bolts, etc.. take the listed penalty to their attack when fired within the windstorm conditions. For weapons sized for creatures category below medium these penalties are increased by 50% (rounded down) for each size category below medium. For weapons sized for creatures above medium these penalties are reduced by 50% (rounded down) for each size category above medium.
 
 ### Changing Wind Direction
 

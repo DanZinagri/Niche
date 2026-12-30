@@ -4,7 +4,7 @@ prerequisite: Implement Channeler style
 tags:
   - Eldritch-Knight
   - Eldritch-Knight-Talents
-description: If your implement is also a melee weapon, when you successfully strike a foe in melee with your implement, you may make a bonus attack with the implement channeler ability at your highest base attack bonus -5 as a reaction once per round.
+description: If your implement is also a melee weapon, when you successfully strike a foe in melee with your implement, you may make a bonus attack with the implement channeler ability at a -25 penalty as a reaction once per round.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

@@ -141,7 +141,7 @@ Ammunition: Projectile weapons use ammunition: arrows (for bows), bolts (for cro
 
 This designates how much effort it takes to wield a weapon in combat as well as versatility.  A melee weapon, when wielded by a character of the weapon’s size category, is considered a light weapon, a one-handed weapon, or a two-handed weapon.
 
-- Light: A light weapon is wielded in one hand, can be used while grappling (see Combat Maneuvers). The wielder adds their strength modifier to damage rolls as normal for melee attacks with a light weapon. Light weapons gain no benefit when wielded in two hands, but their size reduces penalties when fighting with two weapons and allows them to be used with the weapon finesse minor perk. An unarmed strike or natural weapon is always considered a light weapon.
+- Light: A light weapon is wielded in one hand, can be used while grappling (see Combat Maneuvers). The wielder adds their strength modifier to damage rolls as normal for melee attacks with a light weapon. Light weapons gain no benefit when wielded in two hands, but their size reduces penalties when fighting with two weapons and allows them to be used with the Weapon Finesse feat. An unarmed strike or natural weapon is always considered a light weapon.
 - One-Handed: A one-handed can be held in either the primary or off hand, dealing damage using the wielders Strength modifier as normal. A one-handed weapon may be wielded in two hands adding 1-½ times the character’s Strength bonus to damage rolls for melee attacks similar to a Two-Handed weapon.
 - Two-Handed: A Two-Handed weapon must always be wielded using Two-Hands unless a feat or ability would allow to do so otherwise. You may let go of a two-handed weapon to use your other hand, but cannot attack with the two-handed weapon until you are grasping the weapon with both hands. A two-handed weapon applies 1-½ times Strength bonus to damage rolls for melee attacks with the weapon.
 
@@ -189,7 +189,7 @@ All weapons gain +2 hardness and +10 hit points for each point of enhancement bo
 
 ### Damaged Weapons
 
-Weapons that lose over half their hit points gain the broken condition; attacks made with a weapon with the broken condition suffer a –2 penalty on attack and damage rolls. Such weapons only score a critical hit on a natural 20 and only deal ×2 damage on a critical hit.
+Weapons that lose over half their hit points gain the broken condition; attacks made with a weapon with the broken condition suffer a -10 penalty on attacks and a -2 penalty on damage rolls. Such weapons only score a critical hit on a natural 20 and only deal ×2 damage on a critical hit.
 
 ### Weapon Qualities
 
@@ -251,7 +251,7 @@ A weapon or attack that deals 2d4 should be treated as a weapon dealing 1d8 for 
 |Ease of Grip|The weapon can be wielded as a two-handed martial weapon. Only one-handed exotic weapons can have this quality. If the weapon has the finesse feature or the short grip feature it loses both of these properties when wielded this way.|
 |Finesse|The weapon can be used with Weapon Finesse as if it were a light weapon.|
 |Folding|You may fold the weapon gaining a +4 bonus on sleight of hand checks to conceal the weapon when folded. It may be folded as a 1 AP action and released as a free action. A weapon is treated as a category smaller for the purposes of concealing it (two handed becomes one handed, and one handed is considered light).|
-|Grapple|You may use this weapon to perform grapple attempts, adding any bonuses to hit for that weapon to your grapple combat maneuver check. This does not allow a grapple check to be made in place of a melee attack.|
+|Grapple|You may use this weapon to perform grapple attempts, adding the enhancement bonus of that weapon to your grapple combat maneuver check. This does not allow a grapple check to be made in place of a melee attack.|
 |Integrated|The creature gains a +15 to saves against disarm attempts with the specific weapon, but is unable to carry or wield other weapons nor can they perform other tasks using that hand. It requires a 3 AP action to equip or remove an integrated weapon; this may be reduced by 1 AP with quick draw.|
 |Lightweight|A weapon with this feature is treated as a light weapon for the purposes of two-weapon fighting.|
 |Nonlethal|These weapons may deal nonlethal damage without the normal penalty to the attack.|

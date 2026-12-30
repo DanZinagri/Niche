@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Defensive Stance, Base Attack Bonus +10
+prerequisite: Defensive Stance, 20 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

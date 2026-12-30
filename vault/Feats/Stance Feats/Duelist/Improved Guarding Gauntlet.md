@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Duelist Stance, Guarding Gauntlet, Base Attack Bonus +11
+prerequisite: Duelist Stance, Guarding Gauntlet, 22 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

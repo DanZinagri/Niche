@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Agi 15, Lightning Reflexes, Evasion, Base Attack Bonus +14
+prerequisite: Agi 15, Lightning Reflexes, Evasion, 28 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

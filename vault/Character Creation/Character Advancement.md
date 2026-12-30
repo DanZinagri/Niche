@@ -5,7 +5,7 @@ Table: Character Advancement
 
 | Character Level | Ability Score Points (maximum) | Feat(Type)                                                                                               | Initiative Bonus |
 | --------------- | ------------------------------ | -------------------------------------------------------------------------------------------------------- | ---------------- |
-| 1st             | 1 (1)                          | 1st (Any), 1st(Racial), 1st(Skill), Major Perk: 1 Minor Perk: 2; (1 Major Drawback or 2 Minor Drawbacks) | +0               |
+| 1st             | 1 (1)                          | 1st (Any), 1st(Racial), 1st(Skill), 2 bonus feats(Any); (1 Major or 2 Minor Drawbacks in place of a bonus feat) | +0               |
 | 2nd             | 3(1)                           | 1st(Talent)                                                                                              | +0               |
 | 3rd             | 4(2)                           | 2nd(Any)                                                                                                 | +0               |
 | 4th             | 6(2)                           | 2nd(Racial), 2nd(Talent)                                                                                 | +0               |
@@ -70,6 +70,9 @@ In addition there's a number of generic talents available to a character. See [[
 ## Feat Progression
 
 Characters gain a basic progression as they level of Racial, Skill, any a category of any feat.
+### Starting Feats
+
+At 1st level a character gains 2 bonus feats in addition to those listed below. These can be any type of feat that the character meets the prerequisites for. One of them may be given up to take [[Drawbacks/Drawbacks|drawbacks]].
 ### Any Feats
 
 A character gains a feat of any type they qualify for at every odd level (1st, 3rd, 5th, etc..). This type of feat can be any feat from Magic, Martial, Combat, Racial, Skill, or any other feat that the character meets the prerequisites for. Granting a character a total of 10 “Any” feats by 20th level.

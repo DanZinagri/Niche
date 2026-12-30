@@ -20,6 +20,10 @@ The combat rework is now written into the live pages. This page is the review li
 | [Magic Statistics](../../Rules/Magic%20Rules/Magic%20Statistics.md) | Resolving spells, spell save penalty |
 | [Armor and Shields](../../Items/Armor%20and%20Shields/Armor%20and%20Shields.md) | Armor Rating, Block, special features |
 | [Weapons](../../Items/Weapons/Weapons.md) | Range, reloading, nonproficiency |
+| [Character Creation](../../Character%20Creation/Character%20Creation.md) | Perks are gone, and 2 bonus feats at 1st level |
+| [Drawbacks](../../Drawbacks/Drawbacks.md) | Taken in place of a bonus feat |
+| [Fighter](../../Classes/Martial/Fighter/Fighter.md) | Signature Feat, Armed Expertise |
+| [Sense Motive](../../Skills/Mental%20Skills/Sense%20Motive.md) | Lowers Dodge, in place of Perception |
 
 New pages: [Melee](../../Skills/Physical%20Skills/Melee.md), [Ranged](../../Skills/Physical%20Skills/Ranged.md), [Spellcraft](../../Skills/Mental%20Skills/Spellcraft.md).
 
@@ -32,7 +36,7 @@ From your last message: Total Defense is removed. Dash is 2 AP, and can't be use
 Writing the full pages raised questions we hadn't discussed. I picked something for each so the pages read as complete rules. Items 1 to 5 matter most.
 
 1. **Feint no longer triggers sneak attack.** Feint now halves the target's Dodge instead of making it Flat-Footed, and Flat-Footed now only removes Dodge. Sneak attack and other abilities that need a Flat-Footed target no longer work off a Feint, unless you want to allow it. Greater Feint also needs rewording. Feint now costs 2 AP, and Improved Feint lowers this to 1.
-2. **Base Defense Bonus is gone.** It was half of Base Attack Bonus added to AC. Melee ranks now do that job for Parry, but nothing does it for Dodge. Defender, Defensive Mastery, and Armor Master still refer to it.
+2. **Base Defense Bonus is gone.** It was half of Base Attack Bonus added to AC. Melee ranks now do that job for Parry, but nothing does it for Dodge. Defender, Armor Master, and Adamantine Fortress still refer to it. Defensive Mastery did nothing without it, so it moved to [_drafts](../Feats/Defensive%20Mastery.md).
 3. **Armor Sacrifice is removed along with Armor Redirection**, as it needs armor hit points to be tracked. Both are used by Armor Master, some fighter and weapon master abilities, and three magic items, which now need something new.
 4. **Run no longer has its drawbacks.** I dropped the straight line, the ban on difficult terrain, and being Flat-Footed, since it now works like Dash. The limit on rounds of continuous running is kept. As the MP is added to your normal movement, a creature with a speed of 30 feet can move 150 feet in a turn (120 feet in heavy armor).
 5. **Losing 2 AP is now half of a turn** instead of two fifths. This affects Staggered, Nauseated, and Disabled, which I left at 2.
@@ -67,7 +71,7 @@ Saves as skills:
 21. **Mental and Resilience are now skills**, and Physical is gone. They work like combat skills: ranks + three times the ability modifier + 5 if trained. A character gets 1 free rank each level for either one, in place of the 2 save points per level, and can spend normal skill ranks on them. The free rank is my own number.
 22. **Maneuvers are resisted with MSB.** They were the main use of Physical saves, and still roll a d20 while Dodge is a percentage, so Dodge couldn't replace them directly. MSB(Agi) lets a creature use Agility in place of Strength.
 23. **Undead and constructs are immune to more.** They were immune to Resilience(End) but not Resilience(Psy). As there is only one Resilience now, they are immune to all of it.
-24. Analytical Mind (Intelligence for Mental) and Force of Spirit (Psyche for Resilience) are new minor perks. Force of Personality does the same with Psyche for Mental but is a major perk, so it may be worth lowering.
+24. Analytical Mind (Intelligence for Mental) and Force of Spirit (Psyche for Resilience) are new. Like Force of Personality (Psyche for Mental), they are now skill feats.
 25. Great Fortitude, Steel Mind, and Lightning Reflexes still give +2, which is now only 2%. I suggest +5.
 26. Creatures and companions have one good save (ranks equal to Hit Dice) and one bad save (half).
 
@@ -87,17 +91,17 @@ Converting old saves in 80 notes:
 Rank cap of twice your level:
 
 34. **The cap applies to every skill**, including Mental, Resilience, and normal skills. Free ranks count towards it, so a martial character can buy 1 more rank of Melee each level. Casting levels count half as much for Melee and Ranged, as before, and martial levels count half as much for Spellcraft.
-35. **Extra Melee ranks only help against Parry.** They do nothing against Dodge, so a creature that only Dodges is as hard to hit as before. Perception does that job (item 39).
+35. **Extra Melee ranks only help against Parry.** They do nothing against Dodge, so a creature that only Dodges is as hard to hit as before. Sense Motive does that job (item 39).
 36. **Everything that scales with ranks arrives sooner** for a character that keeps Melee at the cap: Power Stance's first increase comes at 4th level instead of 8th. MSB is half your ranks, so it grows twice as fast too. The same goes for Spellcraft and save penalties.
 37. The 17 feats that needed 1 rank now need 2. A fighter has to buy a rank at 1st level to take one. A character with only casting levels can't until 2nd level.
 38. Creatures don't buy ranks, so theirs haven't changed. The Math section below still assumes 1 rank each level.
 
-Perception and Feint:
+Sense Motive and Feint:
 
-39. **Half of your Perception skill bonus counts as Dodge Reduction** on melee, ranged, and spell attacks. Half is my number. All of it would take over 80% off Dodge at 40th level with maximum ranks, leaving no one able to Dodge. Half takes off about 45%, which is still a lot.
+39. **Half of your Sense Motive skill bonus counts as Dodge Reduction** (it was Perception at first) on melee, ranged, and spell attacks. Half is my number. All of it would take over 80% off Dodge at 40th level with maximum ranks, leaving no one able to Dodge. Half takes off about 45%, which is still a lot.
 40. **It doesn't apply to area effects**, as nobody is aiming at the target. Bonuses for certain checks, such as noticing hidden creatures, don't count either.
 41. **Feint only halves Dodge**, no longer Parry or Block. There is no second skill that lowers Dodge in melee, as Feint only works in melee and does that job.
-42. Anything that raises Perception is now also an accuracy bonus, such as the High Elf's +4 or Honed Senses. The Math section below assumes no Perception.
+42. Anything that raises Sense Motive is now also an accuracy bonus, such as Lie Detector. Sense Motive also resists Feint, so one skill both helps you hit and protects your Dodge. This matters a lot for creatures: in the prototype, a two-weapon fighter wins 58% of runs if wolves have no ranks in it, and 22% if they gain one each Hit Die. Fighters in heavy armor barely notice. The Math section below assumes no Sense Motive.
 
 Converting the remaining save attacks (110 notes):
 
@@ -111,6 +115,31 @@ Converting the remaining save attacks (110 notes):
 50. Items, poisons, diseases, drugs, and hazards that list a **DC** keep it. The save penalty is twice the amount above 10.
 51. **Bloodied Sight** (Weapon Master) allows a second Dodge, as it was a Physical save. **Telekinetic Lift** uses Resilience, like Implosion.
 52. Bonuses to a creature's own saves, such as +4 against fear, are still the old size (see item 25). They're worth a fifth of what they were.
+
+Perks became feats (all decided):
+
+53. (Decided) **Characters gain 2 bonus feats at 1st level** in place of 1 major perk and 2 minor perks. This is the rate the Extra Perk feat used: 1 major perk or 2 minor perks for a feat. Creatures start with 4 feats in place of 2 feats and the same perks.
+54. **Where each perk went:**
+    - Combat: Weapon Finesse, Agile Strike, Combat Reflexes, Guided Hand, Hulking Hurler.
+    - Martial: Canny Defense, Insightful Dodge, Steel Body, Supernatural Fortification, Mental Alacrity, Agile Maneuvers, Martial Focus, Efficient Packer, Undaunted.
+    - General: Perceptive Precognition.
+    - Skill: the other 15.
+55. **Removed**: Additional Feat, Additional Perks, Extra Perk, Wisdom of the Ages (skill points already use your best mental score), and the Armor Master and Weaponmaster perks (the proficiency feats cover them). They're in [_drafts](../Perks/Perks.md).
+56. **Only one unarmored defense feat works at a time** (Canny Defense, Insightful Dodge, Steel Body, Supernatural Fortification). They could all be taken as feats, and would add up to more Dodge than the cap.
+57. **Drawbacks** are kept: 1 major or up to 2 minor, in place of one of the 2 bonus feats.
+58. Feats that change the ability of skills of your choice can't pick combat skills. Otherwise Wisdom in the Flesh could do more than Weapon Finesse.
+
+Base Attack Bonus and attack rolls (all decided except 64):
+
+59. **Signature Feat** counts your ranks as 5 higher, and 10 higher from 10th level. The second increase is my number, as it also matched the first before. It only works on feats that depend on Melee or Ranged ranks. Armed Expertise is +2 ranks for each +1 it gave.
+60. **Weapon Finesse** changes the ability used for the Melee skill, so it affects your own Parry and the Parry of those you attack. Guided Hand and Hulking Hurler work the same way.
+61. **Sorcerer bloodlines** list free Melee and Ranged ranks in place of Base Attack Bonus: one each level for Demonic, one every 2 levels for Angelic, Draconic, and Phoenix, and none for Shoggoth. Creatures gain three quarters of their Hit Dice, and companions all of them.
+62. **"At your highest base attack bonus"** is now simply an attack. A further -5 became -25.
+63. **Temporary bonuses to attack rolls became 5% per point.** This includes Rage (+5 attacks, -10 defenses), Aim, Rogue's Insight, and Frenzy (+20). Rage and Rogue's Insight improve by another 5 at a time, so check them at high levels. Weapon Training and enhancement bonuses stay at 1%.
+64. **A natural 1 on an attack** (poisoning yourself, breaking wooden weapons) is now a roll of 96 or higher to hit, or a defense roll of 5 or lower. **Review again later**, as these effects may not suit the new rolls. Used by [Poisons](../../Items/Poisons/Poisons.md), alchemical cartridges in [Weapons](../../Items/Weapons/Weapons.md), [Plant Realm](../../Classes/Magic/Druid/Druidic%20Realms/Plant%20Realm/Plant%20Realm.md), and [Grim Knight](../../Classes/Hybrid/Grim%20Knight/Grim%20Knight.md).
+65. **Rolling an attack twice** in melee means the target rolls its defenses twice. The rule is new, in [Combat Statistics](../../Rules/Combat%20Rules/Combat%20Statistics.md).
+66. **The Parry feat** lets you spend a Reaction to roll Parry again. This only stands in until you decide what it should do.
+67. **Orc Weapon Expertise** gave +2 to confirm critical hits, which no longer happens. It's now 2 extra damage on a critical hit.
 
 # Still Uses the Old Rules
 

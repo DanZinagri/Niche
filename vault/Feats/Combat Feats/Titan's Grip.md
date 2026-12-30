@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Str 18, Giant’s Grip, Base Attack Bonus +16
+prerequisite: Str 18, Giant’s Grip, 32 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

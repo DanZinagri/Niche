@@ -5,10 +5,9 @@ tags:
 PageType: Class
 HitDie: d12
 Type: Martial
-BAB: 1
 share: true
 title: Weapon Master
-Prerequisites: Fighter 5th, BAB +3
+Prerequisites: Fighter 5th, 6 ranks in Melee or Ranged
 ---
 # Class Details
 Hit Die:  `= this.HitDie`
@@ -76,8 +75,8 @@ You may only select one of the following effects to apply when dealing damage of
 - Destructive Blow (Bludgeoning): The Weapon Master may double his Weapon Training bonus to damage for the purposes of calculating the damage dealt to objects and sunder maneuvers.
 - Bypass Armor (Piercing): When dealing piercing damage the weapon master may spend one stamina to deny the target the ability to use their Armor Redirection and Armor Sacrifice ability against the attack.
 - Devastating Thrust (Piercing): When dealing piercing damage with a weapon, the Weapon Master gain a +1 bonus to damage rolls for all piercing weapon damage made until the start of the Weapon Master's next turn. This effect only occurs after damage has been dealt and is applied to further attacks made in the turn, in addition this bonus may stack with itself.
-- Jugular Slice (Slashing): When you make a critical hit with slashing damage the Weapon Master causes additional bleed damage equal to the weapon's damage dice. This bleed lasts for 1 minute per Weapon Master level and treats the Weapon Master's BAB as 5 points higher for the purposes of determining the difficulty to remove this bleed.
-- Bloodied Sight (Slashing): When dealing slashing damage with a weapon, the Weapon master may spend 1 Stamina to strike near the target's eyes. The foe must succeed at a second Dodge or take 1 point of bleed damage and gain the blinded condition until the bleed is successfully removed. For each degree of failure treat the Weapon Master's BAB as 1 higher for the purposes of determining the difficulty to remove this bleed effect.
+- Jugular Slice (Slashing): When you make a critical hit with slashing damage the Weapon Master causes additional bleed damage equal to the weapon's damage dice. This bleed lasts for 1 minute per Weapon Master level and the difficulty to remove this bleed is 5 higher.
+- Bloodied Sight (Slashing): When dealing slashing damage with a weapon, the Weapon master may spend 1 Stamina to strike near the target's eyes. The foe must succeed at a second Dodge or take 1 point of bleed damage and gain the blinded condition until the bleed is successfully removed. The difficulty to remove this bleed is 1 higher for each degree of failure.
 
 Should the Weapon Master spend the stamina to cause the weapon to count as all 3 damage types at once, the Weapon Master may spend an additional stamina to apply one bonus of each damage type from the above list.
 ## Weapon Mastery

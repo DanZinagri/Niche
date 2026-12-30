@@ -11,7 +11,7 @@ Finally this system is to help make the monsters more compatible with character 
 List of Creature Classes:
 
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Class", HitDie, BAB, Type 
+Table without ID "[[" + file.name + "]]" AS "Class", HitDie, Type 
 FROM #CreatureClass 
 Sort Name ascending
 ```

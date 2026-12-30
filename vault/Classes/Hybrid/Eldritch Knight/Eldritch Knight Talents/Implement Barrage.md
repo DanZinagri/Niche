@@ -4,7 +4,7 @@ prerequisite: Implement Channeler style, Two-Weapon Fighting
 tags:
   - Eldritch-Knight
   - Eldritch-Knight-Talents
-description: If the eldritch knight is wielding an implement in each hand she may treat them as light weapons for the purposes of two-weapon fighting penalties. In addition when making attacks with an implement in her main and off-hand as part of a focused attack she may make a bonus attack at her highest base attack bonus -5.
+description: If the eldritch knight is wielding an implement in each hand she may treat them as light weapons for the purposes of two-weapon fighting penalties. In addition when making attacks with an implement in her main and off-hand as part of a focused attack she may make a bonus attack at a -25 penalty.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

@@ -4,7 +4,7 @@ tags:
   - Sorcerer-Bloodline
   - Sorcerer
 HitDie: d8
-BAB: 0.75
+MeleeRanks: 'Every 2 levels'
 BCB: 1
 title: Angelic
 ---
@@ -13,7 +13,7 @@ Your lineage is that of angels. Similar to Nephilim your heritage is that of hea
 ## Ability Adjustments
 The Angelic Bloodline adjusts the following sorcerer progressions:
  - **Hit Dice:** d8
- - **Base Attack Bonus:** Mid (.75)
+ - **Free Ranks in Melee and Ranged:** 1 rank in each every 2 levels
  - **Base Caster Bonus:** High (1)
 
 ## Bloodline Implement
@@ -38,7 +38,7 @@ You attain the senses of an Angel, in addition becoming attuned to the suffering
 You sprout a pair of feathery angelic wings and a halo. These wings grant the sorcerer a fly speed of 60 feet with average maneuverability. If the sorcerer already has a pair of wings this fly speed improves by 30 feet and the maneuverability improves to good. The sorcerer gains a halo, increasing the light level around them by 2 steps to a maximum of bright within an area of 30 feet. If the sorcerer already has the halo from the Nephilim race feat he instead increases the light level by 3 steps.
 
 ## Actualized Power - Heaven's Guidance
-You begin to find your power helping guide your actions. A number of times per day equal to your CAM, you can reroll any one ability check, attack roll, skill check, or saving throw you just made as a reaction. You must decide to use this ability after the die is rolled, but before the results are revealed. You must take the second result, even if it is worse.
+You begin to find your power helping guide your actions. A number of times per day equal to your CAM, you can reroll any one ability check, attack, skill check, or saving throw you just made as a reaction. You must decide to use this ability after the die is rolled, but before the results are revealed. You must take the second result, even if it is worse.
 
 ## Bloodline Aspect - Divine Transformation
 The sorcerer briefly takes on the appearance of the divine, causing creatures to recoil from its glory. The sorcerer may spend a spell point as a 2 AP action to affect hostile creatures within 60 feet of the sorcerer. Each creature must attempt both a Dodge and a Mental save. A creature that fails to Dodge becomes blinded for 1d4+1 rounds. A creature that fails the Mental save becomes shaken for 1d4+1 rounds. Creatures who succeed at either against this ability become immune to additional uses of the ability for 24 hours. Creatures without sight are immune to this ability.

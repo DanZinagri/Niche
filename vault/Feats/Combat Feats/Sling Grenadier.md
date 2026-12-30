@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Rapid Reload, Base Attack Bonus +4
+prerequisite: Rapid Reload, 8 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

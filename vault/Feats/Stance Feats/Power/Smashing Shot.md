@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Power Stance, Base Attack Bonus +6
+prerequisite: Power Stance, 12 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

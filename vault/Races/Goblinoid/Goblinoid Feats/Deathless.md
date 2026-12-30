@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Str 13, End 17, Diehard, Unnatural Resolve, Base Attack Bonus +12, Goblinoid(Orc)
+prerequisite: Str 13, End 17, Diehard, Unnatural Resolve, 24 ranks in Melee or Ranged, Goblinoid(Orc)
 share: 
 tags:
   - Feat

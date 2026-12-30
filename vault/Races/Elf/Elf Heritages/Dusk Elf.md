@@ -6,7 +6,7 @@ size: Medium
 base_speed: 30 Feet
 starting_languages: Common, Elven
 special_vision_types: Darkvision 30
-trait: Dusk Elves gain a +4 bonus to stealth checks, as well as a +1 racial bonus to attack rolls against creatures within dim light or darkness.
+trait: Dusk Elves gain a +4 bonus to stealth checks, as well as a +5 racial bonus to attacks against creatures within dim light or darkness.
 mixed_blood_trait: Mixed Blood Secondary Dusk Elves gain Dimvision 30; or improve their existing Dimvision by 15 feet.
 tags:
   - Races

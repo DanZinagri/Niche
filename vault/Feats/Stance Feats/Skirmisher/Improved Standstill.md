@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Skirmisher Stance, Standstill, Base Attack Bonus +4
+prerequisite: Skirmisher Stance, Standstill, 8 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

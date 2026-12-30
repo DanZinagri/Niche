@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Agi 13, Lightning Reflexes, Base Attack Bonus +8
+prerequisite: Agi 13, Lightning Reflexes, 16 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

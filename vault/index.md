@@ -20,8 +20,7 @@ This site is a reference for the system for the Niche Tabletop Roleplaying Game.
 - [[Character Creation/Character Advancement|Character Advancement]]
 - [[Rules/Basic Rules/Ability Scores|Ability Scores]]
 - [[Skills/Skills|Skills]]
-- [[Perks/Perks|Perks]]
-- [[Perks/Drawbacks/Drawbacks|Drawbacks]]
+- [[Drawbacks/Drawbacks|Drawbacks]]
 
 </div>
 

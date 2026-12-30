@@ -1,6 +1,6 @@
 ---
 fileClass: Feat
-prerequisite: Two-Weapon Fighting, Improved Two-Weapon Fighting, Base Attack Bonus +14
+prerequisite: Two-Weapon Fighting, Improved Two-Weapon Fighting, 28 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

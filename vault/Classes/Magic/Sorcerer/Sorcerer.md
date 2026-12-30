@@ -67,7 +67,7 @@ A sorcerer gains a magic talent according to their talents column (gaining ¾ of
 
 ## Bloodline (Su)
 
-At 1st level, a sorcerer unlocks the power of his bloodline, a representation of innate magic gained through ritual or familial lineage that the sorcerer has learned to tap into. The sorcerer selects a single bloodline, the bloodline determines much about the sorcerer’s capabilities and progression going as far as changing his BCB, BAB, and even Hit dice. These are each listed on the selected bloodline, and apply immediately to the sorcerer upon acquisition. If a bloodline power calls for a saving throw its save penalty is three times his CAM + half his SPB; the sorcerer may add any enhancement bonuses from his implement to this save penalty.
+At 1st level, a sorcerer unlocks the power of his bloodline, a representation of innate magic gained through ritual or familial lineage that the sorcerer has learned to tap into. The sorcerer selects a single bloodline, the bloodline determines much about the sorcerer’s capabilities and progression going as far as changing his BCB, free ranks in Melee and Ranged, and even Hit dice. These are each listed on the selected bloodline, and apply immediately to the sorcerer upon acquisition. If a bloodline power calls for a saving throw its save penalty is three times his CAM + half his SPB; the sorcerer may add any enhancement bonuses from his implement to this save penalty.
 
 For a complete listing of sorcerer bloodlines, see [[Sorcerer Bloodlines]]
 
@@ -98,7 +98,7 @@ At 7th level, a sorcerer gains the bloodline senses of his bloodline. In additio
 
 ## Bloodline Suppression (Su)
 
-At 7th level, the sorcerer learns to temporarily suppress the power of his bloodline and suppress any visual traits of his bloodline. As a 4 AP action the sorcerer suppresses all abilities of his bloodline, losing access to any traits or powers of his bloodline. While in this state the sorcerer maintains any granted spells, BAB, and HIt dice adjustments of his bloodline, but has the BCB of a sorcerer without his bloodline and loses any other bloodline specific BCB adjustments. During this state creatures cannot spot or identify his bloodline aspects nor can they attempt to identify his bloodline. Ending this effect is a full-round action; the sorcerer may reduce this to a move action but is then staggered on his next turn.
+At 7th level, the sorcerer learns to temporarily suppress the power of his bloodline and suppress any visual traits of his bloodline. As a 4 AP action the sorcerer suppresses all abilities of his bloodline, losing access to any traits or powers of his bloodline. While in this state the sorcerer maintains any granted spells, ranks in Melee and Ranged, and HIt dice adjustments of his bloodline, but has the BCB of a sorcerer without his bloodline and loses any other bloodline specific BCB adjustments. During this state creatures cannot spot or identify his bloodline aspects nor can they attempt to identify his bloodline. Ending this effect is a full-round action; the sorcerer may reduce this to a move action but is then staggered on his next turn.
 
 ## Greater Bloodline Trait (Su)
 

@@ -38,7 +38,7 @@ If a weapon applies a special effect (such as dealing fire damage) it may apply 
 
 # Weapon Enhancement
 
-Weapons are enhanced to become more accurate and deliver more damage, having an enhancement bonus from their equipped gem ranging +1 to +5. These bonuses are applied to both the attack and damage rolls of the weapon when used in combat.
+Weapons are enhanced to become more accurate and deliver more damage, having an enhancement bonus from their equipped gem ranging +1 to +5. These bonuses are applied to both the attacks and damage rolls of the weapon when used in combat.
 
 The cost of enhancing an enhancement gem and an enhancement seal is the same following the below chart. Each scaling from +1 to +5. The cost formula is Bonus ^ 4 x 200 making the chart as follows:
 
@@ -56,7 +56,7 @@ Because the special abilities are separate a weapon could be made as follows:
 - Example2: A +1 Vorpal Longsword would have a final cost of 125215gp; 15gp for the longsword, 200gp for the +1 and 125000gp for the Vorpal which has a +5 special ability cost.
 ## Enhancing Shields
 
-Shields are primarily treated as weapons first for the purposes of crafting, enhancement, and masterwork abilities, though enhancements and modifications may exist that can only affect shields. In addition the weapon enhancement bonus is applied to its shield granting shields a +1 enhancement bonus to attack rolls, damage rolls, and to the shield’s shield bonus.
+Shields are primarily treated as weapons first for the purposes of crafting, enhancement, and masterwork abilities, though enhancements and modifications may exist that can only affect shields. In addition the weapon enhancement bonus is applied to its shield granting shields a +1 enhancement bonus to attacks, damage rolls, and to the shield’s Block.
 
 ## Enhancing Double & Combination Weapons
 
@@ -84,7 +84,7 @@ Characters who are prohibited from wearing armor may choose to enhance their clo
 
 # Implement Enhancement
 
-Implements are enhanced to boost the accuracy and potency of spells, having an enhancement bonus from their equipped gem ranging +1 to +5. These bonuses are applied to both the attack and damage rolls of spells cast while wielding it that require an attack roll and/or deal damage, while also granting this bonus to the save penalty of spells.
+Implements are enhanced to boost the accuracy and potency of spells, having an enhancement bonus from their equipped gem ranging +1 to +5. These bonuses are applied to both the attacks and damage rolls of spells cast while wielding it that make an attack and/or deal damage, while also granting this bonus to the save penalty of spells.
 
 You do not gain the benefits of implement special abilities for wielding two implements at once; in addition once you use a implement with a seal of implement special abilities (such as extra spell and extra talent), you cannot benefit from a different seal's implement special abilities for 8 hours.
 

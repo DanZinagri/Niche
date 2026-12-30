@@ -5,7 +5,7 @@ prerequisite: Sneak Attack
 tags:
   - Rogue-Talent
   - Rogue
-description: Whenever a rogue deals sneak attack damage to a creature they take a –1 penalty on attack rolls. At 5th level and every 5 levels thereafter, the penalty on attack rolls increases by an additional –1. This effect lasts for 1 round, and additional applications do not stack, but increase the duration by 1 round.
+description: Whenever a rogue deals sneak attack damage to a creature they take a -5 penalty on attacks. At 5th level and every 5 levels thereafter, the penalty on attacks increases by an additional -5. This effect lasts for 1 round, and additional applications do not stack, but increase the duration by 1 round.
 special:
 ---
 ```dataviewjs

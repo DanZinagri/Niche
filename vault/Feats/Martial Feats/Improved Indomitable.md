@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Foc 15, Steel Mind Indomitable, Base Attack Bonus +14
+prerequisite: Foc 15, Steel Mind, Indomitable, 28 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

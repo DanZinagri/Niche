@@ -29,7 +29,7 @@ Through a much more scientific approach you’ve learned to identify the effects
 
 ### Provide First Aid
 
-You can use first aid to save a dying creature. If a creature is at negative hit points you can make them stable. A stable character does not regain hit points but does not lose further hit points until they take damage again while negative. First Aid can also be used to stop any bleed status ailment, but the DC then varies based on the attacker (usually 10+ the Base Attack Bonus of the attacker + their strength or dexterity modifier).
+You can use first aid to save a dying creature. If a creature is at negative hit points you can make them stable. A stable character does not regain hit points but does not lose further hit points until they take damage again while negative. First Aid can also be used to stop any bleed status ailment, but the DC then varies based on the attacker (usually 10 + half the attacker’s ranks in the combat skill used + their Strength or Agility modifier).
 
 You may retry first aid even if you fail, as long as the creature remains alive.
 

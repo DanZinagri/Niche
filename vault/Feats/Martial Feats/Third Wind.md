@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Stamina, Base Attack Bonus +8
+prerequisite: Stamina, 16 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

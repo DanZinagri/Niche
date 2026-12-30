@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Duelist Stance, Base Attack Bonus +6
+prerequisite: Duelist Stance, 12 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

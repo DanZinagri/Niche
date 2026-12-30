@@ -27,7 +27,7 @@ Combat skill bonus = ranks + three times the ability modifier + 5 if trained + o
 | Ranged     | Agility                  | Hitting with ranged attacks                                               |
 | Spellcraft | Casting ability modifier | Hitting with spells that make a ranged attack, and overcoming saving throws |
 
-An ability that allows a creature to use a different ability modifier on attacks with a weapon, such as the Weapon Finesse minor perk, applies to the combat skill when using that weapon.
+An ability that allows a creature to use a different ability modifier on attacks with a weapon, such as the Weapon Finesse feat, applies to the combat skill when using that weapon.
 
 #### Combat Skill Ranks
 
@@ -38,6 +38,7 @@ A creature gains free ranks in combat skills depending on the type of each class
 | Martial    | 1 rank in Melee and 1 rank in Ranged                                |
 | Hybrid     | 1 rank in Melee, Ranged, or Spellcraft, chosen when the level is gained |
 | Casting    | 1 rank in Spellcraft                                                |
+| Creature   | 3 ranks in Melee and 3 ranks in Ranged for every 4 levels (rounded down, minimum 1) |
 
 A creature may also invest physical skill ranks into Melee and Ranged, and mental skill ranks into Spellcraft.
 
@@ -61,7 +62,7 @@ Save skill bonus = ranks + three times the ability modifier + 5 if trained + oth
 
 At each level, including 1st, a creature gains 1 free rank in either Mental or Resilience, chosen when the level is gained. This is in addition to its normal skill ranks. A creature may also invest mental skill ranks into Mental, and physical skill ranks into Resilience. As with other skills, a creature can never have more ranks in a save skill than twice its total number of Hit Dice, including its free ranks.
 
-A perk that changes the ability modifier of skills of your choice, such as Knowledge of Ages, cannot be used to select a save skill.
+A feat that changes the ability modifier of skills of your choice, such as Knowledge of Ages, cannot be used to select a save skill or a combat skill.
 
 ### Trained Vs Untrained
 

@@ -25,7 +25,7 @@ A creature’s chance to succeed at a saving throw can never be higher than 75%.
 
 The bonus of a save skill is its ranks + three times the ability modifier + 5 if trained + other modifiers. See the [[Skills]] page for how a creature gains ranks in its save skills.
 
-Some perks allow a creature to use a different ability modifier for a save skill, such as Analytical Mind and Force of Spirit.
+Some feats allow a creature to use a different ability modifier for a save skill, such as Analytical Mind and Force of Spirit.
 
 ### Save Penalty
 

@@ -7,7 +7,7 @@ This page details a number of common rules a player may run into. This is simila
 
 ## Always Round Down
 
-Unless otherwise specified this system assumes a creature will always round down to the nearest whole number when dealing with anything that would result in a fraction or decimal. The best example of this is BAB when a character with 1.25, 1.5, or even 1.75 BAB regardless is treated as having a 1 BAB.
+Unless otherwise specified this system assumes a creature will always round down to the nearest whole number when dealing with anything that would result in a fraction or decimal. For example, a character with 7 ranks in Melee who adds a quarter of those ranks to a damage roll would add 1.
 
 ## Specific Overrides General
 

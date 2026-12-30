@@ -45,10 +45,6 @@ Perception checks should be made in secret by the GM as a creature would not be 
 |Object is larger than you|-1 per 5 foot square it occupies beyond the first.|
 |Object is smaller than you|+1 per size below yours.|
 
-### Attacking
-
-When you make an attack, half of your Perception skill bonus (rounded down, minimum 0) is added to its Dodge Reduction. Bonuses that only apply to certain Perception checks do not count. See [[Combat Statistics]] for more information.
-
 ## Action/Retry
 
 Most Perception checks are made in reaction to something as some sort of stimulus (such as a creature approaching). Intentionally searching for stimulus is a 2 AP action.

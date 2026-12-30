@@ -2,7 +2,7 @@
 share: true
 tags: ['Sorcerer-Bloodline', 'Sorcerer']
 HitDie: 'd12'
-BAB: 1
+MeleeRanks: 'Every level'
 BCB: .5
 title: Demonic
 ---
@@ -11,7 +11,7 @@ Similar to that of tieflings your heritage involves that of a demonic elemental,
 ## Ability Adjustments
 The Angelic Bloodline adjusts the following sorcerer progressions:
  - **Hit Dice:** d12
- - **Base Attack Bonus:** Full (1)
+ - **Free Ranks in Melee and Ranged:** 1 rank in each every level
  - **Base Caster Bonus:** Low (0.5)
 
 ## Bloodline Implement

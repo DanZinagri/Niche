@@ -5,7 +5,7 @@ cost: 35000
 bcb: 10
 weight: 6
 tags: ['Magic-Items','Body-Slot-Magic']
-effect: The wearer of this vest as a reaction may add the wearer’s Psyche modifier (minimum 4) to a single % roll they are making against miss chance for an attack roll or against spell resistance. If an ability would allow for a reroll this benefit only applies to a single roll and an additional reaction must be spent to benefit the reroll.
+effect: The wearer of this vest as a reaction may add the wearer’s Psyche modifier (minimum 4) to a single % roll they are making against miss chance for an attack or against spell resistance. If an ability would allow for a reroll this benefit only applies to a single roll and an additional reaction must be spent to benefit the reroll.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

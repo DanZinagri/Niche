@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Improved Grapple, Base Attack Bonus +4
+prerequisite: Improved Grapple, 8 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

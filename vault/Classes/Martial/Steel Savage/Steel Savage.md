@@ -5,7 +5,6 @@ tags:
 PageType: Class
 HitDie: d12
 Type: Martial
-BAB: 1
 share: true
 title: Steel Savage
 Prerequisites: Barbarian 4th, Fighter 4th, Battle Focus Fighter Talent
@@ -60,7 +59,7 @@ At 3rd level and every 3 levels thereafter the Steel Savage gains access to addi
 See [[Steel Savage Aggressions]] for a listing of Aggression available to the Steel Savage.
 ## Steel Body
 
-At 3rd level, the Steel Savage learns to further enhance his durability, adding his levels in Steel Savage to hit maximum hit points. In addition while in a Steel Rage the Steel Savage gains a +1 Bonus to Physical and Reliance Saves, improving by an additional +1 for every 5 levels in Steel Savage you possess.
+At 3rd level, the Steel Savage learns to further enhance his durability, adding his levels in Steel Savage to his maximum hit points. In addition while in a Steel Rage the Steel Savage gains a +1 Bonus to Physical and Reliance Saves, improving by an additional +1 for every 5 levels in Steel Savage you possess.
 ## Steel Fury
 
 At 4th level, while in a Steel Rage, anytime the steel savage uses an ability that would reduce the duration of battle focus, and by extension the Steel Rage,  the Steel Savage may instead use his Fury pool to pay for the ability, spending 1 fury per round the ability would cost.

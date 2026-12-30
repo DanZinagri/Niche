@@ -3,7 +3,7 @@ name: Improved Telekinetic Equipment
 share: true
 prerequisite: Telekinetic Equipment Specialization, Blade Binder 8th
 tags: ['Binder-Specialization', 'Blade-Binder']
-description: In addition when taking the full attack action with his telekinetic equipment he may make one additional attack at his highest base attack bonus.
+description: In addition when taking the full attack action with his telekinetic equipment he may make one additional attack.
 special: If the blade binder is using Telekinetic Orbit, he gains a number of additional reactions per round equal to his Psyche modifier, but these additional reactions may only be spent on attacks of opportunity for weapons within his orbit.
 ---
 ```dataviewjs

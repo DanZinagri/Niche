@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: End 13, Great Fortitude, Base Attack Bonus +8
+prerequisite: End 13, Great Fortitude, 16 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

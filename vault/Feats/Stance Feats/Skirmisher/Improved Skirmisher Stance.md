@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Skirmisher Stance, Base Attack Bonus +3
+prerequisite: Skirmisher Stance, 6 ranks in Melee or Ranged
 share: 
 tags:
   - Feat
