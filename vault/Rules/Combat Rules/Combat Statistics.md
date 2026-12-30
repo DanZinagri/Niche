@@ -3,86 +3,47 @@ share: true
 ---
 This section details the dice rolls and statistics that determine success in combat.
 
-## Attack Roll
+## Percentile Checks
 
-An attack roll represents a creature’s attempt to strike another creature, when making an attack roll a creature rolls a d20 and adds their attack bonus. If your result equals or beats the target’s Armor Check, you hit and deal damage.
+Attacks, defenses, and most saving throws are made as a percentile check. A percentile check has a chance of success, written as a percentage. Roll a d100; if the result is equal to or lower than the chance, the check succeeds. A result of 00 is read as 100.
 
-## Attack Bonus
+A creature with a chance of 100% or higher succeeds without rolling. A creature with a chance of 0% or lower fails without rolling.
 
-Your attack bonus with a melee weapon is:
+Bonuses and penalties to a percentile check are added to or subtracted from the chance, not the result of the die.
 
-Base attack bonus + Strength modifier + size modifier
+### Degrees of Success
 
-Your attack bonus with a ranged weapon is:
+Every full 10 points between the result of a percentile check and its chance is one degree of success, or one degree of failure if the check failed. When an effect refers to the degrees of success of an attack or a save attack, use the degrees by which the target failed its defense or saving throw.
 
-Base attack bonus + Agility modifier + size modifier + range penalty
+## Resolving an Attack
 
-Other miscellaneous modifiers exist that may add or subtract from this value in the final attack roll; in addition some abilities, such as the weapon finesse minor perk, may change the ability score modifier used in these calculations.
+1. **Hit**: A melee attack hits automatically. A ranged attack must succeed at a percentile check to hit.
+2. **Defend**: If the attack hits, the target attempts each defense it qualifies for: Dodge, then Parry, then Block. The first success avoids the attack, and no further defenses are rolled.
+3. **Critical Hit**: If every defense fails, check the last defense rolled against the weapon's critical threat range.
+4. **Damage**: Roll damage, subtract the target's Damage Reduction and Armor Rating, and apply the remainder.
 
-### Base Attack Bonus (BAB)
+See the [[Attacks]] page for the difference between melee and ranged attacks.
 
-Base attack bonus is derived from a character's level in classes, determined by their class types. Base attack bonus is gained at different rates depending on the source. Base attack bonuses gained from different sources, such as when a character is a multiclass character, stack.
+### Chance to Hit
 
-- Martial: A character gains +0.5 base attack bonus per level in martial classes.
-- Hybrid: A character gains +0.5 base attack bonus per level in hybrid classes.
-- Casting: A character gains +0.25 base attack bonus per level in casting classes.
+A melee attack does not require a check to hit. The chance to hit with a ranged attack is:
 
-The following chart effectively shows the progression of a character's base attack bonus depending on their levels in types of classes (rounded down)
+50 + Ranged skill bonus + the weapon's enhancement bonus
 
-| Level | Casting Class | Martial & Hybrid Class |
-| ----- | ------------- | ---------------------- |
-| 1st   | +0.25         | +0.5                   |
-| 2nd   | +0.5          | +1                     |
-| 3rd   | +0.75         | +1.5                   |
-| 4th   | +1            | +2                     |
-| 5th   | +1.25         | +2.5                   |
-| 6th   | +1.5          | +3                     |
-| 7th   | +1.75         | +3.5                   |
-| 8th   | +2            | +4                     |
-| 9th   | +2.25         | +4.5                   |
-| 10th  | +2.5          | +5                     |
-| 11th  | +2.75         | +5.5                   |
-| 12th  | +3            | +6                     |
-| 13th  | +3.25         | +6.5                   |
-| 14th  | +3.5          | +7                     |
-| 15th  | +3.75         | +7.5                   |
-| 16th  | +4            | +8                     |
-| 17th  | +4.25         | +8.5                   |
-| 18th  | +4.5          | +9                     |
-| 19th  | +4.75         | +9.5                   |
-| 20th  | +5            | +10                    |
-| 21st  | +5.25         | +10.5                  |
-| 22nd  | +5.5          | +11                    |
-| 23rd  | +5.75         | +11.5                  |
-| 24th  | +6            | +12                    |
-| 25th  | +6.25         | +12.5                  |
-| 26th  | +6.5          | +13                    |
-| 27th  | +6.75         | +13.5                  |
-| 28th  | +7            | +14                    |
-| 29th  | +7.25         | +14.5                  |
-| 30th  | +7.5          | +15                    |
-| 31st  | +7.75         | +15.5                  |
-| 32nd  | +8            | +16                    |
-| 33rd  | +8.25         | +16.5                  |
-| 34th  | +8.5          | +17                    |
-| 35th  | +8.75         | +17.5                  |
-| 36th  | +9            | +18                    |
-| 37th  | +9.25         | +18.5                  |
-| 38th  | +9.5          | +19                    |
-| 39th  | +9.75         | +19.5                  |
-| 40th  | +10           | +20                    |
+A spell that makes a ranged attack uses the Spellcraft skill in place of Ranged, and the enhancement bonus of the caster's implement in place of a weapon's. See the [[Skills]] page for how combat skills are determined.
 
-#### Base Attack Bonus and Class Types
+For every full 10% the final chance to hit exceeds 100%, the attack's critical threat range is increased by 5%.
 
-Normally a character can simply follow the chart on their class to determine their base attack bonus, but when taking levels in both casting and Hybrid or Martial classes you need to add the base attack bonus progressions from the levels in each class type to determine the total base attack bonus. When adding 1/2 and 1/4 your BAB is calculated to the decimal point before being added together and then rounded down. This system is so a character does not feel obligated to take their levels at specific points.
+### Bonuses and Penalties to Attacks
 
-For example, without a fractional bonuses should a level 3 wizard multiclass into level 1 fighter their BAB would remain a +0 despite being level 4. With these fractional bonuses their BAB is in reality 0.75 meaning added together to martial class of 0.5 BAB their BAB becomes 1.5, rounded down becomes 1. This otherwise would have no benefit should a level 1 wizard multiclass into level 1 fighter, their BAB would be 0.75, which would mean it is still +0.
+Some effects and situations grant a bonus or penalty to an attack.
+
+- For a ranged attack, the bonus or penalty is applied to the chance to hit.
+- For a melee attack, a bonus is subtracted from all of the target's defenses against that attack, while a penalty is added to them.
 
 ## Critical Hits
 
-When the result of a d20 roll shows a 20 on the die, this is known as a natural 20. A natural 20 for an attack roll is always considered a hit, unless the defender also rolls a natural 20 on their armor check (see Automatic Hits and Misses below). If the total attack roll value would be capable of overcoming the defender’s AC normally (without relying on a natural 20 resulting in an automatic hit), the attack also becomes a critical hit. If the total attack roll result fails to overcome the defender’s AC, the attack does not become a critical hit. Attacks that exceed the defender’s AC result by four degrees of success or more result in an automatic critical hit, regardless of what the dice roll was.
-
-When a defender rolls a natural 20 on their AC an attack can no longer be an automatic hit and instead must be compared against the AC result of the defender to determine a hit if the attacker also rolled a natural 20. In addition, if the defender’s result is a natural 20, an attack against the defender cannot be a critical hit unless the resulting attack is a natural 20 and the attack exceeds the defender’s result by at least four degrees of success.
+An attack becomes a critical hit when the target's last defense roll fails and the result falls within the weapon's critical threat range. If the target does not attempt a defense, the attacker rolls a d100 and compares the result to the same range. An attack that is avoided by a defense is never a critical hit.
 
 ### Critical Multipliers
 
@@ -90,15 +51,23 @@ When an attack is a critical hit, usually this results in additional damage adde
 
 ### Critical Threat Range
 
-Some weapons have a critical threat range other than merely a natural 20, which allows for a critical threat to occur on a dice roll result other than 20. Critical threat range is specified in a weapon’s statistical breakdown, and if a weapon or attack does not specify a critical threat range it only threatens a critical hit on a natural 20. A dice roll below 20 is not considered an automatic hit even if it is within the critical threat range of the weapon, and must still overcome the defender’s armor check result to hit the defender; however, a confirmed hit using a die result within the weapon’s critical threat range results in a critical hit.
+A weapon's critical threat range is specified in its statistical breakdown. If a weapon or attack does not specify a critical threat range, its critical threat range is 20.
+
+| Critical Threat Range | d100 Result |
+| --------------------- | ----------- |
+| 20                    | 96-100      |
+| 19-20                 | 91-100      |
+| 18-20                 | 86-100      |
+
+Each increase of 1 to a weapon's critical threat range increases the range of results by 5.
 
 Examples:
 
-A +1 weapon with 1d8 base damage critical range of 19-20/x2 would threaten a critical hit on a die result of 19 or 20 (rather than just a natural 20) and on a confirmed critical hit would deal double weapon damage (2d8+2, plus additional modifiers). A weapon with a 18-20/x2 critical range would threaten a critical hit on a die result of 18, 19, or 20 and deal double weapon damage on a critical hit. A weapon with a 20/x3 critical range would only threaten a critical hit on a natural 20, but would deal triple weapon damage on a critical hit.
+A +1 weapon with 1d8 base damage and a critical range of 19-20/x2 strikes a creature with a 40% chance to Dodge and no other defenses. If the creature rolls a 72, the attack deals normal damage. If the creature rolls a 94, the attack is a critical hit and deals double weapon damage (2d8+2, plus additional modifiers).
 
 ### Spells and Critical Hits
 
-Any spell or other ability that requires an attack roll (whether melee or ranged) can critically hit if it also would deal damage on a successful hit. Unless otherwise specified, spells have a 20/x2 critical range and multiply both the spell’s base damage and the enhancement bonus of the implement for the purpose of determining the total damage of a critical hit. Spells that utilize save attack rolls or that simulate maneuvers cannot critically hit but might still be automatic successes on a natural 20.
+Any spell or other ability that makes an attack (whether melee or ranged) can critically hit if it also would deal damage on a successful hit. Unless otherwise specified, spells have a 20/x2 critical range and multiply both the spell’s base damage and the enhancement bonus of the implement for the purpose of determining the total damage of a critical hit. Spells that call for a saving throw, affect an area, or simulate maneuvers cannot critically hit.
 
 ## Stamina
 
@@ -112,81 +81,52 @@ Creatures with a Stamina or Mystic Pool may use the following abilities:
 - **Second Wind**: As a 2 AP action you may spend one stamina to grant yourself temporary hit points equal to your Endurance modifier multiplied by your MPB plus an additional 8; and these temporary hit points last for 1 minute. This ability may only be used if you’re injured and cannot raise your current hit points plus these temporary hit points to be higher than your total hit points. You must take a short rest before you use this ability again.
 - **Extra Effort**:As a reaction you may spend one stamina to add an additional 1d6 to a single Strength, Agility, or Endurance based skill check (such as swim or acrobatics). At 5 MPB may instead add 1d6 + ½ your base attack bonus to these rolls. This bonus may be added after the skill check has been made, but before the result of the roll has been revealed.
 - **Marching Stamina**: You may spend 1 stamina each time you fail a check to avoid becoming fatigued while performing a forced march to avoid the fatigued condition.
-- **Roll With It**: You may spend 1 stamina once per round as reaction to reroll a failed AC roll, though you must keep the new result even if its worse. If the new roll fails by one degree or less you may convert all the damage from the attack into nonlethal damage, failure by more than one degree converts half of the damage to nonlethal.<br>You may only use this ability while unarmored, unencumbered, and not carrying a shield.
-- **Unarmored Duelist**: On your turn, as long as you have at least 1 stamina, as reaction you may designate a single foe; once designated you may roll twice and take the better result on AC rolls against attacks originating from the designated target. This lasts until you designate a new target as a reaction.<br>You may only use this ability while unarmored, unencumbered, and not carrying a shield.
-## Armor Check (AC)
+- **Roll With It**: You may spend 1 stamina once per round as reaction to reroll a failed Dodge, though you must keep the new result even if its worse. If the new roll fails by one degree or less you may convert all the damage from the attack into nonlethal damage, failure by more than one degree converts half of the damage to nonlethal.<br>You may only use this ability while unarmored, unencumbered, and not carrying a shield.
+- **Unarmored Duelist**: On your turn, as long as you have at least 1 stamina, as reaction you may designate a single foe; once designated you may roll twice and take the better result on Dodge and Parry rolls against attacks originating from the designated target. This lasts until you designate a new target as a reaction.<br>You may only use this ability while unarmored, unencumbered, and not carrying a shield.
 
-Your Armor Check (AC) represents how hard it is for opponents to land a solid, damaging blow on you. When being attacked both the attacker’s attack roll result is compared against the defender’s AC result.. Similar to an attack roll a Armor Check is made by rolling a d20 and adding their AC bonus.
+## Defenses
 
-If the attacker rolls higher the attack is a success, if the defender rolls higher then the attack is a miss.
+When a creature is hit by an attack it attempts each defense it qualifies for in the order of Dodge, Parry, and Block, stopping at the first success. Defending does not require an action or a reaction. A creature that qualifies for more than one defense may roll them together, reading them in order.
 
-## AC Bonus
+| Defense | Chance                                                                               | Usable Against                          |
+| ------- | ------------------------------------------------------------------------------------ | --------------------------------------- |
+| Dodge   | 30 + three times your Agility modifier - the attack's Dodge Reduction                | Any attack, and most area effects       |
+| Parry   | 30 + your Melee skill bonus - the attacker's Melee skill bonus - the attack's Parry Reduction | Melee attacks, except touch attacks |
+| Block   | Set by the shield                                                                    | Any attack, except touch attacks        |
 
-Your AC (Armor Check) bonus is equal to the following:
+A creature's chance to succeed with a single defense can never be higher than 75%.
 
-Base Defense Bonus + armor bonus + shield bonus + Agility modifier + other modifiers
+A creature that is Flat-Footed, helpless, or unaware of an attack cannot attempt a defense against it.
 
-Note that armor limits your Agility bonus, so if you’re wearing armor, you might not be able to apply your whole Agility bonus to your AC (see Table: Armor and Shields).
+### Dodge and Parry Reduction
 
-Sometimes you can’t use your Agility bonus (if you have one). If you can’t react to a blow, you can’t use your Agility bonus to AC. If you don’t have a Agility bonus, your AC does not change.
+The enhancement bonus of a weapon counts as both Dodge Reduction and Parry Reduction, as does the enhancement bonus of an implement when making an attack with a spell. Some weapons are harder to avoid and list an additional amount, which is added to this.
+
+### Dodge
+
+Dodging is avoiding an attack entirely. A creature wearing heavy armor halves its chance to Dodge, after all other modifiers.
+
+When a creature is caught in an area effect that allows a Dodge, a success halves the damage and avoids any other effect. An ability such as Evasion causes a success to avoid the damage entirely.
+
+### Parry
+
+Parrying is turning a blow aside with a weapon. A creature must be wielding a melee weapon to Parry, and adds the enhancement bonus of that weapon to its chance. An unarmed strike or natural weapon may only be used to Parry other unarmed strikes and natural weapons. A creature cannot Parry a weapon made for a creature two or more size categories larger than itself.
+
+### Block
+
+Blocking is placing a shield between yourself and an attack. A creature must be wielding a shield to Block, and adds the enhancement bonus of that shield to its chance. The skill of the attacker does not affect a Block. See [[Armor and Shields]] for the Block of each shield.
 
 ### Other Modifiers
 
-Many other bonuses can modify a creature’s AC, below are some examples:
-
-- Enhancement Bonuses: Enhancement bonuses usually are not applied directly to AC, but rather are applied to one’s armor, natural armor, or shield to increase the bonus it provides.
-- Deflection Bonus: Magical deflection effects ward off attacks and improve your AC.
-- Natural Armor: If your race has a tough hide, scales, or thick skin you receive a bonus to your AC.
-- Dodge Bonuses: Dodge bonuses represent actively avoiding blows. Any situation that denies you your Agility bonus also denies you dodge bonuses. (Wearing armor, however, does not limit these bonuses the way it limits a Agility bonus to AC.) Unlike most sorts of bonuses, dodge bonuses stack with each other.
-- Size Modifier: You receive a bonus or penalty to your AC based on your size. (See the creature Size Chart under Basic Rules)
+- Deflection Bonus: Magical deflection effects ward off attacks. A deflection bonus is added to all of a creature's defenses.
+- Dodge Bonuses: Dodge bonuses represent actively avoiding blows, and are added to a creature's chance to Dodge. Unlike most sorts of bonuses, dodge bonuses stack with each other.
+- Size Modifier: You receive a bonus or penalty to your Dodge based on your size. (See the [[Creature Size]] chart under Basic Rules)
 
 ### Touch Attacks
 
 Some attacks may bypass armor, including shields and natural armor. The attacker need only touch a foe for such attacks to take full effect. The attacker makes a touch attack, which may be a melee or ranged touch attack based on the effect calling for the touch attack.
 
-When targeted by a touch attack your AC does not include any armor bonuses, shield bonuses, or natural armor bonuses (including any enhancement bonuses to these individual bonuses). This is normally tracked as a creature’s Touch AC Bonus for ease of calculation. All other modifiers, such as size, dodge bonuses, and other bonuses normally applied to an AC Bonus are still applied.
-
-### Base Defense Bonus (BDB)
-
-While leveling your AC will gain a passive bonus determined by your Base Attack Bonus.
-
-A base defense bonus is an AC bonus derived from creature's base attack bonus creature type and Hit Dice (or combination’s thereof). This bonus to AC is a dodge bonus. 
-
-Base Defense Bonus is calculated at 1/2 a creature's Base Attack Bonus. Some feats and abilities may boost a character’s base defense bonus progression or value. 
-
-| Base Attack Bonus | Base Defense Bonus |
-| ----------------- | ------------------ |
-| +1                | +0                 |
-| +2                | +1                 |
-| +3                | +1                 |
-| +4                | +2                 |
-| +5                | +2                 |
-| +6                | +3                 |
-| +7                | +3                 |
-| +8                | +4                 |
-| +9                | +4                 |
-| +10               | +5                 |
-| +11               | +5                 |
-| +12               | +6                 |
-| +13               | +6                 |
-| +14               | +7                 |
-| +15               | +7                 |
-| +16               | +8                 |
-| +17               | +8                 |
-| +18               | +9                 |
-| +19               | +9                 |
-| +20               | +10                |
-
-
-### Automatic Misses and Hits
-
-- A natural 1 on the attack roll, or a natural 20 from the defender is always a miss.
-- A natural 20 on the attack roll, or a natural 1 from the defender is always a hit.
-- A natural 20 from the attacker always hits and possible a critical hit
-- A natural 20 from both the attacker and defender is not a critical, and will simply use the higher value to determine the success of the attack.
-- A natural 1 from both the attacker and defender is not a failure either, and will simply use the higher value to determine the success of the attack.
-- If an attacker succeeds against the defender by 4 degrees of success, their attack is a threat, a critical hit.
-- If and attacker fails against a defender by 4 degrees or more, their attack is an automatic miss, even if the attack was a natural 20.
+The only defense a creature may attempt against a touch attack is Dodge. A touch attack ignores the target's Armor Rating, as well as any Damage Reduction granted by its armor or shield.
 
 ## Damage
 
@@ -198,19 +138,29 @@ If penalties reduce the damage result to less than 1, a hit still deals 1 point 
 
 ### Damage Reduction (DR)
 
-Some classes and creatures have the ability to ignore a portion to all of the damage they receive from a physical attack. The numerical part of damage reduction (DR) is the amount of damage the creature ignores from physical attack, usually an attack performed by a weapon or natural weapon dealing piercing, slashing, or bludgeoning damage; some damage may be untyped but still qualify as physical specified by the ability dealing the damage. Sometimes damage reduction represents instant healing. Sometimes it represents the creature’s tough hide or body. In either case, other characters can see that conventional attacks won’t work.
+Some creatures, abilities, and items are capable of ignoring a portion of the damage from a hit. The numerical part of damage reduction (DR) is the amount of damage ignored from each hit. This is followed by the types of damage it applies to, and any exceptions.
 
-Usually, a certain type of weapon can overcome this reduction. This information is separated from the damage reduction number by a slash. For example, DR 5/magic means that a creature takes 5 less points of damage from all weapons that are not magic. If a dash follows the slash, then the damage reduction is effective against any attack that does not ignore damage reduction.
+- DR 5 (physical) reduces all physical damage by 5.
+- DR 5 (physical, except slashing) reduces physical damage by 5, unless the damage is slashing.
+- DR 15 (fire) reduces fire damage by 15.
 
-Whenever damage reduction completely negates the damage from an attack, it also negates most special effects that accompany the attack, such as a monk’s stunning fist, and injury-based poison. Damage Reduction does not negate touch attacks, energy damage dealt along with an attack, or energy drains. Nor does it affect poisons or diseases delivered by inhalation, ingestion, or contact. Effects such as bleed are only negated if the triggering attack was required to apply, abilities that unconditionally apply bleed are unaffected; in addition damage reduction only affects damage from an attack and not ongoing damage.
+Damage reduction can reduce the damage of a hit to 0. Whenever damage reduction completely negates the damage from an attack, it also negates most special effects that accompany the attack, such as a monk’s stunning fist, and injury-based poison. Effects such as bleed are only negated if the triggering attack was required to apply, abilities that unconditionally apply bleed are unaffected; in addition damage reduction only affects damage from an attack or spell and not ongoing damage.
 
-Attacks that deal no damage because of the target’s damage reduction do not disrupt spells. Spells, spell-like abilities, and attacks that deal elemental damage (even non-magical fire) ignore damage reduction. Spells that deal physical damage are still subject to damage reduction but count as magical for the purposes of overcoming damage reduction.
+Attacks that deal no damage because of the target’s damage reduction do not disrupt spells. Spells that deal physical damage count as magical for the purposes of overcoming damage reduction.
 
-If a creature has damage reduction from more than one source, the two forms of damage reduction do not stack unless otherwise specified. Instead, the creature gets the benefit of the best damage reduction in a given situation.
+If a creature has damage reduction from more than one source that would apply to the same damage, only the highest applies. The damage reduction granted by armor and shields is an exception, and stacks with all other damage reduction.
+
+### Armor Rating
+
+Armor grants an Armor Rating in addition to damage reduction. After subtracting damage reduction, reduce the remaining physical damage of an attack by the Armor Rating for every full 10 points of damage. An attack cannot be reduced below 1 damage by an Armor Rating.
+
+Example: A creature in full plate (DR 2 and an Armor Rating of 5) is hit for 47 damage. DR 2 reduces this to 45, which contains four full 10s. The Armor Rating reduces this by a further 20, and the creature takes 25 damage.
+
+A creature with a natural armor bonus has an Armor Rating equal to half the bonus (rounded down). A creature with an Armor Rating from more than one source uses the highest.
 
 ### Damage Types
 
-Damage is usually either Physical Damage or Elemental damage. The damage type is usually important for determining the interaction with a creature's defense and resistances either in the form of DR or Resist they may possess; though other special interactions may exist.
+Damage is usually either Physical Damage or Elemental damage. The damage type is usually important for determining the interaction with a creature's defense and resistances in the form of DR they may possess; though other special interactions may exist.
 
 See the [[Damage Types]] rule page for more detailed information on each damage type.
 
@@ -242,7 +192,7 @@ Most attacks that successfully hit will deal an amount of hit point damage. Any 
 
 ### Disabled
 
-Once a creature’s hit points reaches 0 they are disabled, gaining the staggered condition. This limits the creature to a single move or standard action each turn; but in addition any standard action taken will deal 1 damage to you after the action has completed; this means if the action did not increase their hit points they will be at -1 hit points and begin dying. Move actions may be taken while disabled without causing additonal injury.
+Once a creature’s hit points reaches 0 they are disabled, gaining the staggered condition. In addition any action that costs 2 or more AP will deal 1 damage to you after the action has completed; this means if the action did not increase their hit points they will be at -1 hit points and begin dying. Movement may be taken while disabled without causing additonal injury.
 
 This condition is removed as soon as the creature’s hit points are brought above 0 hit points. A creature below -1 hit points or lower that is healed up to 0 can also recover from dying into being disabled again, though additional healing can remove the disabled effect as normal.
 

@@ -3,15 +3,15 @@ share: true
 ---
 # Combat Modifiers
  
-There are a number of various conditions and scenarios that can influence an attack roll, granting bonuses or penalties to attack rolls or AC.
+There are a number of various conditions and scenarios that can influence an attack, granting bonuses or penalties to the attack or to the target’s defenses. See [[Combat Statistics]] for how a bonus or penalty applies to melee and ranged attacks.
 
 ## Attacking From Higher Ground
 
-When a creature attacks from a higher elevation than their target they gain a +1 bonus to attack rolls against that creature. The attacking creature must be at least above the half the target creature’s occupied square (such as attacking while standing on a table or from the back of a mount). This bonus applies to both melee and ranged attacks made when attacking from higher ground.
+When a creature attacks from a higher elevation than their target they gain a +5 bonus to attacks against that creature. The attacking creature must be at least above the half the target creature’s occupied square (such as attacking while standing on a table or from the back of a mount). This bonus applies to both melee and ranged attacks made when attacking from higher ground.
 
 ## Cover
 
-When making an attack you must determine if the target has cover from the attack. The attacking creature chooses the corner of your square they wish to make the attack from, and then draws a line to any corner of the target’s square; if any of these line passes through a square or border that would block line of effect or if the creature is partially obscured by an object they have cover, gaining a +4 bonus to AC the attack.
+When making an attack you must determine if the target has cover from the attack. The attacking creature chooses the corner of your square they wish to make the attack from, and then draws a line to any corner of the target’s square; if any of these line passes through a square or border that would block line of effect or if the creature is partially obscured by an object they have cover, giving the attack a -20 penalty.
 
 When making a melee attack, if any line from any corner of your square to the target’s square goes through a wall, even including a low wall, the defending creature gains cover from that melee attack. Creatures not directly adjacent to each other making melee attacks, such as through using a reach weapon or being large or larger sized, use the ranged attack rules for determining cover from attacks.
 
@@ -23,13 +23,13 @@ An obstacle or wall can provide cover, provided it is at least half the height o
 
 Creatures are not threatened and thus cannot provoke attacks of opportunity from creatures they have cover from.
 
-### Cover and Reflex Saves
+### Cover and Area Effects
 
-If a creature has cover from the origin point of a spell or ability that makes a reflex save attack that creature gains a +2 bonus on Reflex saves against that effect. If the effect originates from a creature, use the normal ranged attack rules to determine cover, but if the effect selects a square of origin to burst out from, the creature instead calculates cover from the point of origin to themselves rather than the creature that created the effect.
+If a creature has cover from the origin point of a spell or ability that affects an area, that creature gains a +10 bonus to Dodge against that effect. If the effect originates from a creature, use the normal ranged attack rules to determine cover, but if the effect selects a square of origin to burst out from, the creature instead calculates cover from the point of origin to themselves rather than the creature that created the effect.
 
 ### Soft Cover
 
-Creatures, both allies and enemies, can provide a lesser form of cover against an attack, granting a +2 bonus to AC, and a +1 bonus on Reflex saves. In addition soft cover does not properly conceal you and thus is inadequate to attempt to make a stealth check to hide.
+Creatures, both allies and enemies, can provide a lesser form of cover against an attack, giving the attack a -10 penalty, or granting a +5 bonus to Dodge against an area effect. In addition soft cover does not properly conceal you and thus is inadequate to attempt to make a stealth check to hide.
 
 ### Big Creatures and Cover
 
@@ -41,9 +41,9 @@ If a creature is completely obscured and the attacker has no line of effect to t
 
 ### Improved Cover
 
-When attacking a target hiding behind an arrowslit or any other type of cover that would obscure 75% of more of a creature they are treated as having improved cover, granting a +8 bonus to AC, and +4 on reflex saves against attacks. In addition full cover provides a +10 bonus on stealth checks made to hide.
+When attacking a target hiding behind an arrowslit or any other type of cover that would obscure 75% of more of a creature they are treated as having improved cover, giving the attack a -40 penalty, or granting a +20 bonus to Dodge against an area effect. In addition full cover provides a +10 bonus on stealth checks made to hide.
 
-When making a reflex save attack against a creature that has improved cover against you or the point of origin of your spell or effect the creature only takes half damage on a successful save attack, and no damage on a failed save attack.
+When a creature has improved cover against an area effect it only takes half damage on a failed Dodge, and no damage on a successful Dodge.
 
 ## Concealment
 
@@ -53,11 +53,11 @@ Some effects may not be an area but rather may grant concealment to the creature
 
 ### Concealment Miss Chance
 
-Concealment normally grants a creature a 20% chance for an attack to automatically miss them. Before the attack is rolled the attacker needs to roll a d100, if their result is higher than the miss chance they may make their attack roll as normal, if their result is equal to or lower than the miss chance the attack is considered a miss even before any attack roll is made. Multiple sources of concealment do not stack. Some effects may grant concealment but grant a different miss chance than the normal 20%.
+Concealment normally grants a creature a 20% chance for an attack to automatically miss them. For a ranged attack, this miss chance is subtracted from the chance to hit. For a melee attack, the attacker rolls a d100 before the target attempts a defense; if the result is equal to or lower than the miss chance the attack is considered a miss. Multiple sources of concealment do not stack. Some effects may grant concealment but grant a different miss chance than the normal 20%.
 
 ### Total Concealment
 
-When an attack has line of effect, but not line of sight, the defending creature is treated as having total concealment. Creatures cannot directly attack an opponent that has total concealment, and instead must attack a square they think their target occupies. If the attacker picks the correct square they roll for concealment miss chance as normal but rather than 20% the miss chance is increased to 50% for being total concealment. Total concealment can be granted by an area or simply effects that make the creature itself invisible can also grant total concealment.
+When an attack has line of effect, but not line of sight, the defending creature is treated as having total concealment. Creatures cannot directly attack an opponent that has total concealment, and instead must attack a square they think their target occupies. If the attacker picks the correct square the concealment miss chance applies as normal but rather than 20% the miss chance is increased to 50% for being total concealment. Total concealment can be granted by an area or simply effects that make the creature itself invisible can also grant total concealment.
 
 Creatures that have total concealment do not provoke attacks of opportunity from creatures that they have concealment from.
 
@@ -67,9 +67,9 @@ Some senses such as blindsense can assist in locating a creature’s square but 
 
 ## Flanking
 
-When a creature is threatened by another enemy create on opposite borders or corners they gain the flanked condition. The flanked condition imparts a -2 penalty to the target's AC rolls against all attack rolls against it, not just from creatures flanking it. Flanking represents a creature's inability to properly defend themselves from attacks coming from multiple directions at once. Both creatures must have the ability to threaten the creature for them to cause this. 
+When a creature is threatened by another enemy create on opposite borders or corners they gain the flanked condition. The flanked condition imparts a -10 penalty to all of the target's defenses against all attacks against it, not just from creatures flanking it. Flanking represents a creature's inability to properly defend themselves from attacks coming from multiple directions at once. Both creatures must have the ability to threaten the creature for them to cause this. 
 
-As flanked is a condition applied to the target creatures besides the creatures causing the creature to gain the flanked condition still treat the target as being flanked when making attack rolls against it, regardless of their range or condition.
+As flanked is a condition applied to the target creatures besides the creatures causing the creature to gain the flanked condition still treat the target as being flanked when making attacks against it, regardless of their range or condition.
 
 To determine flanking on creatures larger than medium, draw a line from the center of the two attacker’s squares; if the line passes through opposite borders or corners of the defending creature’s space, then the target is treated as flanking. Attacking creatures that occupy more than one square may use any square they occupy as the point of origin for determining flanking.
 

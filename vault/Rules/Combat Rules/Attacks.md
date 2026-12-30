@@ -1,7 +1,12 @@
 ---
 share: true
 ---
-Normally attacks are made as part of an attack action, or full attack action, but many other abilities or actions may call for an attack, and as such are not detailed under a specific action type.
+Normally attacks are made with the Focused Attack action, but many other abilities or actions may call for an attack, and as such are not detailed under a specific action type.
+
+Every attack is either a melee attack or a ranged attack, which determines how it hits and which defenses can be used against it. See [[Combat Statistics]] for how attacks are resolved.
+
+- A melee attack is an attack made with a melee weapon, unarmed strike, or natural weapon against a target within the attacker’s reach. An attack made with a reach weapon is a melee attack. Melee attacks hit automatically, and the target may Dodge, Parry, or Block.
+- A ranged attack is an attack that leaves the attacker and travels to its target. This includes projectiles, thrown weapons, and spells that launch a projectile, even if the target is adjacent to the attacker. Ranged attacks require a check to hit, and the target may Dodge or Block.
 ## Melee Attacks
 
 With a normal melee weapon, you can strike any opponent within your reach, which for most medium sized creatures is 5 feet, which is any square adjacent to the creature’s space. Some melee weapons may have the reach feature adjusting the creature’s reach while wielding that weapon; see the reach weapon feature on the weapon’s page for more information on the reach property.
@@ -12,7 +17,7 @@ Some creatures may have spells, abilities, or features that increase their natur
 
 Creatures may choose to make attacks without a weapon, but rather with punches, kicks, or headbutts. When doing so this is called an unarmed strike, which has the following properties:
 
-Unarmed Strike: An unarmed strike is treated as a light martial weapon with the monistic keyword. An unarmed strike deals 1d4 bludgeoning damage for a medium creature (1d3 if small, 1d6 if large). An unarmed strike can normally only deal nonlethal damage, though a creature may choose to take a -4 penalty to their attack rolls with an unarmed strike to deal lethal damage. A creature without martial weapon proficiency is not proficient with unarmed strikes and takes the normal penalties for attacking without proficiency. Some feats or equipment may allow a creature to deal lethal damage or grant proficiency with an unarmed strike. If a creature lacks general martial weapon proficiency a creature can always select proficiency in unarmed strikes when given the option to gain proficiency in a martial weapon.
+Unarmed Strike: An unarmed strike is treated as a light martial weapon with the monistic keyword. An unarmed strike deals 1d4 bludgeoning damage for a medium creature (1d3 if small, 1d6 if large). An unarmed strike can normally only deal nonlethal damage, though a creature may choose to take a -20 penalty to their attacks with an unarmed strike to deal lethal damage. A creature without martial weapon proficiency is not proficient with unarmed strikes and takes the normal penalties for attacking without proficiency. Some feats or equipment may allow a creature to deal lethal damage or grant proficiency with an unarmed strike. If a creature lacks general martial weapon proficiency a creature can always select proficiency in unarmed strikes when given the option to gain proficiency in a martial weapon.
 
 Enhancing Unarmed Strikes: As unarmed strikes are made with a specific limb, items such as enhanced gauntlets would only enhance your punches, but not any headbutts or kicks. Some spells or abilities may enhance a creature rather than a specific limb to apply to any unarmed strike.
 
@@ -20,33 +25,41 @@ Using Gauntlets: A gauntlet is a way for a player to use an unarmed strike witho
 
 ### Melee Touch Attacks
 
-A melee touch attack is made like a normal attack, and as such can be made as an attack action or part of a full attack action; in addition a creature can substitute any melee attack for a touch attack. Unlike a normal attack a melee touch attack is made against a creature’s touch AC check rather than normal AC, as it is simply your ability to make contact with the creature rather than the force needed to break through their defenses.
+A melee touch attack is made like a normal melee attack, and a creature can substitute any melee attack for a touch attack. As with any melee attack it hits automatically, but the only defense the target may attempt against it is Dodge, as it is simply your ability to make contact with the creature rather than the force needed to break through their defenses.
 
-By itself a melee touch attack does nothing, no damage roll is made on success, nor does any other effect occur. Some abilities or spells may call for a melee touch attack, in which situation the melee touch attack is a conduit making a successful touch attack impart the effects of the spell or ability to the target creature.
+By itself a melee touch attack does nothing, no damage roll is made on success, nor does any other effect occur. Some abilities or spells may call for a melee touch attack, in which situation the melee touch attack is a conduit, making a touch attack that is not avoided impart the effects of the spell or ability to the target creature.
 
 Feats, abilities, or effects that affect an unarmed strike also apply to a melee touch attack, though unlike unarmed strikes a creature is automatically proficient in melee touch attacks.
 
 ## Ranged Attacks
 
-With a ranged weapon, you can shoot or throw at any target that is within the weapon’s maximum range and in line of sight. The maximum range for a thrown weapon is five range increments. For projectile weapons, it is 10 range increments. Some ranged weapons may have different maximum ranges, as specified in their descriptions. After the first range increment with a ranged weapon, the attack takes a cumulative –2 penalty for each full range increment (or fraction thereof) of distance to the target.
+With a ranged weapon, you can shoot or throw at any target that is within the weapon’s maximum range and in line of sight. Each ranged weapon lists its effective range followed by its maximum range. Unless specified otherwise, a weapon’s effective range is half of its maximum range.
+
+| Distance              | Chance to Hit             |
+| --------------------- | ------------------------- |
+| Up to effective range | Full                      |
+| Up to maximum range   | Half (rounded down)       |
+| Beyond maximum range  | The attack cannot be made |
+
+Any other bonuses or penalties are applied after halving the chance to hit for range.
 
 ### Shooting or Throwing into a Melee
 
-Making an attack with a ranged weapon against a target engaged in melee grants a penalty to attack rolls due to the chaotic movement in melee combat. If the target of the attack threatens an ally’s square or is in the threatened area of another creature they are considered in melee and grant a -4 penalty to attack roll. A creature that is unconscious or immobilized  is not considered engaged in melee unless they are being attacked. In addition if you are within the threatened area of a creature you take a -4 penalty to attack rolls against that creature.
+Making an attack with a ranged weapon against a target engaged in melee grants a penalty to the attack due to the chaotic movement in melee combat. If the target of the attack threatens an ally’s square or is in the threatened area of another creature they are considered in melee and grant a -20 penalty to the attack. A creature that is unconscious or immobilized  is not considered engaged in melee unless they are being attacked. In addition if you are within the threatened area of a creature you take a -20 penalty to ranged attacks against that creature.
 
-For each size category your target is then the largest creature it is engaged in melee combat with, this penalty is reduced by 1 (minimum 0). In addition if a creature is at least 10 feet away from the target, but is still threatened, this penalty is reduced by 2 plus an additional 1 for every 5 feet beyond (minimum 0).
+For each size category your target is then the largest creature it is engaged in melee combat with, this penalty is reduced by 5 (minimum 0). In addition if a creature is at least 10 feet away from the target, but is still threatened, this penalty is reduced by 10 plus an additional 5 for every 5 feet beyond (minimum 0).
 
 ### Ranged Touch Attacks
 
-Ranged touch attacks are similar to ranged attacks except they target a creature’s touch AC check rather than normal AC. Unlike a melee touch attack, ranged touch attacks usually cannot be made freely unless a spell or ability calls for a ranged touch attack. Some weapons or objects may call for a ranged touch attack when thrown and as such can be used as normal for a thrown weapon; such as slash weapons.
+Ranged touch attacks are similar to ranged attacks, except the only defense the target may attempt is Dodge. Unlike a melee touch attack, ranged touch attacks usually cannot be made freely unless a spell or ability calls for a ranged touch attack. Some weapons or objects may call for a ranged touch attack when thrown and as such can be used as normal for a thrown weapon; such as slash weapons.
 
 ### Throwing A Splash Weapon
 
 A splash weapon is similar to a thrown weapon, but designed to break or explode on impact affecting not only the target, but other nearby creatures. Attacks with slash weapons are made as ranged touch attack against their target. Splash weapons are treated as simple weapons for the purposes of determining proficiency.
 
-Many splash weapons will specify their damage on a direct hit, or a splash hit. Direct hit damage occurs when your ranged touch attack successfully hits its intended target, dealing the listed direct hit damage. In addition all creatures within the listed area of the splash weapon take the listed splash damage. Splash weapons cannot deal precision damage, even if they have a successful direct hit. A creature throwing a splash weapon can always choose to hit a grid intersection or square, requiring simply a ranged attack against AC 5. If targeting an intersection occupied by a creature in this way, the attack cannot result in a direct hit on the occupying creature and will only deal splash damage.
+Many splash weapons will specify their damage on a direct hit, or a splash hit. Direct hit damage occurs when your ranged touch attack successfully hits its intended target, dealing the listed direct hit damage. In addition all creatures within the listed area of the splash weapon take the listed splash damage. Splash weapons cannot deal precision damage, even if they have a successful direct hit. A creature throwing a splash weapon can always choose to hit a grid intersection or square, gaining a +20 bonus to the attack. If targeting an intersection occupied by a creature in this way, the attack cannot result in a direct hit on the occupying creature and will only deal splash damage.
 
-If the creature misses the target or grid intersection with the splash weapon attack, roll a d8. Starting from 1 which is the square adjacent to the target and closest to the thrower go clockwise around the target square counting from 2 to 8, using this to determine which square is hit from the d8’s resulting roll. Once it is determined where the weapon lands, it will deal splash damage to all creatures in that square and in adjacent squares. A missed attack that lands in a different creature’s square than the intended target is not treated as a direct hit.
+If the attack misses, or the target avoids it with a Dodge, roll a d8. Starting from 1 which is the square adjacent to the target and closest to the thrower go clockwise around the target square counting from 2 to 8, using this to determine which square is hit from the d8’s resulting roll. Once it is determined where the weapon lands, it will deal splash damage to all creatures in that square and in adjacent squares. A missed attack that lands in a different creature’s square than the intended target is not treated as a direct hit.
 
 When targeting a creature that is larger than medium you may pick any square the creature occupies using that square as the target location should it miss and need to determine where it lands; a miss that lands within the creature’s square does not turn a miss into a direct hit, though will deal splash damage as normal.
 

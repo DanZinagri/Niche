@@ -15,6 +15,37 @@ Skills represent various basic abilities a character possesses. As you gain hit 
 
 Skill ranks are broken up into two types, physical and mental. You gain a number of physical skill ranks equal to the highest of your Strength, Endurance, or Agility modifier; and a number of mental skill ranks equal to the highest of your Intelligence, Focus, or Psyche modifier. You gain a minimum 1 rank per level of both physical and mental even if you would have a 0 or lower in your modifiers. A character can then invest these skill ranks into a specific skill as long as the skill is from the proper category with physical skill ranks only being able to be spent on physical skills and mental skill ranks on mental skills. Ranks represent one’s training and experience in a skill. You can never have more ranks in a skill than your total number of HIt Dice.
 
+### Combat Skills
+
+[[Melee]], [[Ranged]], and [[Spellcraft]] are combat skills. They gain ranks as other skills do, but determine how well a creature attacks and defends rather than being used to make skill checks.
+
+Combat skill bonus = ranks + three times the ability modifier + 5 if trained + other modifiers
+
+| Skill      | Ability                  | Used For                                                                  |
+| ---------- | ------------------------ | ------------------------------------------------------------------------- |
+| Melee      | Strength                 | Parrying, and overcoming the Parry of others                              |
+| Ranged     | Agility                  | Hitting with ranged attacks                                               |
+| Spellcraft | Casting ability modifier | Hitting with spells that make a ranged attack, and overcoming saving throws |
+
+An ability that allows a creature to use a different ability modifier on attacks with a weapon, such as the Weapon Finesse minor perk, applies to the combat skill when using that weapon.
+
+#### Combat Skill Ranks
+
+A creature gains free ranks in combat skills depending on the type of each class it takes levels in. These are in addition to its normal skill ranks.
+
+| Class Type | Free Ranks Each Level                                               |
+| ---------- | ------------------------------------------------------------------- |
+| Martial    | 1 rank in Melee and 1 rank in Ranged                                |
+| Hybrid     | 1 rank in Melee, Ranged, or Spellcraft, chosen when the level is gained |
+| Casting    | 1 rank in Spellcraft                                                |
+
+A creature may also invest physical skill ranks into Melee and Ranged, and mental skill ranks into Spellcraft.
+
+Rather than being limited by its total number of Hit Dice, a creature’s maximum ranks in a combat skill are limited by its class levels (rounded down, minimum 1):
+
+- Melee and Ranged: Levels in martial and hybrid classes + half its levels in casting classes.
+- Spellcraft: Levels in casting and hybrid classes + half its levels in martial classes.
+
 ### Trained Vs Untrained
 
 Once a rank has been put into a skill it is now considered a trained skill. If you have a rank in a skill you gain a training bonus of +2 to that skill as long as it has at least a single rank invested in it. Some skills require you to be trained to be used, or achieve beyond a basic value of 10 on their result.
