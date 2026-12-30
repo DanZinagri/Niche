@@ -14,12 +14,9 @@ export const sharedPageComponents: SharedLayout = {
 }
 
 // Full-width top bar (rendered in the "left sidebar" slot, which the grid in
-// quartz/styles/variables.scss stretches across the top): site title, sections, search, toggles.
+// quartz/styles/variables.scss stretches across the top): site title, search, toggles (the home page holds the section links).
 const topBar = [
   Component.PageTitle(),
-  Component.SectionNav({
-    sections: ["Character Creation", "Races", "Classes", "Perks", "Skills", "Feats", "Magic", "Items", "Rules"],
-  }),
   Component.Flex({
     components: [
       { Component: Component.PagefindSearch(), grow: true },

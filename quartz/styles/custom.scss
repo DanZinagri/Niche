@@ -10,7 +10,7 @@
 // ---------------------------------------------------------------- top bar
 // The left-sidebar slot is laid out as a sticky, full-width bar (see $desktopGrid).
 $topBarHeight: 3.5rem;
-$compactBar: "(max-width: 1020px)"; // the section links move to a second line
+$compactBar: "(max-width: 600px)"; // the search moves to a second line
 
 html,
 body {
@@ -164,30 +164,46 @@ tr:target {
   outline: 2px solid var(--secondary);
 }
 
-// ---------------------------------------------------------------- section links in the top bar
-.section-nav {
-  display: flex;
-  gap: 0.25rem 1.1rem;
-  min-width: 0;
-  overflow-x: auto;
-  scrollbar-width: none;
+// ---------------------------------------------------------------- home page links
+// one grid per section of the home page, one block per group of links
+.home-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0 2rem;
+}
 
-  & > a {
-    white-space: nowrap;
-    font-size: 0.95rem;
-    color: var(--darkgray);
+.home-block {
+  & > p {
+    margin: 0 0 0.5rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid var(--lightgray);
+    font-size: 1.1em;
+  }
 
-    &:hover,
-    &[aria-current] {
-      color: var(--secondary);
+  & > ul + p {
+    margin-top: 1.5rem;
+  }
+
+  & > ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    & > li {
+      margin: 0 0 0.2rem;
     }
   }
 
-  flex: 0 0 auto;
+  a.internal {
+    background-color: transparent;
+    padding: 0;
+  }
 
-  @media #{$compactBar} {
-    order: 3;
-    flex: 1 1 100%;
+  em {
+    font-size: 0.82em;
+    font-style: normal;
+    color: var(--gray);
   }
 }
 
