@@ -2,7 +2,7 @@
 tags: ['Skills', 'Physical']
 PageType: 'Skills'
 SkillTyp: 'Physical'
-Attr: 'Agi'
+Attr: 'Str'
 share: true
 ---
 #### Associated Ability Modifier: Strength

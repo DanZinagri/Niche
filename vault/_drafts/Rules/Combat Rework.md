@@ -31,7 +31,7 @@ From your last message: Total Defense is removed. Dash is 2 AP, and can't be use
 
 Writing the full pages raised questions we hadn't discussed. I picked something for each so the pages read as complete rules. Items 1 to 5 matter most.
 
-1. **Feint no longer triggers sneak attack.** Feint now halves the target's defenses instead of making it Flat-Footed, and Flat-Footed now only removes Dodge. Sneak attack and other abilities that need a Flat-Footed target no longer work off a Feint, unless you want to allow it. Greater Feint also needs rewording. Feint now costs 2 AP, and Improved Feint lowers this to 1.
+1. **Feint no longer triggers sneak attack.** Feint now halves the target's Dodge instead of making it Flat-Footed, and Flat-Footed now only removes Dodge. Sneak attack and other abilities that need a Flat-Footed target no longer work off a Feint, unless you want to allow it. Greater Feint also needs rewording. Feint now costs 2 AP, and Improved Feint lowers this to 1.
 2. **Base Defense Bonus is gone.** It was half of Base Attack Bonus added to AC. Melee ranks now do that job for Parry, but nothing does it for Dodge. Defender, Defensive Mastery, and Armor Master still refer to it.
 3. **Armor Sacrifice is removed along with Armor Redirection**, as it needs armor hit points to be tracked. Both are used by Armor Master, some fighter and weapon master abilities, and three magic items, which now need something new.
 4. **Run no longer has its drawbacks.** I dropped the straight line, the ban on difficult terrain, and being Flat-Footed, since it now works like Dash. The limit on rounds of continuous running is kept. As the MP is added to your normal movement, a creature with a speed of 30 feet can move 150 feet in a turn (120 feet in heavy armor).
@@ -87,10 +87,30 @@ Converting old saves in 80 notes:
 Rank cap of twice your level:
 
 34. **The cap applies to every skill**, including Mental, Resilience, and normal skills. Free ranks count towards it, so a martial character can buy 1 more rank of Melee each level. Casting levels count half as much for Melee and Ranged, as before, and martial levels count half as much for Spellcraft.
-35. **Extra Melee ranks only help against Parry.** They do nothing against Dodge, so a creature that only Dodges is as hard to hit as before. If ranks should help against everything, half of your ranks could also count as Dodge Reduction. That isn't in the rules yet.
+35. **Extra Melee ranks only help against Parry.** They do nothing against Dodge, so a creature that only Dodges is as hard to hit as before. Perception does that job (item 39).
 36. **Everything that scales with ranks arrives sooner** for a character that keeps Melee at the cap: Power Stance's first increase comes at 4th level instead of 8th. MSB is half your ranks, so it grows twice as fast too. The same goes for Spellcraft and save penalties.
 37. The 17 feats that needed 1 rank now need 2. A fighter has to buy a rank at 1st level to take one. A character with only casting levels can't until 2nd level.
 38. Creatures don't buy ranks, so theirs haven't changed. The Math section below still assumes 1 rank each level.
+
+Perception and Feint:
+
+39. **Half of your Perception skill bonus counts as Dodge Reduction** on melee, ranged, and spell attacks. Half is my number. All of it would take over 80% off Dodge at 40th level with maximum ranks, leaving no one able to Dodge. Half takes off about 45%, which is still a lot.
+40. **It doesn't apply to area effects**, as nobody is aiming at the target. Bonuses for certain checks, such as noticing hidden creatures, don't count either.
+41. **Feint only halves Dodge**, no longer Parry or Block. There is no second skill that lowers Dodge in melee, as Feint only works in melee and does that job.
+42. Anything that raises Perception is now also an accuracy bonus, such as the High Elf's +4 or Honed Senses. The Math section below assumes no Perception.
+
+Converting the remaining save attacks (110 notes):
+
+43. **Degrees come up more often than before, and probably need changing.** A degree is 10 points on a d100, but was 5 on opposed d20 rolls. At even odds, a target now fails by two degrees about 33% of the time, up from 14%. That matters for Death Shot (instant death), Blinding Light (permanent blindness), and Grand Domination (permanent control at four degrees, which was impossible at even odds and is now 13%). A degree of 20 points would give 33% / 13% / 0% for one, two, and four degrees, against 30% / 14% / 0% before. The [Degrees of Success and Failure](../../Rules/Basic%20Rules/Degrees%20of%20Success%20and%20Failure.md) page still describes opposed rolls.
+44. **Save penalties of abilities** are written out where the ability had its own formula: three times the same ability modifier + half the level, SPB, MPB, or Hit Dice it used. Base Attack Bonus became half the class level.
+45. **Bonuses to save attacks became 5% per point** if they only apply to some spells, targets, or a limited time (Focused Spell, Connected to Nature, Solid Light, Angelic). Enhancement bonuses stay at 1% per point.
+46. **Eldritch Parry** uses Melee against the spell's save penalty, at -15 in place of -3. Mighty Magic adds one and a half times the modifier, as modifiers now count three times.
+47. **Stunning Fist and Suplex** used MSB for their save attack. They now use three times Strength + half your ranks in Melee.
+48. **Fear of Failure** made a natural 2 fail, which percentile checks don't have. It's now -5 to attacks, defenses, saves, and save penalties, which is the same chance.
+49. **Stasis** stops an attack in progress with 50 + save penalty - the attacker's combat skill bonus, and stops a spell with an opposed SPB check.
+50. Items, poisons, diseases, drugs, and hazards that list a **DC** keep it. The save penalty is twice the amount above 10.
+51. **Bloodied Sight** (Weapon Master) allows a second Dodge, as it was a Physical save. **Telekinetic Lift** uses Resilience, like Implosion.
+52. Bonuses to a creature's own saves, such as +4 against fear, are still the old size (see item 25). They're worth a fifth of what they were.
 
 # Still Uses the Old Rules
 
@@ -104,7 +124,6 @@ The [list of notes to convert](Combat%20Rework%20-%20Notes%20to%20Convert.md) li
 - **Lightspeed Dash**, which still mentions running and charging.
 - **Static Defenses**, a variant rule based on taking 10 on defense rolls. It doesn't work with percentile checks.
 - **Maneuvers** still use a d20.
-- **Save attacks**: 119 notes have the attacker roll a Mental or Resilience save attack, or list a save DC. Read a successful save attack as the target failing its save.
 
 Until a note is converted, read it using the table below.
 

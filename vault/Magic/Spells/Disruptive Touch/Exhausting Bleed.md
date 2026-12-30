@@ -9,5 +9,5 @@ tags:
   - Spell-Talents
   - General-Disruptive-Touch
 special: 
-benefit: Creatures affected by your bleeding touch talent are subject to a Resilience save attack. A successful save causes the bleeding creature to become fatigued while their hit points are below maximum, and exhausted if below half. Ending the bleed effect removes these additional effects.
+benefit: Creatures affected by your bleeding touch talent must make a Resilience save. A failed save causes the bleeding creature to become fatigued while their hit points are below maximum, and exhausted if below half. Ending the bleed effect removes these additional effects.
 ---

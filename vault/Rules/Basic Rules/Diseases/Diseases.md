@@ -4,7 +4,7 @@ title: Diseases
 ---
 From the common cold to the plague; diseases are an ever present threat in the world. Not all diseases are deadly, but generally will cause some sort of debuff, penalty, or other effect that will hinder a creature until the disease is cured or runs its course.
 
-Primarily diseases utilize a DC for their saving throws rather than an opposed roll, though some sources may call an opposed roll, such as if the disease is produced by a creature rather than transmitted.
+Primarily diseases utilize a DC for their saving throws rather than a save penalty, though some sources may use a save penalty, such as if the disease is produced by a creature rather than transmitted.
 
 ## Disease Transmission Types
 

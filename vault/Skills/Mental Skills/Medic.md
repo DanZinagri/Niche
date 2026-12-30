@@ -45,7 +45,7 @@ Treating Deadly Wounds restores 2 hit points per level of the creature plus Medi
 
 ### Treat Poison
 
-Treating poison on a creature allows you to assist in a creature’s recovery from an ongoing poison effect. Every time the poisoned character must make a saving throw against the ongoing poison you may make a medic check, if your Medic check is greater than the save attack of the poison the target character receives a +4 competence bonus on his saving throw against the poison.
+Treating poison on a creature allows you to assist in a creature’s recovery from an ongoing poison effect. Every time the poisoned character must make a saving throw against the ongoing poison you may make a medic check, if your Medic check meets the DC of the poison (10 + half its save penalty if it has no DC) the target character receives a +4 competence bonus on his saving throw against the poison.
 
 ### Remove Foreign Object
 

@@ -4,7 +4,7 @@ prerequisite: Sharpshooter 6th
 tags:
   - Sharpshooter
   - Sharpshooter-Talents
-description: When using the Rain of Arrows ability the you may double the ammunition consumption of the ability to improve the damage from 1d6 to 1d10. In addition you, gain an additional +2 bonus to your save attack with Rain of arrows when using this ability.
+description: When using the Rain of Arrows ability the you may double the ammunition consumption of the ability to improve the damage from 1d6 to 1d10. In addition creatures take a -10 penalty to Dodge your Rain of Arrows when using this ability.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

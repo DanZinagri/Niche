@@ -3,7 +3,7 @@ name: Solid LIght
 share: false
 prerequisite: Illusion, Wizard 13th
 tags: ['School-Specialization', 'Wizard']
-description: Your illusions seem far more real than before. Illusion spells gain a +2 bonus on their save attacks against creatures; in addition any damage dealt by an illusion deals an additional number of points of damage equal to ½ the wizard’s level and may deal lethal damage should the wizard choose.
+description: Your illusions seem far more real than before. Illusion spells gain a +10 bonus to their save penalty against creatures; in addition any damage dealt by an illusion deals an additional number of points of damage equal to ½ the wizard’s level and may deal lethal damage should the wizard choose.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

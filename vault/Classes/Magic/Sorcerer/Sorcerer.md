@@ -67,7 +67,7 @@ A sorcerer gains a magic talent according to their talents column (gaining ¾ of
 
 ## Bloodline (Su)
 
-At 1st level, a sorcerer unlocks the power of his bloodline, a representation of innate magic gained through ritual or familial lineage that the sorcerer has learned to tap into. The sorcerer selects a single bloodline, the bloodline determines much about the sorcerer’s capabilities and progression going as far as changing his BCB, BAB, and even Hit dice. These are each listed on the selected bloodline, and apply immediately to the sorcerer upon acquisition. If a bloodline power calls for a save attack it is made at 1d20 + ½ SPB + CAM; the sorcerer may add any enhancement bonuses from his implement to this save attack.
+At 1st level, a sorcerer unlocks the power of his bloodline, a representation of innate magic gained through ritual or familial lineage that the sorcerer has learned to tap into. The sorcerer selects a single bloodline, the bloodline determines much about the sorcerer’s capabilities and progression going as far as changing his BCB, BAB, and even Hit dice. These are each listed on the selected bloodline, and apply immediately to the sorcerer upon acquisition. If a bloodline power calls for a saving throw its save penalty is three times his CAM + half his SPB; the sorcerer may add any enhancement bonuses from his implement to this save penalty.
 
 For a complete listing of sorcerer bloodlines, see [[Sorcerer Bloodlines]]
 
@@ -80,7 +80,7 @@ At 1st level, a sorcerer gains his bloodline’s bloodline trait. A bloodline tr
 
 ## Bloodline Boon (Su)
 
-At 2nd level and every 2 levels thereafter, the sorcerer may select a bloodline boon. These boons are selected from either from the table of general sorcerer bloodline boons, or boons granted by their specific bloodline. If a bloodline boon calls for a save attack it is made at 1d20 + ½ SPB + Charisma modifier; the sorcerer may add any enhancement bonuses from his implement to this save attack.
+At 2nd level and every 2 levels thereafter, the sorcerer may select a bloodline boon. These boons are selected from either from the table of general sorcerer bloodline boons, or boons granted by their specific bloodline. If a bloodline boon calls for a saving throw its save penalty is three times his Psyche modifier + half his SPB; the sorcerer may add any enhancement bonuses from his implement to this save penalty.
 
 For a complete listing of general bloodline boons, see [[List of General Sorcerer Bloodline Boons]]
 
@@ -122,7 +122,7 @@ At 15th level, a sorcerer gains the Bloodline Aspect ability of his bloodline.
 
 ## One With Magic (Su)
 
-At 17th level, even the most hostile of magic seems to empower the sorcerer, leaving a piece of itself behind. Whenever the sorcerer succeeds as a saving throw, or prevents a spell through spell resistance, or reduces the damage of an elemental spell to 0 through resistance or immunity; the sorcerer gains temporary hit points equal to his sorcerer level for a number of rounds equal to his casting ability modifier. In addition while the sorcerer retains these temporary hit points he gains a +2 morale bonus to attack rolls, damage rolls, and save attack rolls.
+At 17th level, even the most hostile of magic seems to empower the sorcerer, leaving a piece of itself behind. Whenever the sorcerer succeeds as a saving throw, or prevents a spell through spell resistance, or reduces the damage of an elemental spell to 0 through resistance or immunity; the sorcerer gains temporary hit points equal to his sorcerer level for a number of rounds equal to his casting ability modifier. In addition while the sorcerer retains these temporary hit points he gains a +10 morale bonus to attacks and save penalties, and a +2 morale bonus to damage rolls.
 
 ## Bloodline Paragon (Su)
 

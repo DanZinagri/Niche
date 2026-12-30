@@ -22,7 +22,7 @@ Description: |-
   Fall: The subject falls prone on its turn. It may not stand up on the same turn, but may act normally while prone, taking penalties as normal.
   Halt: The subject stands in place for 1 round. It may not take any actions but is not treated as helpless.
   Kill: You give the target an urge to kill its nearest ally, which it obeys to the best of its ability. The target attacks its nearest ally on its turn with a melee attack. The target will move or charge to it�s nearest ally to make this attack, or will use its turn to get as close as possible if unable to..
-  For the duration of the spell the creature receives a new Resilience save to attempt to end the spell on each of its turns, forcing a new save attack from the caster each time. Each round the caster must spend a 2 AP action to give a new command even if it's the same command as the previous round. You may spend an additional spell point to allow the spell to continue without concentration.
+  For the duration of the spell the creature receives a new Resilience save to attempt to end the spell on each of its turns. Each round the caster must spend a 2 AP action to give a new command even if it's the same command as the previous round. You may spend an additional spell point to allow the spell to continue without concentration.
 ---
 
 ```dataviewjs

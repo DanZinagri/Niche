@@ -4,7 +4,7 @@ prerequisite: Eldritch Parry
 tags:
   - Eldritch-Knight
   - Eldritch-Knight-Talents
-description: Once per round if the eldritch knight’s result is two degrees of success higher than the attack roll or save attack of the spell, she may spend a mystic pool point as a reaction to instead cause the original caster to be affected by the spell as if it was cast upon them.
+description: Once per round if the eldritch knight succeeds at an Eldritch Parry by two degrees of success or more, she may spend a mystic pool point as a reaction to instead cause the original caster to be affected by the spell as if it was cast upon them.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

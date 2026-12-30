@@ -99,7 +99,7 @@ A creature may spend 2 AP to make a single attack with a weapon wielded in its o
 
 ### Feint
 
-A creature may make a Bluff skill check to Feint as a 2 AP action. This check is opposed by the target’s Sense Motive skill check. If successful, the target’s chance to Dodge, Parry, and Block is halved (rounded down) after all other modifiers, against the next melee attack made by the feinting creature before the end of the feinting creature’s next turn. For each degree of success, this lasts for one additional attack (but still ends at the end of the feinting creature’s next turn). Feinting against a creature who is not a humanoid or monstrous humanoid creature imparts a -4 penalty to the Bluff check, while a Feint against a target with an intelligence of 1 or 2 imparts a -8 penalty to the Bluff check.
+A creature may make a Bluff skill check to Feint as a 2 AP action. This check is opposed by the target’s Sense Motive skill check. If successful, the target’s chance to Dodge is halved (rounded down) after all other modifiers, against the next melee attack made by the feinting creature before the end of the feinting creature’s next turn. For each degree of success, this lasts for one additional attack (but still ends at the end of the feinting creature’s next turn). Feinting against a creature who is not a humanoid or monstrous humanoid creature imparts a -4 penalty to the Bluff check, while a Feint against a target with an intelligence of 1 or 2 imparts a -8 penalty to the Bluff check.
 
 ### Dash
 

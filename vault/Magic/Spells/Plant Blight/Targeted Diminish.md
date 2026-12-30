@@ -6,7 +6,7 @@ prerequisite: " Diminish Plants, BCB 2nd"
 target: One Plant Creature
 saving_throw: Resilience negates (see text)
 duration: 1d4 + 1 rounds
-benefit: You may target this spell against a plant creature, making a Resilience save attack against them. If successful the plant creature takes 2d8 decay damage each round and becomes sickened; if you succeed by more than two degrees it becomes nauseated. A failed save attack deals half damage. This bypasses any sickened or nauseated immunity the plant creature may possess.
+benefit: You may target this spell against a plant creature, which must make a Resilience save. On a failure the plant creature takes 2d8 decay damage each round and becomes sickened; if it fails by more than two degrees it becomes nauseated. A successful save halves the damage and avoids the condition. This bypasses any sickened or nauseated immunity the plant creature may possess.
 special: 
 tags:
   - Spell-Talents

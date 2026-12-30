@@ -96,7 +96,7 @@ At 2nd level, an elemental gains access to magic spells and talents. Spells lear
 
 ### Elemental Trait
 
-At 3rd level, and every 3 levels thereafter, the elemental gains one of the following traits. Unless otherwise specified each of these traits may only be taken once. Talents that call for a save attack are made at 1d20 + ½ the elemental’s hit dice + the elemental’s charisma modifier.
+At 3rd level, and every 3 levels thereafter, the elemental gains one of the following traits. Unless otherwise specified each of these traits may only be taken once. Talents that call for a saving throw have a save penalty of three times the elemental’s Psyche modifier + half its hit dice.
 
 - Deadly Body: Creatures striking the elemental with unarmed strikes or natural weapons take 1d6 elemental damage matching the elemental’s damage type; this damage improves by 1d6 at 5th level and every 5 levels thereafter. This talent may be taken an additional time, allowing this ability to extend to all non-reach melee weapon attacks made against the elemental.
 - Elemental Aura: The crackling energy of the elemental flares and strikes randomly around the elemental granting them a 5 foot aura of damage matching the elemental’s damage type. The elemental aura deals 1d4 damage, improving by one step for every 5 levels of elemental. This talent may be taken an additional time at 9th level, and again at 15th, improving the area of the aura by 5 feet each time, to a maximum of 15 feet.
@@ -141,7 +141,7 @@ At 16th level, the elemental gains a +2 bonus to BCB for all spells and natural 
 
 ### Greater Magic Control
 
-At 17th level, the elemental gains a +4 competence bonus on attack rolls, AC rolls, damage rolls, and save attack rolls against creatures with the affinity talent matching their elemental affinity. This benefit includes creatures with natural spells with this affinity, spontaneous casters, or prepared casters who currently have the affinity talent prepared.
+At 17th level, the elemental gains a +20 competence bonus to attacks, all defenses, and save penalties, and a +4 competence bonus on damage rolls against creatures with the affinity talent matching their elemental affinity. This benefit includes creatures with natural spells with this affinity, spontaneous casters, or prepared casters who currently have the affinity talent prepared.
 
 ### Elemental Titan
 

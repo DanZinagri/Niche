@@ -5,7 +5,7 @@ share: true
 ---
 #### Identify a Poison/Disease or its symptoms
 
-Identifying a poison or disease you encounter, or symptoms related to it requires a Knowledge(Nature) against the DC of the poison. If the poison has no DC but instead requires a save attack, treat the DC as 10+the save attack bonus of the Disease/Poison.
+Identifying a poison or disease you encounter, or symptoms related to it requires a Knowledge(Nature) against the DC of the poison. If the poison has no DC but instead has a save penalty, treat the DC as 10 + half the save penalty of the Disease/Poison.
 
 #### Identify mineral, stone, or metal
 

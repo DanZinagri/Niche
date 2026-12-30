@@ -70,7 +70,7 @@ For a complete listing of barbaric paths see Table: [[Barbarian Talents]].
 At 3rd level a barbarian learns to channel his rage in new and destructive ways. While raging the barbarian gains a pool of fury equal to his 1+Endurance modifier (minimum 2). This pool empties at the end of a rage and fills each time the barbarian enters a new rage. The barbarian may spend 1 stamina as a move action on his turn to refill his Fury pool without requiring him to enter a new rage.
 ## Aggression
 
-At 3rd level and every 3 levels thereafter the barbarian gains an aggression allowing him to tap further into the potential of his rage and fury. Unless otherwise noted aggressions can only be used if the barbarian is raging.  At 10th level the barbarian gains an additional aggression. If an Aggression talent calls for a save attack the save attack is made at 1d20 + Base Attack Bonus + Endurance modifier unless specified otherwise. They may add the enhancement bonus of a wielded weapon to this save attack.
+At 3rd level and every 3 levels thereafter the barbarian gains an aggression allowing him to tap further into the potential of his rage and fury. Unless otherwise noted aggressions can only be used if the barbarian is raging.  At 10th level the barbarian gains an additional aggression. If an Aggression talent calls for a saving throw its save penalty is three times the barbarian’s Endurance modifier + half his class level unless specified otherwise. They may add the enhancement bonus of a wielded weapon to this save penalty.
 
 For a complete listing of aggressions see Table: [[Aggressions]].
 ## Barbaric Bond

@@ -9,6 +9,6 @@ keyword:
 tags:
   - Spell-Talents
   - Disruptive-Type
-benefit: A successful save attack causes the target to become shaken for 1d4 rounds +1 per BCB, you may not spend a spell point to increase this duration unlike normal disruptive type talents. If you succeed by two degrees or more the creature instead becomes panicked for the duration.
+benefit: A failed save causes the target to become shaken for 1d4 rounds +1 per BCB, you may not spend a spell point to increase this duration unlike normal disruptive type talents. If the creature fails by two degrees or more it instead becomes panicked for the duration.
 special: If using the Necromatic Touch spell this fear effect bypasses any immunities to fear.
 ---

@@ -76,7 +76,7 @@ At 3rd level, and every 3 levels thereafter, the eldritch knight treats her SPB 
 At 4th level, Once per day, plus an additional time per day for every 2 levels of Eldritch Knight she possesses, the Eldritch Knight may convert one spell point or stamina point into a mystic pool point. The eldritch knight may use this ability as 4 AP action.
 ## Eldritch Parry (Ki)
 
-At 5th level, an eldritch knight once per round may spend a reaction to make an attack roll in place of an AC roll or saving throw against a single hostile spell targeting her at a -3 penalty. If her attack roll result is greater than the attack roll or save attack of the spell, the spell is treated as if it had missed, or the eldritch knight mad a successful saving throw. If your attack roll succeeds by two degrees of success or more the spell is instead completely negated and dispelled.
+At 5th level, an eldritch knight once per round may spend a reaction to turn aside a single hostile spell targeting her with her weapon, in place of her defenses or saving throw. Her chance to succeed is 50 + her Melee skill bonus - the save penalty of the spell - 15, to a maximum of 75%. On a success, the spell is treated as if it had missed, or the eldritch knight had made a successful saving throw. If she succeeds by two degrees of success or more the spell is instead completely negated and dispelled.
 ## Invigorating Magic
 
 At 6th level, when the Eldritch Knight casts a spell with himself as the target, or is one of the creatures affected by the spell, the Eldritch Knight gains a number of temporary hit points equal to his SPB. These temporary hit points do not stack with themselves, but last for 1 minute.
@@ -88,7 +88,7 @@ At 7th level an eldritch knight may make a single attack roll at her highest bas
 At 8th level, the Eldritch Knight may spend 1 Mystic Point as a 2 AP action, grant themselves a Miss Chance equal to their MPB (maximum 75%), and Spell Resistance equal to their SPB (maximum 75%). This effect lasts for 1 round. If the Eldritch Knight successfully uses their Eldritch Parry ability they may instead use this ability as a reaction.
 ## Mighty Magic
 
-At 9th level, whenever an eldritch knight casts a spell she may add half her Strength modifier to the save attack roll of the spell. If the eldritch knight possesses weapon finesse or some other ability that allows her to use Agility or Endurance in place of Strength on attack rolls she may use that instead of Strength for this ability. In addition, any feat or class feature that calls for a save attack that relies on Strength, Agility, or Endurance; the Eldritch Knight may add half of her casting ability ability modifier to the save attack of these abilities.
+At 9th level, whenever an eldritch knight casts a spell she may add one and a half times her Strength modifier to the save penalty of the spell. If the eldritch knight possesses weapon finesse or some other ability that allows her to use Agility or Endurance in place of Strength on attack rolls she may use that instead of Strength for this ability. In addition, any feat or class feature that calls for a saving throw and relies on Strength, Agility, or Endurance; the Eldritch Knight may add one and a half times her casting ability modifier to the save penalty of these abilities.
 
 This ability only functions while the eldritch knight has 1 or more points in her mystic pool, spell pool, and stamina pool.
 ## Eldritch Might

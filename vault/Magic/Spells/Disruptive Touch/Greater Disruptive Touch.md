@@ -9,5 +9,5 @@ tags:
   - Spell-Talents
   - Disruptive-Type
 special: 
-benefit: You may spend a spell point to cause your disruptive touch to exhaust creatures on successful save attack, and if you fail by one degree or less the creature is still fatigued for 1 round.
+benefit: You may spend a spell point to cause your disruptive touch to exhaust creatures on a failed save, and if the creature succeeds by one degree or less it is still fatigued for 1 round.
 ---

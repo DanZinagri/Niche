@@ -3,7 +3,7 @@ name: Esoteric Enchantments
 share: false
 prerequisite: Enchantment, Wizard 13th
 tags: ['School-Specialization', 'Wizard']
-description: Your enchantment spells with mind-affecting abilities bypass any immunities to mind-effect effects, even if the creature would be immune from having a 0 intelligence. If you possess the undead mentality or construct control specializations, you gain an additional +2 to your save attack rolls against creatures of that type.
+description: Your enchantment spells with mind-affecting abilities bypass any immunities to mind-effect effects, even if the creature would be immune from having a 0 intelligence. If you possess the undead mentality or construct control specializations, you gain an additional +10 to your save penalty against creatures of that type.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

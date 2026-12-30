@@ -13,7 +13,7 @@ Range: Close
 Action: 4 AP
 Saving Throw: Mental negates
 Spell Resistance: Yes
-Description: You may spend a spell point to cause a creature to become frightened for 1d4 rounds. A save attack that fails by less than one degree causes the creature to instead become shaken for 1 round. A save attack that succeeds by one degree or higher causes the effect to last 1d4+1 increasing by an additional +1 per additional degree of success.
+Description: You may spend a spell point to cause a creature to become frightened for 1d4 rounds. A creature that succeeds at its save by less than one degree instead becomes shaken for 1 round. Failing the save by one degree or more causes the effect to last 1d4+1 increasing by an additional +1 per additional degree of failure.
 ---
 
 ```dataviewjs

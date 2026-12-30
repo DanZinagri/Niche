@@ -66,7 +66,7 @@ At 3rd level, upon gaining a Ki Pool the Blade Binder may spend Ki instead of st
 
 ## Binder Talent (Su)
 
-At 2nd level and every 2 levels thereafter a binder gains the benefits of a binder talent. If a binder talent calls for a save attack the save attack is made at 1d20 + Base Attack Bonus + Psyche modifier unless specified otherwise. They may add the enhancement bonus of a wielded weapon to this save attack. Additional Binder Talents may be taken using the Extra Talent feat.
+At 2nd level and every 2 levels thereafter a binder gains the benefits of a binder talent. If a binder talent calls for a saving throw its save penalty is three times the binder’s Psyche modifier + half his class level unless specified otherwise. They may add the enhancement bonus of a wielded weapon to this save penalty. Additional Binder Talents may be taken using the Extra Talent feat.
 
 For a complete listing of binder talents, see [[Binder Talents]]
 
@@ -96,7 +96,7 @@ Summoned Weapons may only have blade improvements applied to them, while Summone
 
 A summoned weapon or armor with an equipment improvement treats each improvement as a +1 bonus worth of magic weapon or armor special ability (+2 or more if an improvement counts as more than one improvement). If the equipment possesses any magic weapon or armor special abilities from enhancement seals applied to the equipment, in addition to the improvements applied to the weapon, any special abilities from the seal beyond +5 are suppressed until the total magic special abilities plus the improvements are equal to or lower than +5.
 
-At 7th level and every 4 levels thereafter the blade binder gains an additional blade improvement and armor improvement. For every 8 levels after 3rd the blade binder gains a bonus blade and armor improvement in addition to the one he normally gains at that level. If a blade improvement calls for a save attack the save attack is made at 1d20 + Base Attack + Psyche modifier. They may add the enhancement bonus of a wielded equipment to this save attack.
+At 7th level and every 4 levels thereafter the blade binder gains an additional blade improvement and armor improvement. For every 8 levels after 3rd the blade binder gains a bonus blade and armor improvement in addition to the one he normally gains at that level. If a blade improvement calls for a saving throw its save penalty is three times the binder’s Psyche modifier + half his class level. They may add the enhancement bonus of a wielded equipment to this save penalty.
 
 For a complete listing of blade and armor improvements, see [[Armor Improvements]] and [[Blade Improvements]]
 
@@ -118,7 +118,7 @@ At 9th level, the blade binder becomes more attuned to his summoned equipment, m
 
 ## Binder’s Mark
 
-At 13th level, the binder learns to leave a trace of his power on his foes. When the blade binder succeeds on a attack roll against a foe using a summoned weapon he may spend a Ki point as a reaction action to make a Resilience save attack against the foe he struck (1d20+ Base Attack Bonus + Psyche modifier) the blade binder may add his summon weapon’s enhancement bonus to this save attack. If successful the target gains 2 marks, plus an additional mark per degree of success. If he fails by less than one degree he applies one mark to the target.
+At 13th level, the binder learns to leave a trace of his power on his foes. When the blade binder succeeds on a attack roll against a foe using a summoned weapon he may spend a Ki point as a reaction action to force the foe he struck to make a Resilience save (save penalty of three times his Psyche modifier + half his class level). The blade binder may add his summon weapon’s enhancement bonus to this save penalty. On a failure the target gains 2 marks, plus an additional mark per degree of failure. If the target succeeds by less than one degree it gains one mark.
 
 As a 3 AP action the blade binder may cause these marks to erupt, forcing weapons to be summoned from within the target, damaging them. When causing the marks to erupt the creature takes 1d10 + Psyche modifier damage per every mark on the target. All marks are removed from the target once they have erupted. A creature must be within 30 feet + 5 feet per 3 Blade Binder levels to erupt marks. Marks on the target last 10 minutes per Blade Binder level.
 
@@ -134,4 +134,4 @@ At 20th level, the binder’s source of power for his bound equipment grows to s
 
 The blade binder may transport himself here by spending 1 stamina as a full-round action which provokes attacks of opportunity. While in this area he may meditate for 1 hour. Upon finishing his meditation he becomes more aligned with his source of power allowing the blade binder to treat his MPB as 4 higher for the purposes of determining the power of any of his blade binder class features, as well as an additional blade and armor improvement. In addition, while in this sphere the blade binder reduces the cost of all his abilities that cost Ki points by 1 (minimum 0). This bonus lasts until the blade binder rests and regains stamina. The blade binder may spend a full-round action to return from his sphere, which always returns him to the point he entered his sphere from; this does not cost him a stamina to leave his sphere.
 
-The blade binder may bring 1 adjacent creature along to this plane as part of the same full-round action; but doing so requires a Mental save attack roll (1d20 + ½ blade binder level + Psyche modifier) They may add the enhancement bonus of a wielded weapon to this save attack. On a success the creature is brought to this sphere with him. The creature only remains within this sphere for 1 round per blade binder level, and it may attempt a new Mental save against the original save attack each round as a move action to attempt to force itself out of this sphere.
+The blade binder may bring 1 adjacent creature along to this plane as part of the same full-round action; but doing so allows the creature a Mental save (save penalty of three times his Psyche modifier + half his class level). They may add the enhancement bonus of a wielded weapon to this save penalty. On a failure the creature is brought to this sphere with him. The creature only remains within this sphere for 1 round per blade binder level, and it may attempt a new Mental save each round as a move action to attempt to force itself out of this sphere.

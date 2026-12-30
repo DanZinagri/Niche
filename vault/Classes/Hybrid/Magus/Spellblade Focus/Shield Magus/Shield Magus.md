@@ -14,7 +14,7 @@ When in defensive stance, and wielding a shield, the magus reduces the penalties
 ## Improved Training
 As a 3 AP  action the magus may spend 1 point from his ki pool to imbue his shield with a single spell, spending any spell points or other resources as part of casting at this time. Once imbued the spell remains imbued in the shield for 10 minutes per magus level. When a creature attempts to hit the magus with a melee attack and misses, or the magus successfully hits the creature with the shield, he may as a reaction expend the spell imbued within his shield casting and targeting the creature. The spell is treated as if it had successfully hit if it requires a touch attack. Once the spell has been cast from the shield the shield is no longer imbued.
 
-This may only be used with spells that target a single creature for their effect. If the spell calls for a saving throw you must still make a save attack as normal to determine the effect of the spell. Spells imbued with this ability may not be modified with meta talents. Only one spell may be imbued in a shield at a time.
+This may only be used with spells that target a single creature for their effect. If the spell calls for a saving throw the target must still make the saving throw as normal to determine the effect of the spell. Spells imbued with this ability may not be modified with meta talents. Only one spell may be imbued in a shield at a time.
 
 When casting a spell using spellstrike, the magus may choose to imbue his shield instead of casting the spell on the creature he is attacking.
 ## Advanced Training

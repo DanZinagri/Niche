@@ -17,7 +17,7 @@ There are three types of mundane alchemical items, all determining how they must
 - **Contact**: A contact alchemical item is applied when they come in contact with an object or creature. If the target of the contact item is unwilling it must be applied with a melee touch attack, or a ranged touch attack with a 10 foot range increment (maximum 5 range increments). All contact items may be applied to oneself or a willing creature as a 3 AP action.
 - **Ingested**: The effects of these items occur once a creature consumes the item.
 
-When an alchemical item calls for a save DC; alchemical save attacks are usually determined by the crafter. Usually this is calculated at 10 + ½ ranks in craft alchemy + Intelligence Modifier + Rarity Save attack bonus.
+When an alchemical item calls for a saving throw, its save DC is usually determined by the crafter. Usually this is calculated at 10 + ½ ranks in craft alchemy + Intelligence Modifier + Rarity Save DC bonus. The save penalty of an effect with a DC is twice the amount the DC exceeds 10.
 
 If the item was not crafted by a player and the save DC was not already defined for the item when it was obtained, then the minimum save DC should be the following (these bonuses include the save DC bonus for the rarity):
 

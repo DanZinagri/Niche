@@ -84,7 +84,7 @@ Characters who are prohibited from wearing armor may choose to enhance their clo
 
 # Implement Enhancement
 
-Implements are enhanced to boost the accuracy and potency of spells, having an enhancement bonus from their equipped gem ranging +1 to +5. These bonuses are applied to both the attack and damage rolls of spells cast while wielding it that require an attack roll and/or deal damage, while also granting this bonus to any save attack rolls of spells.
+Implements are enhanced to boost the accuracy and potency of spells, having an enhancement bonus from their equipped gem ranging +1 to +5. These bonuses are applied to both the attack and damage rolls of spells cast while wielding it that require an attack roll and/or deal damage, while also granting this bonus to the save penalty of spells.
 
 You do not gain the benefits of implement special abilities for wielding two implements at once; in addition once you use a implement with a seal of implement special abilities (such as extra spell and extra talent), you cannot benefit from a different seal's implement special abilities for 8 hours.
 

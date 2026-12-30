@@ -87,7 +87,7 @@ At 9th level, the fighter learns to maintain two stances at once; and may enter 
 At 10th level, the fighter gains improvements to the <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> abilities available to those with a stamina pool.
 
 - Second Wind: Once per day, when the fighter uses a second wind he may spend an additional stamina point to instead gain his Endurance modifier per 2 hit dice as direct healing, with healing over his maximum hit points being applied as Temporary hit points that last for 1 minute.
-- Extra Effort: A number of times per day equal to the fighter's Intelligence modifier (minimum 1) he may apply this ability to an attack roll or save attack; this must be done before the result of the attack or save attack has been revealed.
+- Extra Effort: A number of times per day equal to the fighter's Intelligence modifier (minimum 1) he may apply this ability to an attack or the save penalty of an ability, adding five times the result; this must be done before the target rolls its defenses or saving throw.
 - Marching Stamina:  You may use this ability a number of times per day equal to half your Endurance modifier (minimum 1) without spending stamina.
 - Roll With It: If the new roll succeeds you reduce the incoming damage by half and convert the remainder into nonlethal.
 - Unarmored Duelist: You may spend 1 stamina when using this ability to designate an additional number of targets with this ability equal to your Focus modifier (minimum 1).

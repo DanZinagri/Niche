@@ -3,7 +3,7 @@ name: Resilient Illusions
 share: false
 prerequisite: Illusion
 tags: ['School-Specialization', 'Wizard']
-description: You may roll twice and take the better result on your save attack rolls with illusion spells.
+description: Creatures must roll twice and take the worse result on saving throws against your illusion spells.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

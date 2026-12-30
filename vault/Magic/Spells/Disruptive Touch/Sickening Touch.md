@@ -9,5 +9,5 @@ tags:
   - Spell-Talents
   - Disruptive-Type
 special: 
-benefit: You cause a creature to become sickened on a successful save attack. If you succeed by two degrees or more the creature is instead exhausted.
+benefit: You cause a creature to become sickened on a failed save. If the creature fails by two degrees or more it is instead exhausted.
 ---

@@ -1,7 +1,7 @@
 ---
 share: true
 ---
-Creatures can attempt to perform various types of maneuvers to hinder, cripple, or move a foe rather than directly damaging it. Each maneuver has a different function and effect, but uses a similar set of stats and mechanics to determine success or failure. When an ability or feature refers to a maneuver it may refer to the specific type of maneuver only for ease of reference (such as a class feature allowing a character to make a “Sunder check” rather than a “Sunder maneuver save attack roll”).
+Creatures can attempt to perform various types of maneuvers to hinder, cripple, or move a foe rather than directly damaging it. Each maneuver has a different function and effect, but uses a similar set of stats and mechanics to determine success or failure. When an ability or feature refers to a maneuver it may refer to the specific type of maneuver only for ease of reference (such as a class feature allowing a character to make a “Sunder check” rather than a “Sunder maneuver check”).
 
 ## Maneuver Save Bonus
 
@@ -19,7 +19,7 @@ If a creature is capable of using another ability score when making attack rolls
 
 ## Performing a Maneuver
 
-When performing a maneuver, the creature performing the maneuver makes a save attack (1d20 + its MSB) against the target of the maneuver; the target resists by rolling 1d20 + its own MSB. If the creature performing the maneuver rolls equal or higher than the target’s result, the maneuver is a success; while a lower roll results in a failure. Some maneuvers may have effects that scale based on degrees of success or failure.
+When performing a maneuver, the creature performing the maneuver makes a maneuver check (1d20 + its MSB) against the target of the maneuver; the target resists by rolling 1d20 + its own MSB. If the creature performing the maneuver rolls equal or higher than the target’s result, the maneuver is a success; while a lower roll results in a failure. Some maneuvers may have effects that scale based on degrees of success or failure.
 
 ### Resisting a Maneuver
 
@@ -33,7 +33,7 @@ Similar to saving throws, maneuvers can result in an automatic hit or miss depen
 - A natural 20 from the defender or natural 1 from the attacker is always a failure.
 - If both the attacker and defender roll a natural 20 or both roll a natural 1, calculate success or failure normally based on final values.
 - Even if a weapon is being used to perform the maneuver, the maneuver itself cannot critically hit nor cause a critical threat.
-    - If an ability would allow a creature to perform a maneuver in addition to an attack, the attack itself can result in a critical threat, but the maneuver performed subsequently or separately from the attack gains no benefits from the critical and usually requires a separate roll for the maneuver save attack.
+    - If an ability would allow a creature to perform a maneuver in addition to an attack, the attack itself can result in a critical threat, but the maneuver performed subsequently or separately from the attack gains no benefits from the critical and usually requires a separate roll for the maneuver check.
 
 ## Types of Maneuvers
 

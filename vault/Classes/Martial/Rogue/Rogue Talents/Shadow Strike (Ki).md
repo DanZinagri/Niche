@@ -5,7 +5,7 @@ prerequisite: Sneak Attack, Rogue 6th
 tags:
   - Rogue-Talent
   - Rogue
-description: You may infuse your attacks with the void for 1 round per 2 rogue levels as a reaction for 1 stamina. While infused your attacks are capable of dealing full damage against incorporeal creatures. Against non-incorporeal creatures your sneak attacks make an additional Resilience save attack. A successful save attack causes the target to become fatigued for 1d4 rounds. This penalty lasts for an additional round for every 5 levels of rogue you possess.
+description: You may infuse your attacks with the void for 1 round per 2 rogue levels as a reaction for 1 stamina. While infused your attacks are capable of dealing full damage against incorporeal creatures. Against non-incorporeal creatures your sneak attacks require the target to make a Resilience save. On a failure the target becomes fatigued for 1d4 rounds. This penalty lasts for an additional round for every 5 levels of rogue you possess.
 special:
 ---
 ```dataviewjs

@@ -5,7 +5,7 @@ title: Poisons
 
 A poison is a substance that interferes with the natural functions of a living creature’s body, causing injury or death, typically requiring only a very small amount. The target of a poison may resist with a successful saving throw. Poisons can be delayed or cured with spells such as delay poison and neutralize poison.
 
-Poisons are somewhat unique in the fact that they utilize a DC for their saving throws rather than an opposed roll, though some creatures may still utilize an opposed roll if they naturally produce poison.
+Poisons are somewhat unique in the fact that they utilize a DC for their saving throws rather than the save penalty of a creature, though some creatures may still use their own save penalty if they naturally produce poison.
 
 ## Poison Types
 
@@ -53,7 +53,7 @@ While Profession(Toxicologist) is necessary to brew long-lasting poisons, there 
 
 Poison may be harvested from a creature, plant, or other object that contains a naturally occurring poison such as a dead body, milked from fangs or other similar parts of the creature, or even the leaves of a plant.
 
-Poison harvested in this way uses the normal save DC of the poison and is not treated as if the harvesting creature had crafted it (for the purposes of effects that would increase the DC from crafted poisons. If a poison harvested required an opposed roll rather than a DC, treat the DC as if the opposed roll had rolled a 10 (for example a +4 roll would become a 14 DC) Poisons become inert after 24 hours unless preserved.
+Poison harvested in this way uses the normal save DC of the poison and is not treated as if the harvesting creature had crafted it (for the purposes of effects that would increase the DC from crafted poisons. If a poison harvested used a save penalty rather than a DC, treat the DC as 10 + half the save penalty (for example a save penalty of 8 would become a 14 DC). Poisons become inert after 24 hours unless preserved.
 
 If a character wishes to preserve harvested poison for a longer period, they must treat it alchemically, as if crafting the poison with Profession(Toxicologist) but using the poison dose as the raw ingredients normally needed to brew a dose of the poison, allowing the crafter to create the poison at 75% cost. The craft DC is equal to the DC of the poison, and the DC of the poison may be improved as normally with poison crafting at the normal cost and crafting DC increase.
 

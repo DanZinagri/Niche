@@ -79,8 +79,8 @@ Crafting potions requires a Profession(Potioner) skill check rather than Profess
     1. Calculate the spell's effects using the crafted BCB of the potion.
     2. Unless otherwise specified it is assumed a potion has a SPB value equal to the BCB value of the potion.
     3. As these spells have no caster the rarity determines the CAM value that will be utilized in the spell, as noted on the rarity chart. This value is only used in spells with variable effects dependent on a CAM value.
-    4. Save DCs for a spell are calculated at 10+ ½ BCB + CAM value + Save DC Bonus (all determined by rarity and rank of the potion). Most potions are beneficial, but some may have ill effects for the drinker, or grant the drinker a spell that passively forces save attack rolls.
-        1. Save DC is used in place of save attack rolls, as the effects are dependent upon the potion rather than the user.
+    4. Save DCs for a spell are calculated at 10+ ½ BCB + CAM value + Save DC Bonus (all determined by rarity and rank of the potion). Most potions are beneficial, but some may have ill effects for the drinker, or grant the drinker a spell that passively forces saving throws.
+        1. Save DC is used in place of the save penalty of a caster, as the effects are dependent upon the potion rather than the user.
     5. Spells that would normally last for a concentration duration instead automatically end after 1 round.
         1. If a spell would normally allow for greater duration with a spell point it is generally recommended to make a version with the spell point rather than concentration.
     6. Class features that modify cast spells do not modify the effects of the potion.

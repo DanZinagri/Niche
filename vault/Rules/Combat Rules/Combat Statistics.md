@@ -13,7 +13,7 @@ Bonuses and penalties to a percentile check are added to or subtracted from the 
 
 ### Degrees of Success
 
-Every full 10 points between the result of a percentile check and its chance is one degree of success, or one degree of failure if the check failed. When an effect refers to the degrees of success of an attack or a save attack, use the degrees by which the target failed its defense or saving throw.
+Every full 10 points between the result of a percentile check and its chance is one degree of success, or one degree of failure if the check failed. When an effect refers to the degrees of success of an attack, spell, or ability, use the degrees by which the target failed its defense or saving throw.
 
 ## Resolving an Attack
 
@@ -101,6 +101,8 @@ A creature that is Flat-Footed cannot Dodge, but may still Parry and Block. A cr
 ### Dodge and Parry Reduction
 
 The enhancement bonus of a weapon counts as both Dodge Reduction and Parry Reduction, as does the enhancement bonus of an implement when making an attack with a spell. Some weapons are harder to avoid and list an additional amount, which is added to this.
+
+Half of the attacker’s [[Perception]] skill bonus (rounded down, minimum 0) also counts as Dodge Reduction on any attack it makes, including attacks with a spell. This does not apply to area effects.
 
 ### Dodge
 
