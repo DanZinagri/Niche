@@ -174,6 +174,23 @@ A creature may be equipped with any common or uncommon variants of their equipme
 
 For creatures without equipment and only natural weapons you may instead grant them a +2 bonus to their primary attack ability score (usually strength or dex); and a +1 bonus to natural armor. No increase or bonus is gained when the creature would gain a weapon special ability meaning most creatures should cap out at +5 natural armor and +10 to their ability score at 15th level.
 
+#### Natural Armor Rating
+
+Most creatures don't wear armor, and rely on their body to protect them instead. Choose the natural Armor Rating that best describes the creature:
+
+| Hide | Natural Armor Rating | Examples |
+| --- | --- | --- |
+| Skin or feathers | 0 | Humanoids, birds, small animals |
+| Thick fur or hide | 1 | Wolves, boars, horses |
+| Tough hide or light scales | 2 | Bears, crocodiles |
+| Heavy scales, shell, or stone | 3 | Dragons, giant beetles, earth elementals |
+
+Increase this by 1 for each size category above Medium. Half of the creature's natural armor bonus (rounded down) is then added, to a maximum Armor Rating of 6.
+
+A creature that is protected by damage reduction, such as a skeleton, or that wears armor usually has a natural Armor Rating of 0. Player characters and their races don't gain a natural Armor Rating from this table.
+
+Example: A Medium wolf with 3 Hit Dice has thick fur (1) and a natural armor bonus of +2, for an Armor Rating of 2. A Huge dragon with a natural armor bonus of +2 has heavy scales (3) and gains 2 for its size and 1 for its bonus, for an Armor Rating of 6.
+
 Creatures with equipment above their level should gain a +1 to their CR for every +1 enhancement bonus or special ability their equipment has beyond what they should for their hit dice. Remember any equipment on the creature should generally be available to the players once it has been slain so be careful in giving a creature a weapon too far above what would be appropriate for the players.
 
 ## 9. Spell Points and Stamina

@@ -165,7 +165,9 @@ Armor grants an Armor Rating. After subtracting damage reduction, reduce the rem
 
 Example: A creature in full plate (Armor Rating 5) with a heavy shield (DR 2) is hit for 47 damage, which contains four full 10s. DR 2 reduces this to 45, the Armor Rating reduces it by a further 20, and the creature takes 25 damage. A hit for 8 damage would be reduced to 6 by the shield, then by 5 from the Armor Rating, and the creature takes 1 damage.
 
-A creature with a natural armor bonus has an Armor Rating equal to half the bonus (rounded down). A creature with an Armor Rating from more than one source uses the highest.
+Many creatures are protected by thick fur, hide, or scales, which gives them a natural Armor Rating (see [[Creating Creatures]]). A natural armor bonus increases a creature's natural Armor Rating by half the bonus (rounded down); a creature without a natural Armor Rating is treated as having one of 0. A natural Armor Rating can't be higher than 6.
+
+A creature with an Armor Rating from more than one source, such as natural armor and worn armor, uses the highest.
 
 ### Armor Penetration
 
@@ -181,7 +183,7 @@ See the [[Damage Types]] rule page for more detailed information on each damage 
 
 ### Strength Bonus
 
-When you hit with a melee weapon, or a weapon with the bow or thrown weapon keyword, add your Strength modifier to the damage result. A bow adds no more than +4 this way, and a thrown weapon adds only half of your Strength modifier, even when thrown with two hands. Strength penalties are not halved.
+When you hit with a melee weapon, or a weapon with the bow or thrown weapon keyword, add your Strength modifier to the damage result. A bow adds only half of your Strength modifier, to a maximum of +5, and a thrown weapon adds only half of your Strength modifier, even when thrown with two hands. Strength penalties are not halved.
 
 ### Agility Bonus
 
@@ -191,7 +193,7 @@ When you hit with a ranged weapon, including a thrown weapon, add your Agility m
 
 When you deal damage with a weapon that you are wielding two-handed, you add 1-1/2 times your Strength bonus (Strength penalties are not multiplied). You don’t get this higher Strength bonus, however, when using a light weapon with two hands.
 
-Despite being held in two hands, bows by default only add their base Strength modifier (maximum +4), with some dealing more based on the individual weapon. Composite bows and warbows add 1-1/2 times the capped amount, for a maximum of +6.
+Despite being held in two hands, bows by default only add half of your Strength modifier (maximum +5), with some dealing more based on the individual weapon. Composite bows and warbows add 1-1/2 times this amount, for a maximum of +7.
 
 ### Wielding a Double Weapon
 

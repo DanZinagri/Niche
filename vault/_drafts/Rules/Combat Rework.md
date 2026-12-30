@@ -154,7 +154,7 @@ Willpower and Resilience:
 
 Ranged damage:
 
-72. (Decided) **Bows add at most +4 Strength to damage**, or +6 for bows that add 1.5 times it, as they also add Agility (item 73). Other options may raise the maximum later.
+72. (Decided) **Bows add half of the Strength modifier to damage, at most +5**, as they also add Agility (item 73). It was all of it, at most +4. Composite bows and warbows still add 1.5 times what other bows do, now at most +7 (decided for now). Other options may raise the maximum later.
 73. (Decided) **All ranged weapons add Agility to damage**: bows, crossbows, firearms, slings, and thrown weapons. Spells don't.
 74. (Decided) **Thrown weapons add half of the Strength modifier**, with no maximum, on top of Agility.
 75. **Details I filled in for items 73 and 74:** Splash weapons still add neither. Agility isn't multiplied for two hands. Throwing with two hands still adds half Strength, and a Strength penalty applies in full. Slings have the Throwing keyword, so they add half Strength too. Offensive Summon uses Psyche in place of Strength, so it adds half of Psyche.
@@ -176,6 +176,13 @@ Armor:
     - A hit of less than 10 is reduced by the whole Armor Rating once, to a minimum of 1. This makes armor much stronger against small hits. If some classes struggle with it, the fix is more damage or Armor Penetration.
     - The enhancement bonus of armor grants the same amount of Damage Reduction (it was 1 for every 2 points), so every point matters.
 83. (Decided) **The Strength Rating of a shield adds to the armor's.** The wiki already said so. The prototype game only used the higher one.
+
+84. **Creatures have a natural Armor Rating.** You asked for wolves to have 1 or 2, and dragons more. All of the numbers are mine:
+    - 0 to 3 from the hide, +1 for each size above Medium, plus half of the natural armor bonus as before, to a maximum of 6. The table is in Creating Creatures.
+    - A wolf has 1 at 1 Hit Die, 2 from 3 Hit Dice, and 3 from 9. It had 0, 1, and 2.
+    - Players only get the half of a natural armor bonus, as before. It doesn't add to worn armor, only the higher of the two counts (decided).
+    - Sunder only lowers the natural armor bonus, so it does nothing to the part from the hide. To check.
+    - Plant Form with Barkskin twice reached 6 at 10 BCB, better than full plate. Plant Form now gains +1 per 10 BCB (it was 5), and Barkskin no longer grows and stops at a total of +8, so together they give an Armor Rating of 4 (my numbers).
 
 # Still Uses the Old Rules
 

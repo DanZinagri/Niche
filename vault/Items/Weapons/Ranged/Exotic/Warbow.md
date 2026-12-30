@@ -15,7 +15,7 @@ special: Free
 keywords: Projectile, Bow, Wood
 shield_bonus: 
 shield_rating: 
-additona_effects: This weapon cannot be used while mounted; This weapon deals 1.5x str modifier (maximum +6) on ranged attacks instead of the usual 1x (maximum +4). A Warbow requires a 17 strength to wield or you take a -10 penalty on all attacks with it.
+additona_effects: This weapon cannot be used while mounted; This weapon adds 1.5x the Strength bonus of other bows to damage (maximum +7 instead of +5). A Warbow requires a 17 strength to wield or you take a -10 penalty on all attacks with it.
 description: 
 ---
 ```dataviewjs
