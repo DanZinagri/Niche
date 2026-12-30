@@ -167,6 +167,12 @@ Example: A creature in full plate (DR 2 and an Armor Rating of 5) is hit for 47 
 
 A creature with a natural armor bonus has an Armor Rating equal to half the bonus (rounded down). A creature with an Armor Rating from more than one source uses the highest.
 
+### Armor Penetration
+
+Some weapons, such as crossbows, have an Armor Penetration. The Armor Rating of any armor the target wears is treated as that much lower against the attack, to a minimum of 1. Armor with an Armor Rating of 1 or lower is unaffected, as are other sources such as natural armor, shields, and damage reduction.
+
+Example: A heavy crossbow (Armor Penetration 2) hits a creature in full plate for 47 damage. DR 2 reduces this to 45, and the Armor Rating of 5 is treated as 3. This reduces the damage by a further 12, and the creature takes 33 damage.
+
 ### Damage Types
 
 Damage is usually either Physical Damage or Elemental damage. The damage type is usually important for determining the interaction with a creature's defense and resistances in the form of DR they may possess; though other special interactions may exist.
@@ -175,15 +181,19 @@ See the [[Damage Types]] rule page for more detailed information on each damage 
 
 ### Strength Bonus
 
-When you hit with a melee weapon, or a weapon with the bow or thrown weapon keyword, add your Strength modifier to the damage result.
+When you hit with a melee weapon, or a weapon with the bow or thrown weapon keyword, add your Strength modifier to the damage result. A bow adds no more than +4 this way, and a thrown weapon adds only half of your Strength modifier, even when thrown with two hands. Strength penalties are not halved.
 
-#### Wielding a Weapon Two-Handed
+### Agility Bonus
+
+When you hit with a ranged weapon, including a thrown weapon, add your Agility modifier to the damage result. This is in addition to any Strength modifier the weapon adds, and is never multiplied for wielding the weapon in two hands. Splash weapons and spells don’t add it.
+
+### Wielding a Weapon Two-Handed
 
 When you deal damage with a weapon that you are wielding two-handed, you add 1-1/2 times your Strength bonus (Strength penalties are not multiplied). You don’t get this higher Strength bonus, however, when using a light weapon with two hands.
 
-Despite being held in two hands, bows by default only deal base strength modifier damage, with some dealing more based on the individual weapon.
+Despite being held in two hands, bows by default only add their base Strength modifier (maximum +4), with some dealing more based on the individual weapon. Composite bows and warbows add 1-1/2 times the capped amount, for a maximum of +6.
 
-#### Wielding a Double Weapon
+### Wielding a Double Weapon
 
 When you deal damage with a double weapon, you add 1-1/2 times your Strength bonus on the main hand attack (Strength penalties are not multiplied). You still deal normal damage with your off-hand attacks made with a double weapon.
 
@@ -229,9 +239,9 @@ The condition of a corpse is largely up to the GM as to how brutal a death may h
 
 ### Stabilizing
 
-When a creature is a -1 or lower but not yet dead they are considered dying until they are stabilized. At the start of their turn they must make a DC 15 Tenacity check to stabilize. The creature takes a penalty to this roll equal to the number of negative hit points they are currently at. A creature that is stable is no longer dying, and as such will not lose additional hit points each round, and does not need to make further Tenacity checks to stabilize. If the creature fails this check they remain dying and lose 1 hit point as usual.
+When a creature is a -1 or lower but not yet dead they are considered dying until they are stabilized. At the start of their turn they must make a DC 15 Resilience save to stabilize. The DC increases by the number of negative hit points they are currently at. A creature that is stable is no longer dying, and as such will not lose additional hit points each round, and does not need to make further Resilience saves to stabilize. If the creature fails this save they remain dying and lose 1 hit point as usual.
 
-If a stable creature at negative hit points takes damage, they are no longer stable and begin dying again, requiring Tenacity checks to become stable again on their turn.
+If a stable creature at negative hit points takes damage, they are no longer stable and begin dying again, requiring Resilience saves to become stable again on their turn.
 
 Other creatures may attempt to assist the dying character and stabilize them with a DC 15 Medic Check.
 

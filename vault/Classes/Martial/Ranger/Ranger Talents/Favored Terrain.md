@@ -4,7 +4,7 @@ prerequisite:
 tags:
   - Ranger-Hunter-Training
   - Ranger
-description: When selecting this hunter training the ranger may select a type of terrain from the list of terain types.<br><br>The ranger gains a +2 bonus on initiative checks and Knowledge (region), Perception, Stealth, Tenacity, and Survival skill checks when he is in this terrain. A ranger traveling through his favored terrain normally leaves no trail and cannot be tracked (though he may leave a trail if he so chooses). If a specific terrain falls into more than one category of favored terrain, the ranger’s bonuses do not stack; he simply uses whichever bonus is higher.<br><br>This hunter training may be selected more than once, each time selecting a new type of terrain.
+description: When selecting this hunter training the ranger may select a type of terrain from the list of terain types.<br><br>The ranger gains a +2 bonus on initiative checks and Knowledge (region), Perception, Stealth, and Survival skill checks, and Resilience saves, when he is in this terrain. A ranger traveling through his favored terrain normally leaves no trail and cannot be tracked (though he may leave a trail if he so chooses). If a specific terrain falls into more than one category of favored terrain, the ranger’s bonuses do not stack; he simply uses whichever bonus is higher.<br><br>This hunter training may be selected more than once, each time selecting a new type of terrain.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

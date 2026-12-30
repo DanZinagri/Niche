@@ -57,7 +57,7 @@ At each level (including 1st) a character may allocate points into their ability
 
 ### Save Skills
 
-Saving throws are the [[Mental]] and [[Resilience]] skills. At each level (including 1st) a character gains 1 free rank in either of them, in addition to their normal skill ranks. Mental skill ranks may also be spent on Mental, and physical skill ranks on Resilience. See the [[Skills]] page for more information.
+Saving throws are the [[Willpower]] and [[Resilience]] skills. At each level (including 1st) a character gains 1 free rank in either of them, in addition to their normal skill ranks. Mental skill ranks may also be spent on Willpower, and physical skill ranks on Resilience. See the [[Skills]] page for more information.
 
 ## Class Talent Progression
 

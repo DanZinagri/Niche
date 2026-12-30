@@ -1,15 +1,15 @@
 ---
 share: true
 ---
-Many abilities or magical attacks target a creature’s other statistics rather than their defenses, and instead attack them more directly. A character resists these with a Mental or Resilience saving throw, each of which is a skill. When a spell or ability calls for a saving throw, the target makes a percentile check to resist it. The creature using the spell or ability does not roll.
+Many abilities or magical attacks target a creature’s other statistics rather than their defenses, and instead attack them more directly. A character resists these with a Willpower or Resilience saving throw, each of which is a skill. When a spell or ability calls for a saving throw, the target makes a percentile check to resist it. The creature using the spell or ability does not roll.
 
 Effects that a creature would avoid by moving out of the way use Dodge instead of a saving throw (see [[Combat Statistics]]). Maneuvers are resisted with a creature’s MSB (see [[Maneuvers]]).
 
 ### Saving Throw Types
 
-#### Mental
+#### Willpower
 
-These saves measure your ability to bypass trickery, or resist effects that attempt to attack the mind and change perception of the world. Mental saves use the [[Mental]] skill, which is based on Focus.
+These saves measure your ability to bypass trickery, or resist effects that attempt to attack the mind and change perception of the world. Willpower saves use the [[Willpower]] skill, which is based on Psyche.
 
 #### Resilience
 
@@ -25,7 +25,7 @@ A creature’s chance to succeed at a saving throw can never be higher than 75%.
 
 The bonus of a save skill is its ranks + three times the ability modifier + 5 if trained + other modifiers. See the [[Skills]] page for how a creature gains ranks in its save skills.
 
-Some feats allow a creature to use a different ability modifier for a save skill, such as Analytical Mind and Force of Spirit.
+Some feats allow a creature to use a different ability modifier for a save skill, such as Analytical Mind.
 
 ### Save Penalty
 

@@ -51,16 +51,16 @@ Free ranks count towards this maximum.
 
 ### Save Skills
 
-[[Mental]] and [[Resilience]] are save skills. They determine how well a creature resists effects that call for a saving throw rather than being used to make skill checks. See [[Saving Throws]] for more information.
+[[Willpower]] and [[Resilience]] are save skills. They determine how well a creature resists effects that call for a saving throw rather than being used to make skill checks. Resilience also covers acts of raw endurance, such as holding your breath. See [[Saving Throws]] for more information.
 
 Save skill bonus = ranks + three times the ability modifier + 5 if trained + other modifiers
 
 | Skill      | Ability   | Used For          |
 | ---------- | --------- | ----------------- |
-| Mental     | Focus     | Mental saves      |
+| Willpower  | Psyche    | Willpower saves   |
 | Resilience | Endurance | Resilience saves  |
 
-At each level, including 1st, a creature gains 1 free rank in either Mental or Resilience, chosen when the level is gained. This is in addition to its normal skill ranks. A creature may also invest mental skill ranks into Mental, and physical skill ranks into Resilience. As with other skills, a creature can never have more ranks in a save skill than twice its total number of Hit Dice, including its free ranks.
+At each level, including 1st, a creature gains 1 free rank in either Willpower or Resilience, chosen when the level is gained. This is in addition to its normal skill ranks. A creature may also invest mental skill ranks into Willpower, and physical skill ranks into Resilience. As with other skills, a creature can never have more ranks in a save skill than twice its total number of Hit Dice, including its free ranks.
 
 A feat that changes the ability modifier of skills of your choice, such as Knowledge of Ages, cannot be used to select a save skill or a combat skill.
 

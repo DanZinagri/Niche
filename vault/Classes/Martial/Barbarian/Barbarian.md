@@ -55,7 +55,7 @@ At 5th level and every 5 levels thereafter the barbarian’s bonus to attacks in
 
 At 1st level, a barbarian becomes more sturdy than others treating their Endurance as 2 higher points per level of barbarian he possesses for the purposes of determining when he dies from hit point damage.
 
-In addition the barbarian gains a +1 class bonus to Tenacity and Athletics improving by +1 at 4th level and every 4 thereafter.
+In addition the barbarian gains a +1 class bonus to Resilience and Athletics improving by +1 at 4th level and every 4 thereafter.
 ## Battle Scars
 
 At 2nd level, the barbarian’s body has hardened from past battles gaining a +1 natural armor bonus (or increases his existing natural armor by an equal amount). In addition the barbarian reduces the damage he takes from bleed by 1 for any ongoing bleed effects on himself. This natural armor and bleed reduction increases by an additional 1 at 5th level and every 5 levels thereafter.

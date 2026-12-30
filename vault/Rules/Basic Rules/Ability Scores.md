@@ -17,6 +17,7 @@ Strength is a representation of a creature's physical power manifesting in their
 Agility represents a character reflexes and finesse, usually manifesting in their ability to avoid damage, perform precise skills, and their aim with ranged weapons.
 
 - Bonus to the Ranged skill, used to hit with ranged attacks.
+- Damage rolls on ranged weapons, including thrown weapons.
 - Bonus to Dodge
 
 ### Endurance (End)
@@ -26,7 +27,7 @@ Endurance represents a character's physical durability, usually manifesting in t
 - Hit points per level
 - Bonus to the Resilience skill, used for Resilience saves.
 - Number of rounds a character can hold their breath
-- Concentration and Tenacity checks.
+- Concentration checks.
 
 ### Intelligence (Int)
 
@@ -40,7 +41,6 @@ Intelligence is the accumulation knowledge a character has. This primarily affec
 
 Focus is representative of a character's ability to, as the name suggests, stay focused, but also their mental alacrity. Usually this is a character's ability to notice things both visually and socially, or even their ability to process and react in combat.
 
-- Bonus to the Mental skill, used for Mental saves.
 - How many additional reactions you receive per round.
 - Heal, Perception, Profession, and Sense Motive checks.
 
@@ -48,6 +48,7 @@ Focus is representative of a character's ability to, as the name suggests, stay 
 
 Psyche is a representation of a character's mental fortitude as well as force of personality. Used in may interaction skills such as Bluff/Diplomacy/and Intimidate it also represents a character's ability to force their will upon the world such as through their ability to use and manipulate magic objects.
 
+- Bonus to the Willpower skill, used for Willpower saves.
 - Activation and power of many magic items.
 
 ## Calculating Ability Scores

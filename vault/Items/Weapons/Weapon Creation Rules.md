@@ -13,7 +13,7 @@ All new ranged weapons begin with the following base statistics: Dmg (M) 1d2; Cr
 
 - **Sling**: This weapon contains the projectile and throwing keyword, The weapon begins with a range of 20/40 feet and a 1 AP reload.
 - **Bow**: A bow begins with a range of 120/240 feet, Dodge Reduction 15, and a free action reload. It also begins with 2 fewer design points. A bow can never select compact or lightweight properties.
-- **Crossbow/Firearms**: The weapon begins with the trigger keyword, a range of 100/200 feet and a 1 AP reload. A Crossbow or Firearm cannot take improved reload more than once.
+- **Crossbow/Firearms**: The weapon begins with the trigger keyword, a range of 100/200 feet and a 1 AP reload. A Crossbow also begins with Dodge Reduction 10 and Armor Penetration 1. A Crossbow or Firearm cannot take improved reload more than once.
 - **Thrown**: With a range of 20/40 feet, this weapon gains the lightweight feature. A thrown weapon begins with 2 fewer design points and lacks the projectile keyword and does not use ammunition, though may select the ammunition quality.
 - **Other**: The weapon is a projectile and thrown weapon, but is not a sling. The weapon begins with a range of 20/40 feet and a 1 AP reload.
 

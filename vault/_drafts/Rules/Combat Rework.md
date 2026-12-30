@@ -36,7 +36,7 @@ From your last message: Total Defense is removed. Dash is 2 AP, and can't be use
 Writing the full pages raised questions we hadn't discussed. I picked something for each so the pages read as complete rules. Items 1 to 5 matter most.
 
 1. **Feint no longer triggers sneak attack.** Feint now halves the target's Dodge instead of making it Flat-Footed, and Flat-Footed now only removes Dodge. Sneak attack and other abilities that need a Flat-Footed target no longer work off a Feint, unless you want to allow it. Greater Feint also needs rewording. Feint now costs 2 AP, and Improved Feint lowers this to 1.
-2. **Base Defense Bonus is gone.** It was half of Base Attack Bonus added to AC. Melee ranks now do that job for Parry, but nothing does it for Dodge. Defender now grants +5 to all defenses for every 8 ranks in Melee (every 4 with stamina), which may need a cap at high levels. Adamantine Fortress lets the fighter Dodge while Flat-Footed, but the second half of it still refers to touch AC. Only Armor Master still refers to Base Defense Bonus, and it waits for the class to be reworked. Defensive Mastery did nothing without it, so it moved to [_drafts](../Feats/Defensive%20Mastery.md).
+2. **Base Defense Bonus is gone.** It was half of Base Attack Bonus added to AC. Melee ranks now do that job for Parry, but nothing does it for Dodge. Defender now grants +5 to all defenses for every 8 ranks in Melee (every 4 with stamina), which may need a cap at high levels. Adamantine Fortress lets the fighter Dodge while Flat-Footed, or Block touch attacks if he is already immune to being Flat-Footed, which needs a shield. Only Armor Master still refers to Base Defense Bonus, and it waits for the class to be reworked. Defensive Mastery did nothing without it, so it moved to [_drafts](../Feats/Defensive%20Mastery.md).
 3. **Armor Sacrifice is removed along with Armor Redirection**, as it needs armor hit points to be tracked. Both are used by Armor Master, some fighter and weapon master abilities, and three magic items, which now need something new.
 4. **Run no longer has its drawbacks.** I dropped the straight line, the ban on difficult terrain, and being Flat-Footed, since it now works like Dash. The limit on rounds of continuous running is kept. As the MP is added to your normal movement, a creature with a speed of 30 feet can move 150 feet in a turn (120 feet in heavy armor).
 5. **Losing 2 AP is now half of a turn** instead of two fifths. This affects Staggered, Nauseated, and Disabled, which I left at 2.
@@ -48,7 +48,7 @@ Attacks and defenses:
 8. The automatic hit and miss rules for a natural 1 or 20 are gone, as is the critical hit for succeeding by 4 degrees.
 9. Natural armor grants an Armor Rating of half its bonus, and doesn't stack with worn armor.
 10. Precision damage ignores Armor Rating. It couldn't be redirected to armor before.
-11. Crossbows and firearms ignore half of the target's Armor Rating within half of their effective range, which is the same distance as before.
+11. Firearms ignore half of the target's Armor Rating within half of their effective range, which is the same distance as before. (Decided) Crossbows have an Armor Penetration instead, at any range: 1 for light and 2 for heavy crossbows, and the Armor Rating can't go below 1. The 1 on hand crossbows, double crossbows, and both wrist launchers is my number.
 12. Attacking a square with a splash weapon gains +20 in place of rolling against AC 5.
 
 Saves:
@@ -68,10 +68,10 @@ Actions and gear:
 
 Saves as skills:
 
-21. **Mental and Resilience are now skills**, and Physical is gone. They work like combat skills: ranks + three times the ability modifier + 5 if trained. A character gets 1 free rank each level for either one, in place of the 2 save points per level, and can spend normal skill ranks on them. The free rank is my own number.
+21. **Willpower (first named Mental) and Resilience are now skills**, and Physical is gone. They work like combat skills: ranks + three times the ability modifier + 5 if trained. A character gets 1 free rank each level for either one, in place of the 2 save points per level, and can spend normal skill ranks on them. The free rank is my own number.
 22. **Maneuvers are resisted with MSB.** They were the main use of Physical saves, and still roll a d20 while Dodge is a percentage, so Dodge couldn't replace them directly. MSB(Agi) lets a creature use Agility in place of Strength.
 23. **Undead and constructs are immune to more.** They were immune to Resilience(End) but not Resilience(Psy). As there is only one Resilience now, they are immune to all of it.
-24. Analytical Mind (Intelligence for Mental) and Force of Spirit (Psyche for Resilience) are new. Like Force of Personality (Psyche for Mental), they are now skill feats.
+24. Analytical Mind (Intelligence for Willpower) is new, and is now a skill feat. Force of Personality and Force of Spirit are gone (item 71).
 25. Great Fortitude, Steel Mind, and Lightning Reflexes still give +2, which is now only 2%. I suggest +5.
 26. Creatures and companions have one good save (ranks equal to Hit Dice) and one bad save (half).
 
@@ -90,7 +90,7 @@ Converting old saves in 80 notes:
 
 Rank cap of twice your level:
 
-34. **The cap applies to every skill**, including Mental, Resilience, and normal skills. Free ranks count towards it, so a martial character can buy 1 more rank of Melee each level. Casting levels count half as much for Melee and Ranged, as before, and martial levels count half as much for Spellcraft.
+34. **The cap applies to every skill**, including Willpower, Resilience, and normal skills. Free ranks count towards it, so a martial character can buy 1 more rank of Melee each level. Casting levels count half as much for Melee and Ranged, as before, and martial levels count half as much for Spellcraft.
 35. **Extra Melee ranks only help against Parry.** They do nothing against Dodge, so a creature that only Dodges is as hard to hit as before. Sense Motive does that job (item 39).
 36. **Everything that scales with ranks arrives sooner** for a character that keeps Melee at the cap: Power Stance's first increase comes at 4th level instead of 8th. MSB is half your ranks, so it grows twice as fast too. The same goes for Spellcraft and save penalties.
 37. The 17 feats that needed 1 rank now need 2. A fighter has to buy a rank at 1st level to take one. A character with only casting levels can't until 2nd level.
@@ -141,6 +141,24 @@ Base Attack Bonus and attack rolls (all decided except 64):
 66. **The Parry feat** lets you spend a Reaction to roll Parry again. This only stands in until you decide what it should do.
 67. **Orc Weapon Expertise** gave +2 to confirm critical hits, which no longer happens. It's now 2 extra damage on a critical hit.
 
+Willpower and Resilience:
+
+68. (Decided) **Mental is renamed Willpower and uses Psyche** in place of Focus. Focus keeps reactions, Perception, Sense Motive, and Medic. The Mental keyword on spells and the mental skill category keep their names.
+69. (Decided) **Tenacity is merged into Resilience.** Holding your breath, running, starving, and stabilizing are now in [Resilience](../../Skills/Physical%20Skills/Resilience.md).
+70. **Tenacity checks became Resilience saves with the same DCs**, using the rule for effects that list a DC (item 13).
+    - Negative hit points now raise the DC to stabilize, which is 2% for each in place of 5%.
+    - A save can't succeed more than 75% of the time, so a tough creature can still fail these.
+    - Bonuses to Tenacity kept their numbers but now apply to every Resilience save (Barbarian, Favored Terrain, Work Animal). Toughness's +4 is worth less, see item 52.
+    - The Extra Effort stamina ability adds to skill checks, so it no longer helps with these.
+71. **Force of Personality is removed**, as Willpower already uses Psyche. It's in [_drafts](../Feats/Force%20of%20Personality.md). I didn't add a feat to use Focus instead. (Decided) [Force of Spirit](../Feats/Force%20of%20Spirit.md) is removed too, as Psyche would have covered both saves for one feat. Only Endurance can be used for Resilience now.
+
+Ranged damage:
+
+72. (Decided) **Bows add at most +4 Strength to damage**, or +6 for bows that add 1.5 times it, as they also add Agility (item 73). Other options may raise the maximum later.
+73. (Decided) **All ranged weapons add Agility to damage**: bows, crossbows, firearms, slings, and thrown weapons. Spells don't.
+74. (Decided) **Thrown weapons add half of the Strength modifier**, with no maximum, on top of Agility.
+75. **Details I filled in for items 73 and 74:** Splash weapons still add neither. Agility isn't multiplied for two hands. Throwing with two hands still adds half Strength, and a Strength penalty applies in full. Slings have the Throwing keyword, so they add half Strength too. Offensive Summon uses Psyche in place of Strength, so it adds half of Psyche.
+
 # Still Uses the Old Rules
 
 The [list of notes to convert](Combat%20Rework%20-%20Notes%20to%20Convert.md) links to each one. These need a decision rather than a simple conversion:
@@ -177,10 +195,10 @@ I left these alone, as they were there before the rework.
 
 # Open Questions
 
-1. **How do damage and hit points change?** Next on the list, starting with damage. Ideas so far: Strength mattering more in melee, projectile weapons using Agility so crossbows are viable, and slower hit point growth that keeps the Hit Die important.
+1. **How do damage and hit points change?** Next on the list, starting with damage. Ideas so far: Strength mattering more in melee, projectile weapons using Agility so crossbows are viable (done, items 72 to 75), and slower hit point growth that keeps the Hit Die important.
 2. **Should Spellcraft be split in two**, one skill for spells that attack and one for spells that allow a save? I used one, as most casters use both kinds.
 3. **What replaces the save bonus from Resist?** Resist 1 also gave +1 to saves. It's dropped for now.
-4. **Which other weapons get Dodge or Parry Reduction?** (Decided for bows) Bows have Dodge Reduction 15, as they face a miss chance as well as Dodge. In the prototype this raises a human ranger from 27% to 59% of runs won. No other weapon lists any yet, including crossbows.
+4. **Which other weapons get Dodge or Parry Reduction?** (Decided for bows and crossbows) Crossbows have Dodge Reduction 10. Bows have Dodge Reduction 15, as they face a miss chance as well as Dodge. In the prototype this raises a human ranger from 27% to 59% of runs won. No other weapon lists any yet, including firearms.
 5. **How many ranks does each class get?**
 6. **What can the other skills do in a fight?** Early ideas: Acrobatics to leave a threatened space, Athletics for maneuvers, Medic for healing.
 7. **Which defensive spells become self only?** Extra chances to avoid an attack multiply with Dodge and Parry. An Agility rogue stops 62% to 76% of melee attacks, and would stop 81% to 88% with a full Blur, so Blur should probably become Personal. Decoy already is.

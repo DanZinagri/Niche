@@ -127,7 +127,7 @@ In addition the grim knight gains access to the following list of special traits
 - **Undead Will:** The grim knight gains immunity to fear effects, unless those fear effects would bypass the immunities of undead.
 - **Undead Vitality**: You gain fast healing 1.
 - **Shadow Veil**: You emit an area of darkness around you reducing the light level by 1 step within 30 feet.
-- **Fear Aura**: You may activate a fear aura as a reaction, causing creatures within 30 feet to make a Mental save (save penalty of three times your casting ability modifier + half your SPB), adding any implement enhancement bonuses you possess to the save penalty. Creatures that fail become shaken while within the fear aura and an additional 1d4+1 rounds after leaving it. For each degree of failure the fear effect is increased by 1 step. You may end the fear aura as a reaction.
+- **Fear Aura**: You may activate a fear aura as a reaction, causing creatures within 30 feet to make a Willpower save (save penalty of three times your casting ability modifier + half your SPB), adding any implement enhancement bonuses you possess to the save penalty. Creatures that fail become shaken while within the fear aura and an additional 1d4+1 rounds after leaving it. For each degree of failure the fear effect is increased by 1 step. You may end the fear aura as a reaction.
 - **Blood Drain (requires Vampire specialization)**: You gain the Blood Drain universal ability.
 - **Grim Ray (requires Litch specialization)**: You may use your Grim Touch ability on creatures up to 30 feet away as a ranged touch attack.
 - **Undead Mutations (requires Necromancer specialization)**: You may grant a single trait to each of your undead from animate dead for the duration of the Unlife Transformation.

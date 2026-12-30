@@ -4,7 +4,7 @@ share: false
 Notes that still use the old combat rules, grouped by folder. This was made with a text search, so a few entries only mention a term in passing. See [Combat Rework](Combat%20Rework.md) for how to read old text until it's converted.
 
 - 286 notes use an old attack, defense, save, or action rule.
-- 238 more only list an AP cost or an older action type, and are at the end. Their costs need a look once spells and class abilities are reviewed.
+- 237 more only list an AP cost or an older action type, and are at the end. Their costs need a look once spells and class abilities are reviewed.
 
 # Old Rules
 
@@ -343,4 +343,4 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 
 **Rules (6)**: [Common Rules](../../Rules/Basic%20Rules/Common%20Rules.md), [Drugs & Addiction](../../Rules/Basic%20Rules/Drugs%20%26%20Addiction.md), [Casting Time](../../Rules/Magic%20Rules/Casting%20Time.md), [Engulf](../../Rules/Basic%20Rules/Universal%20Abilities/Engulf.md), [Variable Size](../../Rules/Companion%20Rules/Companion%20Talents/Variable%20Size.md), [Diagram Caster](../../Rules/Magic%20Rules/Casting%20Origin/Diagram%20Caster.md)
 
-**Skills (12)**: [Appraise](../../Skills/Mental%20Skills/Appraise.md), [Bluff](../../Skills/Mental%20Skills/Bluff.md), [Intimidate](../../Skills/Mental%20Skills/Intimidate.md), [Medic](../../Skills/Mental%20Skills/Medic.md), [Perception](../../Skills/Mental%20Skills/Perception.md), [Survival](../../Skills/Mental%20Skills/Survival.md), [Use Magic Device](../../Skills/Mental%20Skills/Use%20Magic%20Device.md), [Acrobatics](../../Skills/Physical%20Skills/Acrobatics.md), [Disable Device](../../Skills/Physical%20Skills/Disable%20Device.md), [Sleight of Hand](../../Skills/Physical%20Skills/Sleight%20of%20Hand.md), [Tenacity](../../Skills/Physical%20Skills/Tenacity.md), [Profession](../../Skills/Varied%20Skills/Profession.md)
+**Skills (11)**: [Appraise](../../Skills/Mental%20Skills/Appraise.md), [Bluff](../../Skills/Mental%20Skills/Bluff.md), [Intimidate](../../Skills/Mental%20Skills/Intimidate.md), [Medic](../../Skills/Mental%20Skills/Medic.md), [Perception](../../Skills/Mental%20Skills/Perception.md), [Survival](../../Skills/Mental%20Skills/Survival.md), [Use Magic Device](../../Skills/Mental%20Skills/Use%20Magic%20Device.md), [Acrobatics](../../Skills/Physical%20Skills/Acrobatics.md), [Disable Device](../../Skills/Physical%20Skills/Disable%20Device.md), [Sleight of Hand](../../Skills/Physical%20Skills/Sleight%20of%20Hand.md), [Profession](../../Skills/Varied%20Skills/Profession.md)

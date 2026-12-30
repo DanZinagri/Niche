@@ -60,15 +60,15 @@ In this section we’ll define the hardness and hit points for various objects. 
 
 If a character goes without food or water for too long they begin to risk their health, eventually leading to death. A character needs at least one gallon of water to avoid dehydration and one pound of food each day to avoid starvation. For each size category below medium reduce the value by 50% and each size category above medium increase by 50%. In Tier 2 Heat a character will need an additional 50% water plus an additional 50% for each category above Tier 2 to avoid dehydration.
 
-A character can go without water for 2 days plus a number of hours equal to their constitution score, after which the character must begin to make Tenacity checks (DC 12, +1 for each previous check) each hour to avoid taking 1d6 points of nonlethal damage.
+A character can go without water for 2 days plus a number of hours equal to their Endurance score, after which the character must begin to make Resilience saves (DC 12, +1 for each previous save) each hour to avoid taking 1d6 points of nonlethal damage.
 
-A character can go without food for 5 days, after which they must make a Tenacity check (DC 12, +1 for each previous check) or take 1d6 points of nonlethal damage.
+A character can go without food for 5 days, after which they must make a Resilience save (DC 12, +1 for each previous save) or take 1d6 points of nonlethal damage.
 
 A character who has taken nonlethal damage from Starvation or Dehydration is fatigued and cannot recover this nonlethal damage until they get adequate food and water; this in addition to potential fatigue caused by nonlethal damage. This nonlethal damage bypasses any resistances or immunities and temporary hit points a character may possess.
 
 # Suffocation
 
-A creature unable to breathe can hold their breath for a number of rounds equal to their Endurance score. If the character has ranks in Tenacity they may add their ranks in Tenacity to the number of rounds they can hold their breath. If a creature spends more than 2 AP each round the amount of time they can hold their breath is reduced by 1 round. Once a creature has run out of rounds of breath they must make a Tenacity check (DC 12, +1 for each previous check) or take 2d10 points of nonlethal damage.
+A creature unable to breathe can hold their breath for a number of rounds equal to their Endurance score. If the character has ranks in Resilience they may add their ranks in Resilience to the number of rounds they can hold their breath. If a creature spends more than 2 AP each round the amount of time they can hold their breath is reduced by 1 round. Once a creature has run out of rounds of breath they must make a Resilience save (DC 12, +1 for each previous save) or take 2d10 points of nonlethal damage.
 
 A creature who has taken nonlethal damage from Suffocation is fatigued and cannot recover this nonlethal damage until they are able to breathe again; this in addition to potential fatigue caused by nonlethal damage. This nonlethal damage bypasses any resistances or immunities and temporary hit points a creature may possess.
 

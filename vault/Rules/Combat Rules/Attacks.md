@@ -63,7 +63,7 @@ If the attack misses, or the target avoids it with a Dodge, roll a d8. Starting 
 
 When targeting a creature that is larger than medium you may pick any square the creature occupies using that square as the target location should it miss and need to determine where it lands; a miss that lands within the creature’s square does not turn a miss into a direct hit, though will deal splash damage as normal.
 
-Unless otherwise specified, splash weapons may be thrown as any other thrown weapon, but do not treat their damage as weapon damage for the purposes of effects that multiply or add additional weapon damage. Splash weapons do not deal strength modifier damage when thrown like normal splash, and are destroyed after their effect resolves making them unrecoverable.
+Unless otherwise specified, splash weapons may be thrown as any other thrown weapon, but do not treat their damage as weapon damage for the purposes of effects that multiply or add additional weapon damage. Splash weapons do not add your Strength or Agility modifier to damage when thrown like normal splash, and are destroyed after their effect resolves making them unrecoverable.
 
 ## Natural Attacks
 

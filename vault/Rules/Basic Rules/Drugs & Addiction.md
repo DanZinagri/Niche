@@ -29,7 +29,7 @@ Much like poisons, drugs fall into four categories: contact, ingested, inhaled, 
 
 When a character makes regular use of a drug, they risk becoming addicted to that drug and suffering additional penalties when deprived of it.
 
-A character that is affected by a drug (whether a full dose or merely the side-effects), must make Resilience and Mental saves at the end of the day to avoid becoming addicted to that drug. If both saves are successful, the character suffers no ill effects from their drug use. Otherwise, compare degrees of success and failure to determine whether the character suffers from an addiction.
+A character that is affected by a drug (whether a full dose or merely the side-effects), must make Resilience and Willpower saves at the end of the day to avoid becoming addicted to that drug. If both saves are successful, the character suffers no ill effects from their drug use. Otherwise, compare degrees of success and failure to determine whether the character suffers from an addiction.
 
 With one successful save and one failed save, the character suffers from a mild addiction. If the successful save had an additional degree of success and the failed save had no additional degrees of failure, this makes up for the failed save and the character is not addicted. Likewise, if one save failed by an additional degree of failure, the successful save would require two additional degrees of success to overcome it.
 
@@ -51,7 +51,7 @@ Characters suffering from a severe addiction receive a -4 penalty to all d20 rol
 
 # Recovering From Addiction
 
-Once a character is addicted to a drug, they receive a new set of saves and the end of each day to break the addiction as long as they did not take any doses of the drug on that day. Each day that the character goes without taking the drug, the DC lowers by 2 (to a minimum of the drug’s base DC). When making saves to break the addiction, the character still rolls both Resilience and Mental saves, but only needs to succeed on one. A successful save lowers the addiction severity by one step (severe to moderate, moderate to mild, mild to recovered).
+Once a character is addicted to a drug, they receive a new set of saves and the end of each day to break the addiction as long as they did not take any doses of the drug on that day. Each day that the character goes without taking the drug, the DC lowers by 2 (to a minimum of the drug’s base DC). When making saves to break the addiction, the character still rolls both Resilience and Willpower saves, but only needs to succeed on one. A successful save lowers the addiction severity by one step (severe to moderate, moderate to mild, mild to recovered).
 
 Addiction is a disease of both the mind and body. A successful Medic skill check against the current DC of the addiction grants the character a +4 competence bonus to the saves on that day (as per the Treat Disease use of the Medic skill). Spells such as Cleanse, which can remove conditions, do not remove the mental damage caused by addiction but lower the DC of the save for that day by -4 if it can remove a condition of the addiction’s tier (a mild addiction is equivalent to a Tier 1 condition, a moderate addiction is a Tier 2, and a severe addiction is a Tier 3).
 

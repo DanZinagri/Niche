@@ -7,6 +7,8 @@ damage: 1d6
 critical: 19-20 / x2
 type: P
 range: 140/280 ft
+dodge_reduction: 10
+armor_penetration: 1
 category: 
 capacity: 1
 tags: ['Weapons', 'Ranged', 'Exotic-Weapon']

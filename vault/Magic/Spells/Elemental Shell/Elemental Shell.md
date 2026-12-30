@@ -12,7 +12,7 @@ Target: One Creature
 Duration: Concentration or 1 minute per BCB (see description)
 Range: Touch
 Action: 3 AP
-Saving Throw: Mental negates (harmless)
+Saving Throw: Willpower negates (harmless)
 Spell Resistance: No
 Description: |-
   You can surround a target with a protective layer of elemental energy for as long as you concentrate, or you can spend a spell point to allow the spell to continue without concentration for 1 minute per BCB; and may dismiss the spell as a 3 AP action.

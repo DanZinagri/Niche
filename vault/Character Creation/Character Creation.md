@@ -135,7 +135,7 @@ Now that you’ve selected a class you are given your skill ranks per level. Thi
 - **Skill Feat**: A skill feat is a category of feat that grants a character additional prowess and versatility in a skill. At first level a character must select a single skill feat, and usually this choice would be in a skill that is important to your character’s function; such as for example stealth for a rogue, or concentration for a caster. Many skill feats also grant additional bonuses based on how many ranks a character has in a skill, granting additional bonuses as they level.
 - **Racial Feat**: A racial feat is a feat that only your race or lineage may take. These usually represent a focus on a physical trait or cultural training you may have that would be beneficial to your progression. Additionally a character may choose mixed heritage or mixed blood race feats; these feats must be selected at first level, and cost a feat, but grant a character access to additional options in their feats as they level, and allow for unique combinations such as a Human-Elf hybrid, or simply a hybrid between Wood elf and High Elf.
 - **Any Feat**: This slot may be taken up by any feat of the character’s choice that they qualify for, general, martial, combat, race, skll, and so on. This is usually an important feat slot as it can help a character progress in many different ways and grants a lot of flexibility.
-- **Two Bonus Feats**: These may also be any feat the character qualifies for. This is a good place to choose a feat that lets a character use a different ability score than normal. For example, Weapon Finesse allows a character to use Agility in place of Strength for the Melee skill with certain weapons, and Force of Personality uses Psyche in place of Focus for Mental saves. One of these feats may be given up to take [[Drawbacks/Drawbacks|drawbacks]].
+- **Two Bonus Feats**: These may also be any feat the character qualifies for. This is a good place to choose a feat that lets a character use a different ability score than normal. For example, Weapon Finesse allows a character to use Agility in place of Strength for the Melee skill with certain weapons, and Analytical Mind uses Intelligence in place of Psyche for Willpower saves. One of these feats may be given up to take [[Drawbacks/Drawbacks|drawbacks]].
 
 ## Determine Starting Hit Points:
 
@@ -155,9 +155,9 @@ All character start with 100 gp and, each character begins play with a single ba
 
 ## Determining Saving Throws:
 
-Saving throws are determined by two skills. [[Mental]] uses Focus and [[Resilience]] uses Endurance, though certain feats allow a different ability score to be used.
+Saving throws are determined by two skills. [[Willpower]] uses Psyche and [[Resilience]] uses Endurance, though certain feats allow a different ability score to be used.
 
-At each level, including 1st, a character gains 1 free rank in either Mental or Resilience. They may also spend mental skill ranks on Mental, and physical skill ranks on Resilience. This is up to personal choice and a character’s confidence in their saving throws based on their stats. See [[Saving Throws]] for how a save is made.
+At each level, including 1st, a character gains 1 free rank in either Willpower or Resilience. They may also spend mental skill ranks on Willpower, and physical skill ranks on Resilience. This is up to personal choice and a character’s confidence in their saving throws based on their stats. See [[Saving Throws]] for how a save is made.
 
 ## Determine Initiative, Defenses, and Combat Skills:
 

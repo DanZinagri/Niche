@@ -16,7 +16,7 @@ keywords: Projectile, Bow, Wood
 shield_bonus: 
 shield_rating: 
 additona_effects: 
-description: This weapon deals 1.5x str modifier on ranged attacks instead of the usual 1x. A composite shortbow requires a 13 strength to wield or you take a -10 penalty on all attacks with it.
+description: This weapon deals 1.5x str modifier (maximum +6) on ranged attacks instead of the usual 1x (maximum +4). A composite shortbow requires a 13 strength to wield or you take a -10 penalty on all attacks with it.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {
