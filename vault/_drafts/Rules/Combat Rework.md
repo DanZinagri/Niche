@@ -31,7 +31,7 @@ From your last message: Total Defense is removed. Dash is 2 AP, and can't be use
 
 Writing the full pages raised questions we hadn't discussed. I picked something for each so the pages read as complete rules. Items 1 to 5 matter most.
 
-1. **Feint is very strong now.** Flat-Footed removes every defense, and melee attacks hit automatically, so a successful 1 AP Feint guarantees a hit. The same applies to every creature that hasn't acted yet in the first round. Flat-Footed could remove only Dodge, or halve defenses, instead.
+1. **Feint no longer triggers sneak attack.** Feint now halves the target's defenses instead of making it Flat-Footed, and Flat-Footed now only removes Dodge. Sneak attack and other abilities that need a Flat-Footed target no longer work off a Feint, unless you want to allow it. Greater Feint and Improved Feint also need rewording. Improved Feint lowers the cost to 2 AP, but Feint already costs 1.
 2. **Base Defense Bonus is gone.** It was half of Base Attack Bonus added to AC. Melee ranks now do that job for Parry, but nothing does it for Dodge. Defender, Defensive Mastery, and Armor Master still refer to it.
 3. **Armor Sacrifice is removed along with Armor Redirection**, as it needs armor hit points to be tracked. Both are used by Armor Master, some fighter and weapon master abilities, and three magic items, which now need something new.
 4. **Run no longer has its drawbacks.** I dropped the straight line, the ban on difficult terrain, and being Flat-Footed, since it now works like Dash. The limit on rounds of continuous running is kept. As the MP is added to your normal movement, a creature with a speed of 30 feet can move 150 feet in a turn (120 feet in heavy armor).
@@ -59,6 +59,8 @@ Actions and gear:
 17. Readied movement grants +10 to defenses and saves if it was triggered by an attack or spell.
 18. Catching a thrown object no longer needs a roll from the catcher.
 19. Deflecting, Double-Plated, Impact Absorbing, Nimble, Razored, Blocking, and Raise Shield were reworded for the new rules. Double-Plated now only affects the armor's hit points, so it's nearly worthless.
+
+20. Only a helpless creature loses all of its defenses. Being unaware of an attack counts as Flat-Footed, so a surprised creature can still Parry and Block.
 
 # Still Uses the Old Rules
 

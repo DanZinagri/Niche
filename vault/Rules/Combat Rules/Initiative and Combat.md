@@ -33,4 +33,4 @@ If some, but not all, of the creatures in a combat are aware of their opponents,
 
 Once combat has begun all creatures are treated as flat-footed until they have had a chance to act. Once a creature takes their first turn in combat they are no longer flat-footed for the remainder of combat; some abilities may allow a creature to be treated as flat-footed after this, with the ability specifying the duration of this effect.
 
-When a creature is flat-footed they cannot attempt to Dodge, Parry, or Block. Some abilities and class features may allow a creature to avoid being flat footed at the start of combat. In addition, a flat-footed character can’t use reactions.
+When a creature is flat-footed they cannot attempt to Dodge, but may still Parry and Block. Some abilities and class features may allow a creature to avoid being flat footed at the start of combat. In addition, a flat-footed character can’t use reactions.

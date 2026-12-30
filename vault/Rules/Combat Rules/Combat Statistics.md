@@ -96,7 +96,7 @@ When a creature is hit by an attack it attempts each defense it qualifies for in
 
 A creature's chance to succeed with a single defense can never be higher than 75%.
 
-A creature that is Flat-Footed, helpless, or unaware of an attack cannot attempt a defense against it.
+A creature that is Flat-Footed cannot Dodge, but may still Parry and Block. A creature that is helpless cannot attempt any defense.
 
 ### Dodge and Parry Reduction
 

@@ -47,4 +47,4 @@ A creature may make a Bluff skill check to Feint. More information on the Feint 
 
 #### Action/Retry
 
-Performing a feint is a 3 AP action, with feats and abilities allowing a feint to be made more quickly or as part of another action. You may feint a creature multiple times in the same combat..
+Performing a feint is a 1 AP action, with feats and abilities allowing a feint to be made more quickly or as part of another action. You may feint a creature multiple times in the same combat..

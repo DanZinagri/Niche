@@ -59,7 +59,7 @@ Aid may also be used to assist with skill checks, so long as the creature is wit
 
 ### Feint
 
-A creature may make a Bluff skill check to Feint as a 1 AP action. This check is opposed by the target’s Sense Motive skill check. If successful, the target is Flat-Footed against the next melee attack made by the feinting creature before the end of the feinting creature’s next turn. For each degree of success, this lasts for one additional attack (but still ends at the end of the feinting creature’s next turn). Feinting against a creature who is not a humanoid or monstrous humanoid creature imparts a -4 penalty to the Bluff check, while a Feint against a target with an intelligence of 1 or 2 imparts a -8 penalty to the Bluff check.
+A creature may make a Bluff skill check to Feint as a 1 AP action. This check is opposed by the target’s Sense Motive skill check. If successful, the target’s chance to Dodge, Parry, and Block is halved (rounded down) after all other modifiers, against the next melee attack made by the feinting creature before the end of the feinting creature’s next turn. For each degree of success, this lasts for one additional attack (but still ends at the end of the feinting creature’s next turn). Feinting against a creature who is not a humanoid or monstrous humanoid creature imparts a -4 penalty to the Bluff check, while a Feint against a target with an intelligence of 1 or 2 imparts a -8 penalty to the Bluff check.
 
 ### Use a Skill
 
