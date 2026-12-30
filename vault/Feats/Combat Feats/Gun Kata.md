@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Unarmed Strike Proficiency, Base Attack Bonus +1
+prerequisite: Unarmed Strike Proficiency, 1 rank in Melee or Ranged
 share: 
 tags:
   - Feat

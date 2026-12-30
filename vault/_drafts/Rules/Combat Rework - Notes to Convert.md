@@ -3,8 +3,8 @@ share: false
 ---
 Notes that still use the old combat rules, grouped by folder. This was made with a text search, so a few entries only mention a term in passing. See [Combat Rework](Combat%20Rework.md) for how to read old text until it's converted.
 
-- 590 notes use an old attack, defense, save, or action rule.
-- 167 more only list an AP cost or an older action type, and are at the end. Their costs need a look once spells and class abilities are reviewed.
+- 583 notes use an old attack, defense, save, or action rule.
+- 170 more only list an AP cost or an older action type, and are at the end. Their costs need a look once spells and class abilities are reviewed.
 
 # Old Rules
 
@@ -163,26 +163,24 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Eldritch Resistances (Su)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Shoggoth/Shoggoth%20Bloodline%20Boons/Eldritch%20Resistances%20%28Su%29.md) | Resist or old DR format |
 | [Sticky Body (Ex)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Shoggoth/Shoggoth%20Bloodline%20Boons/Sticky%20Body%20%28Ex%29.md) | Save attack or save DC |
 
-## Feats (147)
+## Feats (142)
 
 | Note | Uses |
 | ---- | ---- |
-| [Balanced Flurry](../../Feats/Combat%20Feats/Balanced%20Flurry.md) | Base Attack Bonus, Attack rolls |
+| [Balanced Flurry](../../Feats/Combat%20Feats/Balanced%20Flurry.md) | Attack rolls |
 | [Big Game Hunter](../../Feats/Combat%20Feats/Big%20Game%20Hunter.md) | Attack rolls |
 | [Cleave Through](../../Feats/Combat%20Feats/Cleave%20Through.md) | Base Attack Bonus, Extra attacks |
-| [Cleave](../../Feats/Combat%20Feats/Cleave.md) | Base Attack Bonus, AC, Extra attacks |
+| [Cleave](../../Feats/Combat%20Feats/Cleave.md) | AC, Extra attacks |
 | [Critical Focus](../../Feats/Combat%20Feats/Critical%20Focus.md) | Base Attack Bonus |
 | [Double Slice](../../Feats/Combat%20Feats/Double%20Slice.md) | Extra attacks |
 | [Dual Twirl](../../Feats/Combat%20Feats/Dual%20Twirl.md) | Extra attacks |
 | [Finesse Training](../../Feats/Combat%20Feats/Finesse%20Training.md) | Base Attack Bonus |
 | [Forceful Stride](../../Feats/Combat%20Feats/Forceful%20Stride.md) | Base Attack Bonus |
 | [Giant's Grip](../../Feats/Combat%20Feats/Giant%27s%20Grip.md) | Base Attack Bonus, Attack rolls |
-| [Gun Kata](../../Feats/Combat%20Feats/Gun%20Kata.md) | Base Attack Bonus |
 | [Heavy Blow](../../Feats/Combat%20Feats/Heavy%20Blow.md) | Extra attacks |
 | [Iaijutsu Strike](../../Feats/Combat%20Feats/Iaijutsu%20Strike.md) | Base Attack Bonus |
 | [Iaijutusu, Impossible Focus](../../Feats/Combat%20Feats/Iaijutusu%2C%20Impossible%20Focus.md) | Base Attack Bonus, Attack rolls |
 | [Iajutsu Focus](../../Feats/Combat%20Feats/Iajutsu%20Focus.md) | Base Attack Bonus, Charge |
-| [Impaling Grab](../../Feats/Combat%20Feats/Impaling%20Grab.md) | Base Attack Bonus |
 | [Improved Critical](../../Feats/Combat%20Feats/Improved%20Critical.md) | Base Attack Bonus |
 | [Mixed Volley](../../Feats/Combat%20Feats/Mixed%20Volley.md) | Attack rolls |
 | [Mug](../../Feats/Combat%20Feats/Mug.md) | Base Attack Bonus |
@@ -199,7 +197,6 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Two-Weapon Fighting, Improved](../../Feats/Combat%20Feats/Two-Weapon%20Fighting%2C%20Improved.md) | Base Attack Bonus, Extra attacks |
 | [Two-Weapon Opportunity](../../Feats/Combat%20Feats/Two-Weapon%20Opportunity.md) | Extra attacks |
 | [Vital Strike, Charging](../../Feats/Combat%20Feats/Vital%20Strike%2C%20Charging.md) | Base Attack Bonus, Charge |
-| [Vital Strike](../../Feats/Combat%20Feats/Vital%20Strike.md) | Base Attack Bonus |
 | [Larger Than Life](../../Feats/General%20Race%20Feats/Larger%20Than%20Life.md) | Attack rolls |
 | [Advanced Spellstrike](../../Feats/Magic%20Feats/Advanced%20Spellstrike.md) | Extra attacks, Charge |
 | [Anchoring Spellstrike](../../Feats/Magic%20Feats/Anchoring%20Spellstrike.md) | Base Attack Bonus |
@@ -224,7 +221,6 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Improved Grapple](../../Feats/Martial%20Feats/Improved%20Grapple.md) | Base Attack Bonus |
 | [Improved Indomitable](../../Feats/Martial%20Feats/Improved%20Indomitable.md) | Base Attack Bonus |
 | [Improved Reposition](../../Feats/Martial%20Feats/Improved%20Reposition.md) | Base Attack Bonus |
-| [Improved Roll With It](../../Feats/Martial%20Feats/Improved%20Roll%20With%20It.md) | Base Attack Bonus |
 | [Improved Stalwart](../../Feats/Martial%20Feats/Improved%20Stalwart.md) | Base Attack Bonus |
 | [Improved Sunder](../../Feats/Martial%20Feats/Improved%20Sunder.md) | Base Attack Bonus |
 | [Improved Trip](../../Feats/Martial%20Feats/Improved%20Trip.md) | Base Attack Bonus |
@@ -241,7 +237,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Stalwart](../../Feats/Martial%20Feats/Stalwart.md) | Base Attack Bonus |
 | [Stunning Fist](../../Feats/Martial%20Feats/Stunning%20Fist.md) | Base Attack Bonus, Attack rolls, Save attack or save DC |
 | [Suplex](../../Feats/Martial%20Feats/Suplex.md) | Save attack or save DC |
-| [Tackle](../../Feats/Martial%20Feats/Tackle.md) | Base Attack Bonus, Attack rolls, Charge |
+| [Tackle](../../Feats/Martial%20Feats/Tackle.md) | Attack rolls, Charge |
 | [Third Wind](../../Feats/Martial%20Feats/Third%20Wind.md) | Base Attack Bonus |
 | [Trigger Mastery](../../Feats/Martial%20Feats/Trigger%20Mastery.md) | Base Attack Bonus |
 | [Unusual Grip](../../Feats/Martial%20Feats/Unusual%20Grip.md) | Extra attacks |
@@ -250,8 +246,8 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Sea Legs](../../Feats/Skill%20Feats/Sea%20Legs.md) | Attack rolls, AC |
 | [Stealthy](../../Feats/Skill%20Feats/Stealthy.md) | Charge |
 | [Blind Warrior](../../Feats/Stance%20Feats/Blind%20Warrior.md) | AC |
-| [Defensive](../../Feats/Stance%20Feats/Defensive.md) | Base Attack Bonus, AC, Total Defense |
-| [Power](../../Feats/Stance%20Feats/Power.md) | Base Attack Bonus, Attack rolls, AC |
+| [Defensive](../../Feats/Stance%20Feats/Defensive.md) | AC, Total Defense |
+| [Power](../../Feats/Stance%20Feats/Power.md) | Attack rolls, AC |
 | [Precision](../../Feats/Stance%20Feats/Precision.md) | Base Attack Bonus, Attack rolls |
 | [Reckless](../../Feats/Stance%20Feats/Reckless.md) | Base Attack Bonus, Attack rolls, AC |
 | [Warrior Mage](../../Feats/Stance%20Feats/Warrior%20Mage.md) | Attack rolls |
@@ -266,14 +262,13 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Defensive Redirection](../../Feats/Stance%20Feats/Defensive/Defensive%20Redirection.md) | Base Attack Bonus, AC, Total Defense |
 | [Buckler Duelist](../../Feats/Stance%20Feats/Duelist/Buckler%20Duelist.md) | Base Attack Bonus, AC |
 | [Duelist Dodge](../../Feats/Stance%20Feats/Duelist/Duelist%20Dodge.md) | Base Attack Bonus |
-| [Duelist Flurry](../../Feats/Stance%20Feats/Duelist/Duelist%20Flurry.md) | Base Attack Bonus, Attack rolls, Extra attacks |
+| [Duelist Flurry](../../Feats/Stance%20Feats/Duelist/Duelist%20Flurry.md) | Attack rolls, Extra attacks |
 | [Duelist Lunge](../../Feats/Stance%20Feats/Duelist/Duelist%20Lunge.md) | AC |
 | [Gauntlet Duelist](../../Feats/Stance%20Feats/Duelist/Gauntlet%20Duelist.md) | AC |
 | [Improved Guarding Gauntlet](../../Feats/Stance%20Feats/Duelist/Improved%20Guarding%20Gauntlet.md) | Base Attack Bonus |
 | [Off Balance](../../Feats/Stance%20Feats/Duelist/Off%20Balance.md) | Attack rolls, Extra attacks |
 | [Parrying Duelist](../../Feats/Stance%20Feats/Duelist/Parrying%20Duelist.md) | Base Attack Bonus, AC |
 | [Crushing Swings](../../Feats/Stance%20Feats/Power/Crushing%20Swings.md) | Base Attack Bonus, Attack rolls |
-| [Destructive](../../Feats/Stance%20Feats/Power/Destructive.md) | Base Attack Bonus |
 | [Devastating Strike](../../Feats/Stance%20Feats/Power/Devastating%20Strike.md) | Base Attack Bonus, Attack rolls, Extra attacks |
 | [Exceptional Pull](../../Feats/Stance%20Feats/Power/Exceptional%20Pull.md) | Base Attack Bonus |
 | [Felling Smash](../../Feats/Stance%20Feats/Power/Felling%20Smash.md) | Base Attack Bonus |
@@ -528,7 +523,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Graceless](../../Perks/Drawbacks/Minor%20Drawbacks/Graceless.md) | Attack rolls, AC |
 | [Vice](../../Perks/Drawbacks/Minor%20Drawbacks/Vice.md) | Attack rolls |
 
-## Races (60)
+## Races (58)
 
 | Note | Uses |
 | ---- | ---- |
@@ -536,7 +531,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Intelligent Weapon](../../Races/Intelligent%20Weapon/Intelligent%20Weapon.md) | AC |
 | [Coordinated Tail](../../Races/Shared%20Race%20Feats/Coordinated%20Tail.md) | Attack rolls |
 | [Natural Sprinter](../../Races/Shared%20Race%20Feats/Natural%20Sprinter.md) | Charge |
-| [Nimble Striker](../../Races/Shared%20Race%20Feats/Nimble%20Striker.md) | Base Attack Bonus, AC, Charge |
+| [Nimble Striker](../../Races/Shared%20Race%20Feats/Nimble%20Striker.md) | AC, Charge |
 | [Risky Striker](../../Races/Shared%20Race%20Feats/Risky%20Striker.md) | Base Attack Bonus, Attack rolls, AC |
 | [Badger Blood](../../Races/Beastkin/Beastkin%20Feats/Badger%20Blood.md) | Save attack or save DC |
 | [Cornered Fury](../../Races/Beastkin/Beastkin%20Feats/Cornered%20Fury.md) | Attack rolls, AC |
@@ -545,9 +540,9 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Narrow Frame](../../Races/Centaur/Centaur%20Feats/Narrow%20Frame.md) | Attack rolls, AC |
 | [Plainsrunner](../../Races/Centaur/Centaur%20Heritages/Plainsrunner.md) | Charge |
 | [Dwarven Momentum](../../Races/Dwarf/Dwarf%20Feats/Dwarven%20Momentum.md) | Attack rolls, Charge |
-| [Dwarven Weapon Expertise](../../Races/Dwarf/Dwarf%20Feats/Dwarven%20Weapon%20Expertise.md) | Base Attack Bonus, Attack rolls |
+| [Dwarven Weapon Expertise](../../Races/Dwarf/Dwarf%20Feats/Dwarven%20Weapon%20Expertise.md) | Attack rolls |
 | [Spell Smasher](../../Races/Dwarf/Dwarf%20Feats/Spell%20Smasher.md) | Base Attack Bonus, Attack rolls |
-| [Ancestral Weapon Expertise](../../Races/Elf/Elf%20Feats/Ancestral%20Weapon%20Expertise.md) | Base Attack Bonus, AC, Range increment |
+| [Ancestral Weapon Expertise](../../Races/Elf/Elf%20Feats/Ancestral%20Weapon%20Expertise.md) | AC, Range increment |
 | [Connected to Nature](../../Races/Elf/Elf%20Feats/Connected%20to%20Nature.md) | Save attack or save DC |
 | [Elven Accuracy](../../Races/Elf/Elf%20Feats/Elven%20Accuracy.md) | Attack rolls |
 | [Elven Eyes](../../Races/Elf/Elf%20Feats/Elven%20Eyes.md) | Range increment |
@@ -560,9 +555,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Tundra Giant](../../Races/Giant/Giant%20Heritages/Tundra%20Giant.md) | Resist or old DR format |
 | [Deathless](../../Races/Goblinoid/Goblinoid%20Feats/Deathless.md) | Base Attack Bonus |
 | [Orc Endurance](../../Races/Goblinoid/Goblinoid%20Feats/Orc%20Endurance.md) | Base Attack Bonus |
-| [Orc Weapon Expertise](../../Races/Goblinoid/Goblinoid%20Feats/Orc%20Weapon%20Expertise.md) | Base Attack Bonus, Attack rolls |
-| [Reverse-Feint](../../Races/Goblinoid/Goblinoid%20Feats/Reverse-Feint.md) | Base Attack Bonus |
-| [Surprise Follow-Through](../../Races/Goblinoid/Goblinoid%20Feats/Surprise%20Follow-Through.md) | Base Attack Bonus |
+| [Orc Weapon Expertise](../../Races/Goblinoid/Goblinoid%20Feats/Orc%20Weapon%20Expertise.md) | Attack rolls |
 | [Adaptable Luck](../../Races/Halfling/Halfling%20Feats/Adaptable%20Luck.md) | Attack rolls |
 | [Blundering Defense](../../Races/Halfling/Halfling%20Feats/Blundering%20Defense.md) | AC, Total Defense |
 | [Cautious Fighter](../../Races/Halfling/Halfling%20Feats/Cautious%20Fighter.md) | Total Defense |
@@ -647,13 +640,13 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 
 **Classes (33)**: [Greater War Forged](../../Classes/Hybrid/Battlemage/Battlemage%20Specializations/Greater%20War%20Forged.md), [Runeforged](../../Classes/Hybrid/Battlemage/Battlemage%20Specializations/Runeforged.md), [Unbreakable Implement](../../Classes/Hybrid/Eldritch%20Knight/Eldritch%20Knight%20Talents/Unbreakable%20Implement.md), [Devour Dead (Su)](../../Classes/Hybrid/Grim%20Knight/Dark%20Gifts/Devour%20Dead%20%28Su%29.md), [Grim Channeling (Su)](../../Classes/Hybrid/Grim%20Knight/Dark%20Gifts/Grim%20Channeling%20%28Su%29.md), [Transfer Control (Su)](../../Classes/Hybrid/Grim%20Knight/Dark%20Gifts/Transfer%20Control%20%28Su%29.md), [Greater Lingering Shield](../../Classes/Hybrid/Magus/Magus%20Exclusive%20Magic%20Talents/Greater%20Lingering%20Shield.md), [Arcane Cloak(Su)](../../Classes/Hybrid/Magus/Practiced%20Arcana/Arcane%20Cloak%28Su%29.md), [Beast’s Claws](../../Classes/Magic/Druid/Druidic%20Focus/Beast%E2%80%99s%20Claws.md), [Natural Summoner](../../Classes/Magic/Wizard/School%20Specializations/Natural%20Summoner.md), [Magic Missile, Greater](../../Classes/Magic/Wizard/Wizard%20Studies/Magic%20Missile%2C%20Greater.md), [Magic Missile, Improved](../../Classes/Magic/Wizard/Wizard%20Studies/Magic%20Missile%2C%20Improved.md), [Speed Don](../../Classes/Martial/Armor%20Master/Armor%20Master%20Talents/Speed%20Don.md), [Mighty Swing](../../Classes/Martial/Barbarian/Aggressions/Mighty%20Swing.md), [Tribal Bond](../../Classes/Martial/Barbarian/Barbaric%20Bonds/Tribal%20Bond.md), [Improved Blade Spirit](../../Classes/Martial/Blade%20Binder/Binder%20Specializations/Improved%20Blade%20Spirit.md), [Instant Summons](../../Classes/Martial/Blade%20Binder/Binder%20Talents/Instant%20Summons.md), [Quick Summons](../../Classes/Martial/Blade%20Binder/Binder%20Talents/Quick%20Summons.md), [Restore Armor](../../Classes/Martial/Blade%20Binder/Binder%20Talents/Restore%20Armor.md), [Returning Blade](../../Classes/Martial/Blade%20Binder/Binder%20Talents/Returning%20Blade.md), [Battle Stance](../../Classes/Martial/Fighter/Fighter%20Talents/Battle%20Stance.md), [Regroup](../../Classes/Martial/Primal%20Chieftain/Primal%20Chieftain%20Aggressions/Regroup.md), [Stabilizing Shout](../../Classes/Martial/Primal%20Chieftain/Primal%20Chieftain%20Aggressions/Stabilizing%20Shout.md), [Voice of Alacrity](../../Classes/Martial/Primal%20Chieftain/Primal%20Chieftain%20Aggressions/Voice%20of%20Alacrity.md), [Voice of Authority](../../Classes/Martial/Primal%20Chieftain/Primal%20Chieftain%20Aggressions/Voice%20of%20Authority.md), [Effortless Chant](../../Classes/Martial/Primal%20Chieftain/Primal%20Chieftain%20Talents/Effortless%20Chant.md), [Soothe Companion (Su)](../../Classes/Martial/Ranger/Animal%20Foci/Soothe%20Companion%20%28Su%29.md), [Empowered Arrow (Ki)](../../Classes/Martial/Ranger/Ranger%20Talents/Empowered%20Arrow%20%28Ki%29.md), [Beast Realm](../../Classes/Magic/Druid/Druidic%20Realms/Beast%20Realm/Beast%20Realm.md), [Quick Bless (Su)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Angelic/Angelic%20Bloodline%20Boons/Quick%20Bless%20%28Su%29.md), [Fortifying Phoenix Plumes](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Phoenix/Phoenix%20Bloodline%20Boons/Fortifying%20Phoenix%20Plumes.md), [Purifying Flame](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Phoenix/Phoenix%20Bloodline%20Boons/Purifying%20Flame.md), [Shapeshift (Ex)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Shoggoth/Shoggoth%20Bloodline%20Boons/Shapeshift%20%28Ex%29.md)
 
-**Feats (22)**: [Great Fortitude](../../Feats/General%20Feats/Great%20Fortitude.md), [Lightning Reflexes](../../Feats/General%20Feats/Lightning%20Reflexes.md), [Run](../../Feats/General%20Feats/Run.md), [Steel MInd](../../Feats/General%20Feats/Steel%20MInd.md), [Ethereal Diagram](../../Feats/Magic%20Feats/Ethereal%20Diagram.md), [Lingering Diagram](../../Feats/Magic%20Feats/Lingering%20Diagram.md), [Diehard](../../Feats/Martial%20Feats/Diehard.md), [Improved Feint](../../Feats/Martial%20Feats/Improved%20Feint.md), [Improvised Climber](../../Feats/Martial%20Feats/Improvised%20Climber.md), [Mobile Reload](../../Feats/Martial%20Feats/Mobile%20Reload.md), [Quick Draw](../../Feats/Martial%20Feats/Quick%20Draw.md), [Shield Wall](../../Feats/Martial%20Feats/Shield%20Wall.md), [Unnatural Resolve](../../Feats/Martial%20Feats/Unnatural%20Resolve.md), [Athletic Climber](../../Feats/Skill%20Feats/Athletic%20Climber.md), [Deft Hands](../../Feats/Skill%20Feats/Deft%20Hands.md), [Discerning Eye](../../Feats/Skill%20Feats/Discerning%20Eye.md), [Escape Mastery](../../Feats/Skill%20Feats/Escape%20Mastery.md), [Medic’s Training](../../Feats/Skill%20Feats/Medic%E2%80%99s%20Training.md), [Steady Hands](../../Feats/Skill%20Feats/Steady%20Hands.md), [Strong Swimmer](../../Feats/Skill%20Feats/Strong%20Swimmer.md), [Unflinching Focus](../../Feats/Skill%20Feats/Unflinching%20Focus.md), [Blade and Brew](../../Feats/Stance%20Feats/Blade%20and%20Brew.md)
+**Feats (24)**: [Impaling Grab](../../Feats/Combat%20Feats/Impaling%20Grab.md), [Vital Strike](../../Feats/Combat%20Feats/Vital%20Strike.md), [Great Fortitude](../../Feats/General%20Feats/Great%20Fortitude.md), [Lightning Reflexes](../../Feats/General%20Feats/Lightning%20Reflexes.md), [Run](../../Feats/General%20Feats/Run.md), [Steel MInd](../../Feats/General%20Feats/Steel%20MInd.md), [Ethereal Diagram](../../Feats/Magic%20Feats/Ethereal%20Diagram.md), [Lingering Diagram](../../Feats/Magic%20Feats/Lingering%20Diagram.md), [Diehard](../../Feats/Martial%20Feats/Diehard.md), [Improved Feint](../../Feats/Martial%20Feats/Improved%20Feint.md), [Improvised Climber](../../Feats/Martial%20Feats/Improvised%20Climber.md), [Mobile Reload](../../Feats/Martial%20Feats/Mobile%20Reload.md), [Quick Draw](../../Feats/Martial%20Feats/Quick%20Draw.md), [Shield Wall](../../Feats/Martial%20Feats/Shield%20Wall.md), [Unnatural Resolve](../../Feats/Martial%20Feats/Unnatural%20Resolve.md), [Athletic Climber](../../Feats/Skill%20Feats/Athletic%20Climber.md), [Deft Hands](../../Feats/Skill%20Feats/Deft%20Hands.md), [Discerning Eye](../../Feats/Skill%20Feats/Discerning%20Eye.md), [Escape Mastery](../../Feats/Skill%20Feats/Escape%20Mastery.md), [Medic’s Training](../../Feats/Skill%20Feats/Medic%E2%80%99s%20Training.md), [Steady Hands](../../Feats/Skill%20Feats/Steady%20Hands.md), [Strong Swimmer](../../Feats/Skill%20Feats/Strong%20Swimmer.md), [Unflinching Focus](../../Feats/Skill%20Feats/Unflinching%20Focus.md), [Blade and Brew](../../Feats/Stance%20Feats/Blade%20and%20Brew.md)
 
 **Items (41)**: [Deodorizer](../../Items/Alchemical%20Items/Deodorizer.md), [Echo Drops](../../Items/Alchemical%20Items/Echo%20Drops.md), [Infusion Gel](../../Items/Alchemical%20Items/Infusion%20Gel.md), [Ocular Drops](../../Items/Alchemical%20Items/Ocular%20Drops.md), [Hammock](../../Items/Mundane%20Items/Hammock.md), [Medicine Pouch](../../Items/Mundane%20Items/Medicine%20Pouch.md), [Volcanic](../../Items/Item%20Enhancement/Armor%20Special%20Abilities/Volcanic.md), [Anchoring](../../Items/Item%20Enhancement/Weapon%20Special%20Abilities/Anchoring.md), [Spell Storing](../../Items/Item%20Enhancement/Weapon%20Special%20Abilities/Spell%20Storing.md), [Compression Corset](../../Items/Magic%20Items/Body%20Slot/Compression%20Corset.md), [Dimensional Jumper’s Vest](../../Items/Magic%20Items/Body%20Slot/Dimensional%20Jumper%E2%80%99s%20Vest.md), [Spiked Retaliation Belt](../../Items/Magic%20Items/Body%20Slot/Spiked%20Retaliation%20Belt.md), [Swordsman’s Buckle](../../Items/Magic%20Items/Body%20Slot/Swordsman%E2%80%99s%20Buckle.md), [Soundless Shoes, Lesser](../../Items/Magic%20Items/Foot%20Slot/Soundless%20Shoes%2C%20Lesser.md), [Gloves of Elemental Attunement](../../Items/Magic%20Items/Hand%20Slot/Gloves%20of%20Elemental%20Attunement.md), [Signet of Garments](../../Items/Magic%20Items/Hand%20Slot/Signet%20of%20Garments.md), [Watchmen’s Bracers](../../Items/Magic%20Items/Hand%20Slot/Watchmen%E2%80%99s%20Bracers.md), [Cavedweller’s Goggles, Deep](../../Items/Magic%20Items/Head%20Slot/Cavedweller%E2%80%99s%20Goggles%2C%20Deep.md), [Cavedweller’s Goggles](../../Items/Magic%20Items/Head%20Slot/Cavedweller%E2%80%99s%20Goggles.md), [Obscuring Hat](../../Items/Magic%20Items/Head%20Slot/Obscuring%20Hat.md), [Warrior’s Blindfold](../../Items/Magic%20Items/Head%20Slot/Warrior%E2%80%99s%20Blindfold.md), [Camouflage Cloak](../../Items/Magic%20Items/Neck%20Slot/Camouflage%20Cloak.md), [Unraveling Cloak](../../Items/Magic%20Items/Neck%20Slot/Unraveling%20Cloak.md), [Extradimensional Bag I](../../Items/Magic%20Items/Slotless/Extradimensional%20Bag%20I.md), [Extradimensional Bag II](../../Items/Magic%20Items/Slotless/Extradimensional%20Bag%20II.md), [Extradimensional Bag III](../../Items/Magic%20Items/Slotless/Extradimensional%20Bag%20III.md), [Extradimensional Bag IV](../../Items/Magic%20Items/Slotless/Extradimensional%20Bag%20IV.md), [Extradimensional Bag V](../../Items/Magic%20Items/Slotless/Extradimensional%20Bag%20V.md), [Flying Broom](../../Items/Magic%20Items/Slotless/Flying%20Broom.md), [Gem Torch I](../../Items/Magic%20Items/Slotless/Gem%20Torch%20I.md), [Gem Torch II](../../Items/Magic%20Items/Slotless/Gem%20Torch%20II.md), [Gem Torch III](../../Items/Magic%20Items/Slotless/Gem%20Torch%20III.md), [Gem Torch IV](../../Items/Magic%20Items/Slotless/Gem%20Torch%20IV.md), [Reservoir(Implement)](../../Items/Masterwork%20Equipment/Implement%20Modifications/Reservoir%28Implement%29.md), [Auto-Loader](../../Items/Masterwork%20Equipment/Weapon%20Modifications/Auto-Loader.md), [Fast-Loader](../../Items/Masterwork%20Equipment/Weapon%20Modifications/Fast-Loader.md), [Retracting](../../Items/Masterwork%20Equipment/Weapon%20Modifications/Retracting.md), [Crossbow, Double](../../Items/Weapons/Ranged/Exotic/Crossbow%2C%20Double.md), [Rifle Lance](../../Items/Weapons/Ranged/Exotic/Rifle%20Lance.md), [Rifle](../../Items/Weapons/Ranged/Exotic/Rifle.md), [Crossbow, Heavy](../../Items/Weapons/Ranged/Simple/Crossbow%2C%20Heavy.md)
 
 **Magic (49)**: [Magical Encryption](../../Magic/Rituals/Magical%20Encryption.md), [Overland Flight](../../Magic/Rituals/Overland%20Flight.md), [Alter Flame](../../Magic/Spells/Alter%20Flame/Alter%20Flame.md), [Complex Alter Flame](../../Magic/Spells/Alter%20Flame/Complex%20Alter%20Flame.md), [Swift Flame Lash](../../Magic/Spells/Alter%20Flame/Swift%20Flame%20Lash.md), [Alter Light](../../Magic/Spells/Alter%20Light/Alter%20Light.md), [Mobile Illumination](../../Magic/Spells/Alter%20Light/Mobile%20Illumination.md), [Alter Self](../../Magic/Spells/Alter%20Self/Alter%20Self.md), [Alter Winds](../../Magic/Spells/Alter%20Winds/Alter%20Winds.md), [Animate Dead](../../Magic/Spells/Animate%20Dead/Animate%20Dead.md), [Sentry Skull](../../Magic/Spells/Animate%20Dead/Sentry%20Skull.md), [Wandering Ash Rain](../../Magic/Spells/Ash%20Rain/Wandering%20Ash%20Rain.md), [Amorphous Protector](../../Magic/Spells/Bind%20Companion/Amorphous%20Protector.md), [Bind Companion](../../Magic/Spells/Bind%20Companion/Bind%20Companion.md), [Link](../../Magic/Spells/Bind%20Companion/Link.md), [Noxious Pustules](../../Magic/Spells/Blight%20Touch/Noxious%20Pustules.md), [Cleanse](../../Magic/Spells/Cleanse/Cleanse.md), [Conjure Wall](../../Magic/Spells/Conjure%20Wall/Conjure%20Wall.md), [Wandering Wall](../../Magic/Spells/Conjure%20Wall/Wandering%20Wall.md), [Wind Wall](../../Magic/Spells/Conjure%20Wall/Wind%20Wall.md), [Cure](../../Magic/Spells/Cure/Cure.md), [Lingering Presence](../../Magic/Spells/Decoy/Lingering%20Presence.md), [Elemental Blast](../../Magic/Spells/Elemental%20Blast/Elemental%20Blast.md), [Enhance Aspect](../../Magic/Spells/Enhance%20Aspect/Enhance%20Aspect.md), [Enhance Equipment](../../Magic/Spells/Enhance%20Equipment/Enhance%20Equipment.md), [Enhance Senses](../../Magic/Spells/Enhance%20Senses/Enhance%20Senses.md), [Mage Eye](../../Magic/Spells/Enhance%20Senses/Mage%20Eye.md), [Fade](../../Magic/Spells/Fade/Fade.md), [Vanish](../../Magic/Spells/Fade/Vanish.md), [Glimpse](../../Magic/Spells/Glimpse/Glimpse.md), [Instant Armor](../../Magic/Spells/Instant%20Armor/Instant%20Armor.md), [Instant Folding Armor](../../Magic/Spells/Instant%20Armor/Instant%20Folding%20Armor.md), [Manipulate Time](../../Magic/Spells/Manipulate%20Time/Manipulate%20Time.md), [Project](../../Magic/Spells/Project/Project.md), [Hostile Seamantle](../../Magic/Spells/Seamantle/Hostile%20Seamantle.md), [Seamantle](../../Magic/Spells/Seamantle/Seamantle.md), [Sleet Storm](../../Magic/Spells/Sleet%20Storm/Sleet%20Storm.md), [Wandering Storm](../../Magic/Spells/Sleet%20Storm/Wandering%20Storm.md), [Fly](../../Magic/Spells/Slow%20Fall/Fly.md), [Levitate](../../Magic/Spells/Slow%20Fall/Levitate.md), [Summon Monster](../../Magic/Spells/Summon%20Monster/Summon%20Monster.md), [Telekinetic Aura](../../Magic/Spells/Telekinetic%20Aura/Telekinetic%20Aura.md), [Transformation](../../Magic/Spells/Transformation/Transformation.md), [Air Affinity](../../Magic/Universal%20Talents/Affinity%20Talents/Air%20Affinity.md), [Fire Affinity](../../Magic/Universal%20Talents/Affinity%20Talents/Fire%20Affinity.md), [Nature Affinity](../../Magic/Universal%20Talents/Affinity%20Talents/Nature%20Affinity.md), [Water Affinity](../../Magic/Universal%20Talents/Affinity%20Talents/Water%20Affinity.md), [Imbue Spell](../../Magic/Universal%20Talents/Meta/Imbue%20Spell.md), [Quicken Spell](../../Magic/Universal%20Talents/Meta/Quicken%20Spell.md)
 
-**Races (8)**: [Tactician](../../Races/Shared%20Race%20Feats/Tactician.md), [Trap Wrecker](../../Races/Goblinoid/Goblinoid%20Feats/Trap%20Wrecker.md), [Augmented Body](../../Races/Human/Human%20Feats/Augmented%20Body.md), [Magic Repellent](../../Races/Human/Human%20Feats/Magic%20Repellent.md), [Morphic Weapon](../../Races/Intelligent%20Weapon/Intelligent%20Weapon%20Feats/Morphic%20Weapon.md), [Halo](../../Races/Planesborn/Planesborn%20Feats/Halo.md), [Scorching Weapons](../../Races/Planesborn/Planesborn%20Feats/Scorching%20Weapons.md), [Steam Caster](../../Races/Planesborn/Planesborn%20Feats/Steam%20Caster.md)
+**Races (9)**: [Reverse-Feint](../../Races/Goblinoid/Goblinoid%20Feats/Reverse-Feint.md), [Tactician](../../Races/Shared%20Race%20Feats/Tactician.md), [Trap Wrecker](../../Races/Goblinoid/Goblinoid%20Feats/Trap%20Wrecker.md), [Augmented Body](../../Races/Human/Human%20Feats/Augmented%20Body.md), [Magic Repellent](../../Races/Human/Human%20Feats/Magic%20Repellent.md), [Morphic Weapon](../../Races/Intelligent%20Weapon/Intelligent%20Weapon%20Feats/Morphic%20Weapon.md), [Halo](../../Races/Planesborn/Planesborn%20Feats/Halo.md), [Scorching Weapons](../../Races/Planesborn/Planesborn%20Feats/Scorching%20Weapons.md), [Steam Caster](../../Races/Planesborn/Planesborn%20Feats/Steam%20Caster.md)
 
 **Rules (4)**: [Drugs & Addiction](../../Rules/Basic%20Rules/Drugs%20%26%20Addiction.md), [Casting Time](../../Rules/Magic%20Rules/Casting%20Time.md), [Variable Size](../../Rules/Companion%20Rules/Companion%20Talents/Variable%20Size.md), [Diagram Caster](../../Rules/Magic%20Rules/Casting%20Origin/Diagram%20Caster.md)
 

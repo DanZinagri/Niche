@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Centaur(Any) or Beastkin(Any); BAB +1
+prerequisite: Centaur(Any) or Beastkin(Any); 1 rank in Melee or Ranged
 share: 
 tags:
   - Feat

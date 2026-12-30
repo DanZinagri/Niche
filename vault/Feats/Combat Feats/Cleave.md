@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Base Attack Bonus +1, Strength 13
+prerequisite: 1 rank in Melee or Ranged, Strength 13
 share: 
 tags:
   - Feat

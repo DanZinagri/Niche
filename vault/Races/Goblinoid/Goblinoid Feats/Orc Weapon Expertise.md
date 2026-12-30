@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Base Attack Bonus +1, Goblinoid(Orc)
+prerequisite: 1 rank in Melee or Ranged, Goblinoid(Orc)
 share: 
 tags:
   - Feat

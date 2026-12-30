@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Base Attack Bonus +1, Dwarf(Any)
+prerequisite: 1 rank in Melee or Ranged, Dwarf(Any)
 share: 
 tags:
   - Feat

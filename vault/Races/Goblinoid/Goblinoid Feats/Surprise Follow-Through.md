@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Power Stance, Cleave, Base Attack Bonus +1, Goblinoid(Orc)
+prerequisite: Power Stance, Cleave, 1 rank in Melee or Ranged, Goblinoid(Orc)
 share: 
 tags:
   - Feat

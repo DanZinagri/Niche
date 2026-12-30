@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Base Attack Bonus +1, Elf(Any)
+prerequisite: 1 rank in Melee or Ranged, Elf(Any)
 share: 
 tags:
   - Feat
