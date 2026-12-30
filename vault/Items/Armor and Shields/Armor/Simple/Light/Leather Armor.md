@@ -1,7 +1,6 @@
 ---
 cost: 10 gp
 armor_rating: 1
-damage_reduction: "-"
 strength_rating: 0
 weight: 12 lb
 special: Natural

@@ -6,14 +6,9 @@ Similar to weapons for the vision of a character to come through you wish to hav
 
 ## Converting Armor Bonus
 
-Armor bonus is only used while designing armor. Once the design is complete, use the final armor bonus to determine the armor’s Damage Reduction and Armor Rating.
+Armor bonus is only used while designing armor. Once the design is complete, use the final armor bonus to determine the armor’s Armor Rating.
 
-| Armor Bonus | Damage Reduction | Armor Rating                                  |
-| ----------- | ---------------- | --------------------------------------------- |
-| 1-3         | -                | Half the armor bonus, rounded down (minimum 1) |
-| 4-7         | DR 1 (physical)  | Half the armor bonus, rounded down            |
-| 8-11        | DR 2 (physical)  | Half the armor bonus, rounded down            |
-| 12 or more  | DR 3 (physical)  | Half the armor bonus, rounded down            |
+Armor Rating = half the armor bonus, rounded down (minimum 1)
 
 ## Armor Design Qualities
 

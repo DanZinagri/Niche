@@ -167,6 +167,16 @@ Skill ranks and starting feats:
 79. (Decided) **Drawbacks are optional and no longer major or minor.** They don't cost a feat. The limit of one, unless the GM allows more, is my number. Three may need another look, as their benefit is much smaller than their downside: Fear of Failure, Mute, and Old Wound.
 80. **Not changed, to check:** Creatures still start with 4 feats, now as many as a character. Companions still gain 2 + Intelligence modifier skill ranks per Hit Die, which is the old formula.
 
+Armor:
+
+81. (Decided) **Armor grants an Armor Rating and no base Damage Reduction.** Shields keep theirs, as the passive benefit on top of Block.
+82. (Decided) **How Armor Rating and Damage Reduction work together:**
+    - Damage Reduction always applies first.
+    - The full 10s are counted from the original hit, before Damage Reduction, so Damage Reduction can never make a hit worse.
+    - A hit of less than 10 is reduced by the whole Armor Rating once, to a minimum of 1. This makes armor much stronger against small hits. If some classes struggle with it, the fix is more damage or Armor Penetration.
+    - The enhancement bonus of armor grants the same amount of Damage Reduction (it was 1 for every 2 points), so every point matters.
+83. (Decided) **The Strength Rating of a shield adds to the armor's.** The wiki already said so. The prototype game only used the higher one.
+
 # Still Uses the Old Rules
 
 The [list of notes to convert](Combat%20Rework%20-%20Notes%20to%20Convert.md) links to each one. These need a decision rather than a simple conversion:

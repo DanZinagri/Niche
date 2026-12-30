@@ -6,26 +6,26 @@ title: Armor and Shields
 ## Simple Armor
 ### Light Armor
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage_reduction AS "Damage Reduction", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
 FROM #Armor AND #Simple-Armor AND #Light
 Sort file.name ascending
 ```
 ### Heavy Armor
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage_reduction AS "Damage Reduction", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
 FROM #Armor AND #Simple-Armor AND #Heavy
 Sort file.name ascending
 ```
 ## Martial Armor
 ### Light Armor
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage_reduction AS "Damage Reduction", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
 FROM #Armor AND #Martial-Armor AND #Light
 Sort file.name ascending
 ```
 ### Heavy Armor
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage_reduction AS "Damage Reduction", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
 FROM #Armor AND #Martial-Armor AND #Heavy
 Sort file.name ascending
 ```
@@ -33,13 +33,13 @@ Sort file.name ascending
 
 ### Light Armor
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage_reduction AS "Damage Reduction", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
 FROM #Armor AND #Exotic-Armor AND #Light
 Sort file.name ascending
 ```
 ### Heavy Armor
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", damage_reduction AS "Damage Reduction", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
+Table without ID "[[" + file.name + "]]" AS "Name", cost AS "Cost", armor_rating AS "Armor Rating", strength_rating AS "Strength Rating", weight AS "Weight", special AS "Special",keywords AS "Keywords"
 FROM #Armor AND #Exotic-Armor AND #Heavy
 Sort file.name ascending
 ```
@@ -75,13 +75,13 @@ The cost in gold pieces of the armor for Small or Medium humanoid/monstrous huma
 
 When making armor for a creature that is not a humanoid or monstrous humanoid, such as a beast like a horse, the armor must be made as barding for that type of creature. Doing so adds a 25% increase in the price of the armor; this is in addition to any price adjustments that occurred for armor made for a creature above medium size.
 
-## Damage Reduction and Armor Rating
+## Armor Rating
 
-Each type of armor grants an Armor Rating, and most also grant Damage Reduction against physical damage. After subtracting damage reduction, the remaining physical damage of an attack is reduced by the Armor Rating for every full 10 points of damage, to a minimum of 1 damage. See [[Combat Statistics]] for more information.
+Each type of armor grants an Armor Rating. After subtracting damage reduction, the remaining physical damage of an attack is reduced by the Armor Rating for every full 10 points of physical damage the attack dealt before damage reduction, to a minimum of 1 damage. An attack that dealt less than 10 is reduced by the Armor Rating once. See [[Combat Statistics]] for more information.
 
-The damage reduction granted by armor stacks with all other damage reduction, and increases by 1 for every 2 points of the armor’s enhancement bonus. The Armor Rating of a suit of armor doesn’t stack with other effects or items that grant an Armor Rating.
+Armor only grants damage reduction through its enhancement bonus. It grants DR (physical) equal to its enhancement bonus, which stacks with all other damage reduction. The Armor Rating of a suit of armor doesn’t stack with other effects or items that grant an Armor Rating.
 
-Touch attacks and elemental damage ignore the Damage Reduction and Armor Rating of armor and shields.
+Touch attacks and elemental damage ignore the Armor Rating of armor, and the Damage Reduction of armor and shields.
 
 Nonproficient with Armor Worn: A character who wears armor with which he is not proficient double’s the armor strength rating requirement. If the armor has a strength rating of 0 or lower it instead becomes 1. In addition the armor’s Armor Rating is treated as 1 lower (minimum 0).
 
@@ -102,11 +102,11 @@ Increase the hardness of the armor by 2 per +1 enhancement bonus it possesses.
 
 Armor has a number of hit points equal to 12x its Armor Rating. For each +1 enhancement bonus the armor possesses it gains 8 + twice its Armor Rating as additional hit points.
 
-Armor that has taken damage in excess of half their total hit points gain the broken condition, meaning they are less effective at their designated task. The broken condition reduces the Damage Reduction and Armor Rating granted by the armor to half, rounded down.
+Armor that has taken damage in excess of half their total hit points gain the broken condition, meaning they are less effective at their designated task. The broken condition reduces the Armor Rating and Damage Reduction granted by the armor to half, rounded down.
 
 ## Armor Keywords
 
-Light: Armor with the light keyword applies to armor that does not limit the wearer’s ability to Dodge. Light armor tends to have lower damage reduction, Armor Rating, and strength rating than heavy armor.
+Light: Armor with the light keyword applies to armor that does not limit the wearer’s ability to Dodge. Light armor tends to have a lower Armor Rating and strength rating than heavy armor.
 
 Heavy: Armor with the heavy keyword applies to armor that is difficult to move quickly in. The wearer halves its chance to Dodge, after all other modifiers.
 

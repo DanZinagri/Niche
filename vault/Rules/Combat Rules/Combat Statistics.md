@@ -20,7 +20,7 @@ Every full 10 points between the result of a percentile check and its chance is 
 1. **Hit**: A melee attack hits automatically. A ranged attack must succeed at a percentile check to hit.
 2. **Defend**: If the attack hits, the target attempts each defense it qualifies for: Dodge, then Parry, then Block. The first success avoids the attack, and no further defenses are rolled.
 3. **Critical Hit**: If every defense fails, check the last defense rolled against the weapon's critical threat range.
-4. **Damage**: Roll damage, subtract the target's Damage Reduction and Armor Rating, and apply the remainder.
+4. **Damage**: Roll damage, subtract the target's Damage Reduction and then its Armor Rating, and apply the remainder.
 
 See the [[Attacks]] page for the difference between melee and ranged attacks.
 
@@ -157,13 +157,13 @@ Damage reduction can reduce the damage of a hit to 0. Whenever damage reduction 
 
 Attacks that deal no damage because of the target’s damage reduction do not disrupt spells. Spells that deal physical damage count as magical for the purposes of overcoming damage reduction.
 
-If a creature has damage reduction from more than one source that would apply to the same damage, only the highest applies. The damage reduction granted by armor and shields is an exception, and stacks with all other damage reduction.
+If a creature has damage reduction from more than one source that would apply to the same damage, only the highest applies. The damage reduction granted by shields and by the enhancement bonus of armor is an exception, and stacks with all other damage reduction.
 
 ### Armor Rating
 
-Armor grants an Armor Rating in addition to damage reduction. After subtracting damage reduction, reduce the remaining physical damage of an attack by the Armor Rating for every full 10 points of damage. An attack cannot be reduced below 1 damage by an Armor Rating.
+Armor grants an Armor Rating. After subtracting damage reduction, reduce the remaining physical damage of an attack by the Armor Rating for every full 10 points of physical damage the attack dealt before damage reduction. If the attack dealt less than 10, reduce it by the Armor Rating once. An attack cannot be reduced below 1 damage by an Armor Rating.
 
-Example: A creature in full plate (DR 2 and an Armor Rating of 5) is hit for 47 damage. DR 2 reduces this to 45, which contains four full 10s. The Armor Rating reduces this by a further 20, and the creature takes 25 damage.
+Example: A creature in full plate (Armor Rating 5) with a heavy shield (DR 2) is hit for 47 damage, which contains four full 10s. DR 2 reduces this to 45, the Armor Rating reduces it by a further 20, and the creature takes 25 damage. A hit for 8 damage would be reduced to 6 by the shield, then by 5 from the Armor Rating, and the creature takes 1 damage.
 
 A creature with a natural armor bonus has an Armor Rating equal to half the bonus (rounded down). A creature with an Armor Rating from more than one source uses the highest.
 
@@ -171,7 +171,7 @@ A creature with a natural armor bonus has an Armor Rating equal to half the bonu
 
 Some weapons, such as crossbows, have an Armor Penetration. The Armor Rating of any armor the target wears is treated as that much lower against the attack, to a minimum of 1. Armor with an Armor Rating of 1 or lower is unaffected, as are other sources such as natural armor, shields, and damage reduction.
 
-Example: A heavy crossbow (Armor Penetration 2) hits a creature in full plate for 47 damage. DR 2 reduces this to 45, and the Armor Rating of 5 is treated as 3. This reduces the damage by a further 12, and the creature takes 33 damage.
+Example: A heavy crossbow (Armor Penetration 2) hits a creature in full plate for 47 damage. The Armor Rating of 5 is treated as 3. This reduces the damage by 12, and the creature takes 35 damage.
 
 ### Damage Types
 

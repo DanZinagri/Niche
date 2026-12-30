@@ -1,7 +1,6 @@
 ---
 cost: 100 gp
 armor_rating: 4
-damage_reduction: DR 2 (physical)
 strength_rating: 5
 weight: 35 lb
 special: Metal

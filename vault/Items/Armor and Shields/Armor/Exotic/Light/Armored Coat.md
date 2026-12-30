@@ -1,7 +1,6 @@
 ---
 cost: 150 gp
 armor_rating: 3
-damage_reduction: DR 1 (physical)
 strength_rating: 3
 weight: 22 lb
 special: Nimble, Quick Don, Weather Ready(Cold), Metal
