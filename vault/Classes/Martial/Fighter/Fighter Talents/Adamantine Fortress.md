@@ -4,7 +4,7 @@ prerequisite: Armor Focus (Armored Fortress)
 tags:
   - Fighter-Talents
   - Fighter
-description: When the fighter rolls initiative he may spend a point of stamina to keep his base defense bonus even when flat footed until he acts for the first time in combat. If the fighter later gains a different ability that allows him to become immune to being flat-footed he instead may use this ability to add his armor bonus to his tough AC until he acts for the first time in combat; this does not stack to other abilities that allows the fighter to apply his armor bonus to his touch AC.
+description: When the fighter rolls initiative he may spend a point of stamina to be able to Dodge even while Flat-Footed until he acts for the first time in combat. If the fighter later gains a different ability that allows him to become immune to being flat-footed he instead may use this ability to add his armor bonus to his tough AC until he acts for the first time in combat; this does not stack to other abilities that allows the fighter to apply his armor bonus to his touch AC.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

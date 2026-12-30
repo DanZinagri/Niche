@@ -7,6 +7,7 @@ damage: 1d8
 critical: 20 / x3
 type: P
 range: 200/400 ft
+dodge_reduction: 15
 category: 
 capacity: 1
 tags: ['Weapons', 'Ranged', 'Martial-Weapon']

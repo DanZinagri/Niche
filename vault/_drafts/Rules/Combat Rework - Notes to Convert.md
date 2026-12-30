@@ -3,7 +3,7 @@ share: false
 ---
 Notes that still use the old combat rules, grouped by folder. This was made with a text search, so a few entries only mention a term in passing. See [Combat Rework](Combat%20Rework.md) for how to read old text until it's converted.
 
-- 287 notes use an old attack, defense, save, or action rule.
+- 286 notes use an old attack, defense, save, or action rule.
 - 238 more only list an AP cost or an older action type, and are at the end. Their costs need a look once spells and class abilities are reviewed.
 
 # Old Rules
@@ -69,7 +69,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Heavy Armor Focus](../../Classes/Martial/Fighter/Armor%20Focus/Heavy%20Armor%20Focus.md) | AC, Armor Redirection or Sacrifice |
 | [Light Armor Focus](../../Classes/Martial/Fighter/Armor%20Focus/Light%20Armor%20Focus.md) | AC |
 | [Unarmored Focus](../../Classes/Martial/Fighter/Armor%20Focus/Unarmored%20Focus.md) | AC |
-| [Adamantine Fortress](../../Classes/Martial/Fighter/Fighter%20Talents/Adamantine%20Fortress.md) | AC, Base Defense Bonus |
+| [Adamantine Fortress](../../Classes/Martial/Fighter/Fighter%20Talents/Adamantine%20Fortress.md) | AC |
 | [Battle Focus](../../Classes/Martial/Fighter/Fighter%20Talents/Battle%20Focus.md) | AC |
 | [Combination Flurry](../../Classes/Martial/Fighter/Fighter%20Talents/Combination%20Flurry.md) | Extra attacks |
 | [Destructive Precision](../../Classes/Martial/Fighter/Fighter%20Talents/Destructive%20Precision.md) | Armor Redirection or Sacrifice |
@@ -104,7 +104,7 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Fan of Flames](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Phoenix/Phoenix%20Bloodline%20Boons/Fan%20of%20Flames.md) | Range increment |
 | [Eldritch Resistances (Su)](../../Classes/Magic/Sorcerer/Sorcerer%20Bloodlines/Shoggoth/Shoggoth%20Bloodline%20Boons/Eldritch%20Resistances%20%28Su%29.md) | Resist or old DR format |
 
-## Feats (56)
+## Feats (55)
 
 | Note | Uses |
 | ---- | ---- |
@@ -126,7 +126,6 @@ Notes that still use the old combat rules, grouped by folder. This was made with
 | [Axe Defense](../../Feats/Martial%20Feats/Axe%20Defense.md) | AC, Total Defense |
 | [Bodyguard](../../Feats/Martial%20Feats/Bodyguard.md) | AC |
 | [Bull Rush](../../Feats/Martial%20Feats/Bull%20Rush.md) | Charge |
-| [Defender](../../Feats/Martial%20Feats/Defender.md) | AC, Base Defense Bonus |
 | [Deflect Arrows](../../Feats/Martial%20Feats/Deflect%20Arrows.md) | Range increment |
 | [Grab](../../Feats/Martial%20Feats/Grab.md) | Extra attacks |
 | [Guardian](../../Feats/Martial%20Feats/Guardian.md) | AC |
