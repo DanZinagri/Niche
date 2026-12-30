@@ -11,13 +11,13 @@ You have learned to frighten your foes, or coerce them to act in a way that bene
 
 ### Demoralize Opponent
 
-You can attempt to use this skill to cause an opponent to become shaken. Unlike normal feat effects this shaken condition does not stack to produce a more severe fear effect such as the frightened condition. The opponent makes an opposed Resilience(Psy) save against your demoralize check. This ability is treated as a fear effect and as such creatures immune to fear or mind-affecting are immune to this.
+You can attempt to use this skill to cause an opponent to become shaken. Unlike normal feat effects this shaken condition does not stack to produce a more severe fear effect such as the frightened condition. The opponent makes an opposed Resilience save against your demoralize check. This ability is treated as a fear effect and as such creatures immune to fear or mind-affecting are immune to this.
 
-If successful the creature is shaken for 1 round plus an additional round for every degree of success over the opponent’s opposed Resilience(Psy) save. This can only be used against foes with 30 feet of you that are capable of seeing and hearing you. Using this again can extend the duration, but repeated uses of demoralize against a foe reduce its effectiveness (see below).
+If successful the creature is shaken for 1 round plus an additional round for every degree of success over the opponent’s opposed Resilience save. This can only be used against foes with 30 feet of you that are capable of seeing and hearing you. Using this again can extend the duration, but repeated uses of demoralize against a foe reduce its effectiveness (see below).
 
 #### Action/Retry
 
-Demoralizing an opponent is a 3 AP action though some feats and abilities may reduce the action or combine it with another. You may attempt to demoralize a creature more than once, but each additional check imparts a +5 bonus to the opponents Resilience(Psy) save for each additional attempt. This increase resets after one hour has passed.
+Demoralizing an opponent is a 3 AP action though some feats and abilities may reduce the action or combine it with another. You may attempt to demoralize a creature more than once, but each additional check imparts a +5 bonus to the opponents Resilience save for each additional attempt. This increase resets after one hour has passed.
 
 ### Influence A Creature’s Attitude
 

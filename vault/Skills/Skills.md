@@ -46,6 +46,21 @@ Rather than being limited by its total number of Hit Dice, a creature’s maximu
 - Melee and Ranged: Levels in martial and hybrid classes + half its levels in casting classes.
 - Spellcraft: Levels in casting and hybrid classes + half its levels in martial classes.
 
+### Save Skills
+
+[[Mental]] and [[Resilience]] are save skills. They determine how well a creature resists effects that call for a saving throw rather than being used to make skill checks. See [[Saving Throws]] for more information.
+
+Save skill bonus = ranks + three times the ability modifier + 5 if trained + other modifiers
+
+| Skill      | Ability   | Used For          |
+| ---------- | --------- | ----------------- |
+| Mental     | Focus     | Mental saves      |
+| Resilience | Endurance | Resilience saves  |
+
+At each level, including 1st, a creature gains 1 free rank in either Mental or Resilience, chosen when the level is gained. This is in addition to its normal skill ranks. A creature may also invest mental skill ranks into Mental, and physical skill ranks into Resilience. As with other skills, a creature can never have more ranks in a save skill than its total number of Hit Dice.
+
+A perk that changes the ability modifier of skills of your choice, such as Knowledge of Ages, cannot be used to select a save skill.
+
 ### Trained Vs Untrained
 
 Once a rank has been put into a skill it is now considered a trained skill. If you have a rank in a skill you gain a training bonus of +2 to that skill as long as it has at least a single rank invested in it. Some skills require you to be trained to be used, or achieve beyond a basic value of 10 on their result.

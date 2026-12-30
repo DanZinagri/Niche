@@ -8,7 +8,7 @@ rarity: Common
 complexity: Average(+0)
 weight: 2 lb
 tags: ['Alchemical-Items']
-effect: The creature impacted by this foul concoction must make a Resilience(End) save or gain the Sickened condition for rounds equal to the item’s rank.
+effect: The creature impacted by this foul concoction must make a Resilience save or gain the Sickened condition for rounds equal to the item’s rank.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

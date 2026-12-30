@@ -19,4 +19,4 @@ You may repeatedly attempt to escape from ropes or other restraints multiple tim
 
 ### Ending A Grapple
 
-You can make an Escape Artist check in place of Physical(Str) check against an attempt to maintain a grapple; alternatively during your turn you may attempt to end it yourself using Escape Artist instead of Physical(Str), using the same action to perform a grapple (usually 3 AP).
+You can make an Escape Artist check in place of MSB(Str) against an attempt to maintain a grapple; alternatively during your turn you may attempt to end it yourself using Escape Artist instead of MSB(Str), using the same action to perform a grapple (usually 3 AP).

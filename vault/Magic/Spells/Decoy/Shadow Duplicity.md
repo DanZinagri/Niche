@@ -5,7 +5,7 @@ fileClass:
 prerequisite: Decoy, Mislead, BCB 8th
 share: 
 keyword: 
-saving_throw: Mental(Foc) negates
+saving_throw: Mental negates
 tags:
   - Spell-Talents
   - General-Decoy

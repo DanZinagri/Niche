@@ -44,7 +44,7 @@ You can make your own handholds or footholds by using pitons and pounding them i
 
 #### Catching A Ledge While Falling
 
-It is usually impossible to catch yourself on a wall while falling. While on a wall the DC becomes the wall’s climb DC + 20. If falling off a ledge, you may instead make a Physical save, DC 15, to avoid falling and immediately catch yourself; failing this you may then attempt to climb with the previously mentioned DC to avoid the fall.
+It is usually impossible to catch yourself on a wall while falling. While on a wall the DC becomes the wall’s climb DC + 20. If falling off a ledge, you may instead attempt to Dodge with a -10 penalty to avoid falling and immediately catch yourself; failing this you may then attempt to climb with the previously mentioned DC to avoid the fall.
 
 When falling a great distance you make a single climb check for the entire fall, and may apply that check against any valid surface on the way down, thus should a section be easier to climb than then rest you simply apply your check against that portion of the fall rather than rerolling for each type of wall you’ve fallen past.
 
@@ -82,7 +82,7 @@ A creature with a swim speed gains a +8 racial bonus to all Athletics checks mad
 
 You can use Athletics to jump. The DC to make a jump is equal to the distance to be crossed horizontally (in feet), or four times the height jumped (in feet). The DC is doubled if you do not have a running start (at least 10 feet of space to get a running start). Athletics modifiers only apply from the surface being jumped from.
 
-Failing the check by 4 or less allows for a DC 15 reflex save to grab hold of the other side despite having missed the jump, requiring a climb check to climb up the surface. Failing by 5 or more causes you to fall.
+Failing the check by 4 or less allows for a Dodge with a -10 penalty to grab hold of the other side despite having missed the jump, requiring a climb check to climb up the surface. Failing by 5 or more causes you to fall.
 
 You cannot jump beyond twice your land speed. When performing the run action this is multiplied to three times your land speed.
 

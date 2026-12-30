@@ -6,7 +6,7 @@ onset_time: []
 onset_effect: 1d10 temp HP, 1 End damage
 duration: 1 minute
 dc: 14
-save_type: Resilience(End)
+save_type: Resilience
 price: 20 gp
 tags:
   - Drugs

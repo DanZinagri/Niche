@@ -5,4 +5,4 @@ type: "Tier 1"
 ---
 **Type**: Tier 1
 
-An unbalanced creature is less able to defend themselves and take a -10 penalty to all defenses, and a -2 penalty to Physical saves and Acrobatics checks.
+An unbalanced creature is less able to defend themselves and take a -10 penalty to all defenses, and a -2 penalty to saves against maneuvers and Acrobatics checks.

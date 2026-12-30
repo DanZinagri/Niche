@@ -130,7 +130,7 @@ Now that you’ve selected a class you are given your skill ranks per level. Thi
 
 1st level for a character involves many choices and some of the most important ones happen at this step. While a class will determine your advancement, most classes are open enough in their way to be played that you can still make important decisions at this point that will change how you play it versus another.
 
-**Major Perks**: You gain a single major perk, this usually involves a major stat replacement for a core function of a character or may add a stat in a place where it usually would not be. For example a character could select Force of Personality to use their charisma modifier in place of wisdom for will saves. The character would still want some wisdom for their reactions per round or any wisdom based skill checks, but this major use of wisdom would be lost and granted to charisma instead. Alternatively a character could choose Insightful dodge granting themselves their Wisdom bonus to their AC while unarmored; this would be a major character decision to be a character who relies on their ability to avoid incoming attacks rather than absorbing damage through their armor.
+**Major Perks**: You gain a single major perk, this usually involves a major stat replacement for a core function of a character or may add a stat in a place where it usually would not be. For example a character could select Force of Personality to use their Psyche modifier in place of Focus for Mental saves. The character would still want some Focus for their reactions per round or any Focus based skill checks, but this major use of Focus would be lost and granted to Psyche instead. Alternatively a character could choose Insightful dodge granting themselves their Wisdom bonus to their AC while unarmored; this would be a major character decision to be a character who relies on their ability to avoid incoming attacks rather than absorbing damage through their armor.
 
 **Minor Perks**: You gain 2 minor perks as part of character creation. These usually are more limited, but likely still important replacements that range from allowing a character to use a different stat than normal for certain skills, to the weapon finesse perk allowing a character to use certain weapon types with their dexterity modifier to hit rather than strength, usually allowing that character to focus more heavily into their dexterity.
 
@@ -158,15 +158,9 @@ All character start with 100 gp and, each character begins play with a single ba
 
 ## Determining Saving Throws:
 
-Saving throws are determined through a point allocation system. As a character levels they are given a number of points to spend with a maximum value for each save. A character has a Physical, Mental, and Resilience saving throw, and must allocate points into it accordingly.
+Saving throws are determined by two skills. [[Mental]] uses Focus and [[Resilience]] uses Endurance, though certain perks allow a different ability score to be used.
 
-At first level a character gains 4 points to spend amongst their 3 saving throws, with a maximum of 2 in a single save. For each level after 1st a character gains 2 additional points; the maximum is detailed on the character advancement chart, but the formula for the maximum saving throw value for a single save is 2 + 3/4 of the character’s level. This maximum is simply the base save bonus your character has and does not limit other factors such as ability score modifiers, and other bonuses to saving throws.
-
-With this system a character can choose to attempt to equally as possible distribute their points, for example having 2, 1, 1 across their saves, while another could choose to do 2, 0, 2 for their saving throws. This is up to personal choice and a character’s confidence in their saving throws based on their stats.
-
-From here a character adds the appropriate ability modifier. Saving throws each have two ability scores associated with them, and if not specified the one making the saving throw chooses which of the two ability score modifiers to apply to them. Some effects may call for a specific ability score such as "Physcial(Str)" would force the use of Strength for their physical save; in this situation a creature would be required to use that ability score for that save even if it was lower than the alternative.
-
-Physical saves use Strength or Agility, Mental use Intelligence or Focus, and Resilience use Constitution or Psyche. This of course may be different based on certain major perk changes; and even some minor perks granting bonuses situationally.
+At each level, including 1st, a character gains 1 free rank in either Mental or Resilience. They may also spend mental skill ranks on Mental, and physical skill ranks on Resilience. This is up to personal choice and a character’s confidence in their saving throws based on their stats. See [[Saving Throws]] for how a save is made.
 
 ## Determine Initiative, Defenses, and Combat Skills:
 

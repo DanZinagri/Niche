@@ -5,7 +5,7 @@ prerequisite: Sneak Attack
 tags:
   - Rogue-Talent
   - Rogue
-description: When a creature is damaged by the rogue’s sneak attack she may spend 1 stamina to make a Mental(Int) save attack. On a success the creature is rendered mute for 1 round, plus an additional round per degree of success.
+description: When a creature is damaged by the rogue’s sneak attack she may spend 1 stamina to make a Mental save attack. On a success the creature is rendered mute for 1 round, plus an additional round per degree of success.
 special:
 ---
 ```dataviewjs

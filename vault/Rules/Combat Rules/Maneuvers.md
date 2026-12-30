@@ -15,11 +15,15 @@ If a creature is capable of using another ability score when making attack rolls
 
 | Author's Note  |
 |---|
-| Why not allow all attack bonuses to apply to MSB? Maneuvers are opposed by save rolls, which are more difficult to raise than attack bonuses or AC bonuses. If all potential bonuses that could apply to an attack roll were able to apply to a maneuver, it would quickly become almost impossible to resist maneuvers even on a character that invested every option to raise their saves, even against manuevers|
+| Why not allow all attack bonuses to apply to MSB? Maneuvers are opposed by MSB, which is more difficult to raise than attack bonuses or AC bonuses. If all potential bonuses that could apply to an attack roll were able to apply to a maneuver, it would quickly become almost impossible to resist maneuvers even on a character that invested every option to raise their MSB|
 
 ## Performing a Maneuver
 
-When performing a maneuver, the creature performing the maneuver makes a save attack (1d20 + its MSB) against the target of the maneuver; the target opposes this by making a saving throw of the type specified by the maneuver, usually a Physical save. If the creature performing the maneuver rolls equal or higher than the defender’s save result, the maneuver is a success; while a save attack roll lower than the defender’s save results in a failure. Some maneuvers may have effects that scale based on degrees of success or failure.
+When performing a maneuver, the creature performing the maneuver makes a save attack (1d20 + its MSB) against the target of the maneuver; the target resists by rolling 1d20 + its own MSB. If the creature performing the maneuver rolls equal or higher than the target’s result, the maneuver is a success; while a lower roll results in a failure. Some maneuvers may have effects that scale based on degrees of success or failure.
+
+### Resisting a Maneuver
+
+Each maneuver lists what it is resisted with. MSB(Str) uses Strength to determine the target’s MSB, and MSB(Agi) uses Agility in place of Strength. If neither is listed, the target may use either. A bonus or penalty to saves against maneuvers applies to this roll.
 
 ### Automatic Success and Failure
 
@@ -47,14 +51,14 @@ Unless otherwise noted, performing a maneuver provokes an attack of opportunity 
 
 Some maneuvers may be used with weapons, others may require special circumstances to use a weapon. The following table details which maneuvers may be used with weapons, and the action point cost required:
 
-|Maneuver|Usable With Weapons?|Action Cost|Save|
+|Maneuver|Usable With Weapons?|Action Cost|Resisted With|
 |---|---|---|---|
-|Dirty Trick|No|2 AP|Physical(Agi)|
-|Disarm|Yes|In place of any melee attack|Physical|
-|Grapple|No (Yes with grapple weapon)|2 AP|Physical(Str)|
-|Reposition|No (Yes with pushing weapon)|2 AP|Physical(Str)|
-|Sunder|Yes|In place of any melee attack|Physical|
-|Trip|Yes|In place of any melee attack|Physical(Agi)|
+|Dirty Trick|No|2 AP|MSB(Agi)|
+|Disarm|Yes|In place of any melee attack|MSB|
+|Grapple|No (Yes with grapple weapon)|2 AP|MSB(Str)|
+|Reposition|No (Yes with pushing weapon)|2 AP|MSB(Str)|
+|Sunder|Yes|In place of any melee attack|MSB|
+|Trip|Yes|In place of any melee attack|MSB(Agi)|
 
 ### Dirty Trick
 
@@ -62,7 +66,7 @@ A Dirty Trick maneuver attempts to hinder a foe in some way by manipulating the 
 
 A Dirty Trick maneuver can be attempted for 2 AP against a foe within reach, and can apply the Blinded, Entangled, Fatigued, or Sickened condition to a target (or other options which may be granted by various features).
 
-Dirty Trick maneuvers are opposed by Physical(Agi) saves.
+Dirty Trick maneuvers are opposed by MSB(Agi).
 
 A Dirty Trick attempt is an invitation to creativity to describe the action taken and how it would result in the intended status ailment; this can take many forms, such as throwing sand into a foe’s eyes, kicking a sensitive spot, cutting an opponent’s belt, or other possibilities.
 
@@ -74,7 +78,7 @@ A Disarm maneuver allows a creature to knock away an item that is held or carrie
 
 A Disarm maneuver can be used in place of a melee attack, and may be performed with a melee weapon against a foe within that weapon’s reach.
 
-Disarm maneuvers are opposed by Physical saves.
+Disarm maneuvers are opposed by MSB.
 
 When attempting a Disarm maneuver, the creature chooses a target item before the check is made; and it must be aware of the item it is targeting when the attempt is made. This maneuver may target an item held in the opponent’s hand or a loosely attached item such as a necklace or a dagger carried in a bandolier without penalty. Firmly fastened items such as cloaks, sheathed weapons, or belt pouches are more difficult to remove, and targeting these items incurs a -5 penalty to the attempt. Worn items such as clothing, armor, backpacks, rings, etc. cannot be removed by this maneuver unless they have the Broken condition, and even then still are treated as firmly fastened items.
 
@@ -86,13 +90,13 @@ A Grapple maneuver is utilized to restrain and potentially pin a foe, to hinder 
 
 A Grapple maneuver can be attempted for 2 AP against a foe within reach. Unless granted the ability to do so by a feature, creatures suffer a -10 penalty on the Grapple attempt if it does not have at least one free hand or a weapon with the grapple special feature. A creature that is bound or shackled but not helpless may attempt a Grapple maneuver but takes a -10 penalty to the attempt.
 
-Grapple maneuvers are opposed by Physical(Str) saves.
+Grapple maneuvers are opposed by MSB(Str).
 
 If the maneuver succeeds, the initiating creature and the target both gain the Grappled condition. If the target is not adjacent when a grapple is successfully initiated, the target is immediately moved into the nearest adjacent open space to the initiating creature; if no adjacent space is available, the grapple immediately ends. The Grappled condition is immediately removed from both creatures the moment the grapple ends.
 
 When a creature successfully initiates a grapple, it is treated as in control of the grapple. The creature in control can always choose to immediately end the grapple as a free action taken on its turn, or as a Reaction taken outside of its turn. At the start of the controlling creature’s turn, it must choose to either release the grapple or maintain it.
 
-When in control of a grapple, a creature may maintain it as a 2-point action, making a Grapple check and gaining a +5 circumstance bonus to its MSB (although this may include different modifiers than initiating the grapple). A creature that is already grappled may make an Escape Artist skill check in place of its Physical(Str) save to oppose an attempt to maintain. If the attempt to maintain is unsuccessful, the opposing creature may choose either to immediately end the grapple or for it to become the controlling creature; or it may allow the creature which failed to maintain to remain in control (but this is not treated as successfully maintaining a grapple for the purpose of effects which trigger on successfully maintaining, and does not grant the additional actions listed below).
+When in control of a grapple, a creature may maintain it as a 2-point action, making a Grapple check and gaining a +5 circumstance bonus to its MSB (although this may include different modifiers than initiating the grapple). A creature that is already grappled may make an Escape Artist skill check in place of its MSB(Str) to oppose an attempt to maintain. If the attempt to maintain is unsuccessful, the opposing creature may choose either to immediately end the grapple or for it to become the controlling creature; or it may allow the creature which failed to maintain to remain in control (but this is not treated as successfully maintaining a grapple for the purpose of effects which trigger on successfully maintaining, and does not grant the additional actions listed below).
 
 When a creature successfully maintains a grapple, it can also perform one of the following actions as a free action (which may be taken outside of its turn):
 
@@ -107,7 +111,7 @@ If the creature in control of a grapple is forcibly moved (such as through a Rep
 
 If a creature is grappled (or pinned) and not in control, it can choose to attempt to escape the grapple or take control of it; or it may choose to do neither of those things and act normally (subject to the restrictions of the Grappled condition). Attempting to escape or take control uses the same action as maintaining a grapple (which is normally a 2-point action but may be modified by features such as the Improved Grapple feat).
 
-When attempting to escape a grapple, a creature may roll its Physical(Str) save or an Escape Artist skill check against the opponent’s MSB roll (including the +5 circumstance bonus from maintaining the grapple, but failing to escape is not treated as the opponent successfully maintaining the grapple). If the escape attempt is successful, the grapple immediately ends (even if the creature is pinned).
+When attempting to escape a grapple, a creature may roll its MSB(Str) or an Escape Artist skill check against the opponent’s MSB roll (including the +5 circumstance bonus from maintaining the grapple, but failing to escape is not treated as the opponent successfully maintaining the grapple). If the escape attempt is successful, the grapple immediately ends (even if the creature is pinned).
 
 When attempting to take control of a grapple, a creature makes a Grapple check as if attempting to maintain, but does not gain the +5 circumstance bonus or any other bonuses granted by being in control of the grapple. If successful, the creature takes control of the grapple and may choose to immediately release it or may attempt to maintain the grapple with subsequent actions or turns. Additionally, if the creature is pinned this also removes the Pinned condition and restores the Grappled condition.
 
@@ -123,7 +127,7 @@ If a creature that is in control of a grapple is forcibly moved (such as through
 
 ### Reposition
 
-The Reposition maneuver is utilized to quickly push, pull, or generally move a target to a different space. A Reposition maneuver may be attempted for 2 AP against a foe within reach. Reposition maneuvers are opposed by Physical(Str) saves.
+The Reposition maneuver is utilized to quickly push, pull, or generally move a target to a different space. A Reposition maneuver may be attempted for 2 AP against a foe within reach. Reposition maneuvers are opposed by MSB(Str).
 
 If a creature succeeds at a reposition combat maneuver, it may decide if it wishes to move with the target or perform a Shove.
 
@@ -149,7 +153,7 @@ The Sunder maneuver allows a creature to target and destroy an opponent’s equi
 
 A Sunder maneuver can be used in place of a melee attack, and may be performed with a melee weapon against a foe within that weapon’s reach (which may include a natural weapon or unarmed strike). In addition, as Sunder maneuvers deal damage, features that improve weapon damage rolls are compatible with Sunder maneuvers unless otherwise specified (such as Power Stance), but any feature that would apply a penalty to your attack roll also applies this penalty to your MSB.
 
-Sunder maneuvers are opposed by Physical saves.
+Sunder maneuvers are opposed by MSB.
 
 When attempting a Sunder maneuver, the creature generally targets a specific piece of held, worn, or carried equipment, or an opponent’s natural weapon or natural armor. On a success, the attack damage of the weapon used to perform the maneuver is dealt to the target object.
 
@@ -175,7 +179,7 @@ A Trip maneuver allows a creature to quickly knock a target to the ground, putti
 
 A Trip maneuver can be used in place of a melee attack, and may be performed with a melee weapon against a foe within that weapon’s reach.
 
-Trip maneuvers are opposed by the target’s Physical(Agi) save, or the target may instead make an Acrobatics skill check at a -6 penalty in place of the save.
+Trip maneuvers are opposed by the target’s MSB(Agi), or the target may instead make an Acrobatics skill check at a -6 penalty instead.
 
 If the Trip attempt is successful, the target gains the Prone condition. Swimming creatures, creatures without legs, and creatures currently flying cannot be tripped. Targets with more than two legs gain a +2 bonus to their saving throw for each additional leg possessed.
 

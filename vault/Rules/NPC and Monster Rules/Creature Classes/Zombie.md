@@ -67,7 +67,7 @@ At 1st level, and every 2 levels thereafter, the zombie gains one of the followi
 - **Fast Zombie**: The zombie’s penalty to speed is reduced by 5 feet, at 3rd level the zombie’s penalty to speed is completely negated. At 3rd level the zombie gains a +5 bonus to all speeds they possess.
 - **Hardened Flesh**: The zombie gains toughness as a bonus feat, if the zombie already possesses this feat or later gains it, they instead gain an additional 2 hit points per level of zombie. The zombie may select this trait more than once.
 - **Infectious**(Human subtype only): Creatures hit by the zombie’s unarmed strikes or natural weapons are subject to the Zombie Plague disease (save of 1d20+ ½ the zombie’s hit dice + the levels in undead classes the zombie possesses). If the zombie slays a creature of the Human subtype with an unarmed strike or natural weapon, the disease instead automatically takes effect (unless the creature would be immune to diseases), raising as a zombie 2d4 minute later (gaining a level in the zombie class).
-- **Highly Infectious**(Requires Infectious): Creatures bitten by the zombie are subject to a fortitude save attack (1d20 + ½ the zombie’s Hit dice + the zombies Charisma Modifier), a successful save attack infects the creature with Zombie Rot.
+- **Highly Infectious**(Requires Infectious): Creatures bitten by the zombie are subject to a Resilience save attack (1d20 + ½ the zombie’s Hit dice + the zombies Charisma Modifier), a successful save attack infects the creature with Zombie Rot.
 - **Powerful Bite**: The zombie’s bite attack’s damage dice improves by one step. This trait may be selected up to two times.
 
 ### Zombie Strength

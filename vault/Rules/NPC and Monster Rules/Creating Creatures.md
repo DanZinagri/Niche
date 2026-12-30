@@ -145,48 +145,12 @@ A young creature should have its CR reduced by 1; in the case of a creature who 
 
 ## 5. Saving Throws
 
-Unlike player characters, creatures will have 2 good saves and 1 bad saving throw rather than save allocation. This value is just save base bonus before abilities scores or other modifiers are added in. Usually the saves should reflect the strengths and weaknesses of a creature; for example a bear might have good fortitude and reflex, but a poor will save due to its animal level intelligence.
+Unlike player characters, creatures have a good save and a bad save rather than choosing where to place their free ranks. Choose which of [[Mental]] and [[Resilience]] is the good save. Usually this should reflect the strengths and weaknesses of a creature; for example a bear might have a good Resilience, but a poor Mental due to its animal level intelligence.
 
-Use the progression below to determine their saves:
+- Good save: Ranks equal to its Hit Dice.
+- Bad save: Ranks equal to half its Hit Dice (rounded down, minimum 1).
 
-|   |   |   |
-|---|---|---|
-|Hit Dice|Good Saves|Bad Saves|
-|1|+2|+1|
-|2|+3|+2|
-|3|+4|+2|
-|4|+5|+3|
-|5|+5|+3|
-|6|+6|+4|
-|7|+7|+4|
-|8|+8|+5|
-|9|+8|+5|
-|10|+9|+6|
-|11|+10|+6|
-|12|+11|+7|
-|13|+11|+7|
-|14|+12|+8|
-|15|+13|+8|
-|16|+14|+9|
-|17|+14|+9|
-|18|+15|+10|
-|19|+16|+10|
-|20|+17|+11|
-|21|+17|+11|
-|21|+17|+11|
-|22|+18|+12|
-|23|+19|+12|
-|24|+20|+13|
-|25|+20|+13|
-|26|+21|+14|
-|27|+22|+14|
-|28|+23|+15|
-|29|+23|+15|
-|30|+24|+16|
-|31|+25|+16|
-|32|+26|+17|
-|33|+26|+17|
-|34|+27|+18|
+These are only the ranks of the save skill, before ability scores and other modifiers are added in.
 
 ## 6. Feats and Perks
 

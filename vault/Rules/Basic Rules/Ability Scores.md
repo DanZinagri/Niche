@@ -11,7 +11,6 @@ Strength is a representation of a creature's physical power manifesting in their
 - Determines carrying capacity
 - Bonus to the Melee skill, used to Parry and to overcome the Parry of others.
 - Damage rolls on melee, bow, or thrown weapons .
-- Bonus to Physical Saves
 
 ### Agility (Agi)
 
@@ -19,14 +18,13 @@ Agility represents a character reflexes and finesse, usually manifesting in thei
 
 - Bonus to the Ranged skill, used to hit with ranged attacks.
 - Bonus to Dodge
-- Bonus to Physical Saves
 
 ### Endurance (End)
 
 Endurance represents a character's physical durability, usually manifesting in their ability to take damage, shrug off effects such as poisons, or even their ability to survive in harsh conditions.
 
 - Hit points per level
-- Bonus to Resilience Saves
+- Bonus to the Resilience skill, used for Resilience saves.
 - Number of rounds a character can hold their breath
 - Concentration and Tenacity checks.
 
@@ -36,14 +34,13 @@ Intelligence is the accumulation knowledge a character has. This primarily affec
 
 - A creature with a 12 or 13 starting intelligence have literacy in the common language.
 - A creature with a 14 or higher intelligence score starts with two additional languages and literacy in all their starting languages.
-- Bonus to Mental Saves
 - Appraise, Knowledge, and some Profession checks.
 
 ### Focus (Foc)
 
 Focus is representative of a character's ability to, as the name suggests, stay focused, but also their mental alacrity. Usually this is a character's ability to notice things both visually and socially, or even their ability to process and react in combat.
 
-- Bonus to Mental Saves
+- Bonus to the Mental skill, used for Mental saves.
 - How many additional reactions you receive per round.
 - Heal, Perception, Profession, and Sense Motive checks.
 
@@ -52,7 +49,6 @@ Focus is representative of a character's ability to, as the name suggests, stay 
 Psyche is a representation of a character's mental fortitude as well as force of personality. Used in may interaction skills such as Bluff/Diplomacy/and Intimidate it also represents a character's ability to force their will upon the world such as through their ability to use and manipulate magic objects.
 
 - Activation and power of many magic items.
-- Bonus to Resilience Saves
 
 ## Calculating Ability Scores
 

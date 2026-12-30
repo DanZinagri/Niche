@@ -37,7 +37,7 @@ A magical beast possesses the following features.
 A construct is an animated object or artificially created creature. A construct possesses the following features:
 
 - No Constitution score. Any DCs or other Statistics that rely on a Constitution score treat a construct as having a score of 10 plus the number of hit dice the construct possesses.
-- Immunity to all mind-affecting effects, bleed, disease, death effects, necromancy keyword spells, paralysis, poison, sleep effects, stunning, ability damage, ability drain, fatigue, exhaustion, energy drain, or nonlethal damage. Immunity to any effect that requires a Fortitude save; unless the effect also works on objects, or is harmless.
+- Immunity to all mind-affecting effects, bleed, disease, death effects, necromancy keyword spells, paralysis, poison, sleep effects, stunning, ability damage, ability drain, fatigue, exhaustion, energy drain, or nonlethal damage. Immunity to any effect that requires a Resilience save; unless the effect also works on objects, or is harmless.
 - Unable to be healed by normal sources of healing, though crafting and magics to repair objects may restore the HP of a construct.
 - Immediately destroyed when reduced to 0 hit points or less.
 - A construct cannot be raised as undead or resurrected.
@@ -114,13 +114,13 @@ Undead are once-living creatures animated by spiritual or supernatural forces.
 
 An undead creature possesses the following features:
 
-- No Endurance score. Undead use their Psyche score in place of their Endurance score when calculating hit points, Fortitude saves, and any special ability that relies on Endurance.
+- No Endurance score. Undead use their Psyche score in place of their Endurance score when calculating hit points, Resilience saves, and any special ability that relies on Endurance.
 - Immediately destroyed when reduced to 0 hit points or less.
 - Darkvision 60 feet.
 - Immunity to all mind-affecting effects.
 - Immunity to bleed, death effects, disease, paralysis, poison, sleep effects, and stun.
 - Not subject to nonlethal damage, ability drain, or energy drain. Immune to damage to its physical ability scores (Endurance, Agility, and Strength), as well as to exhaustion and fatigue effects.
-- Immunity to any effect that requires a Resilience(End) save; unless the effect also works on objects or is harmless.
+- Immunity to any effect that requires a Resilience save; unless the effect also works on objects or is harmless.
 - Undead do not breathe, eat, or sleep.
 - Undead are not treated as living creatures.
 

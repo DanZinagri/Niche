@@ -3,7 +3,7 @@ share: false
 ---
 The combat rework is now written into the live pages. This page is the review list: what changed, what I had to decide on my own, and what still needs work. It isn't published to the site, and the links below work on GitHub.
 
-**It isn't ready to playtest yet.** Creatures now make one attack per turn against the same hit points and with the same weapon damage as before, so fights are far too long until damage and hit points are reviewed.
+**It isn't ready to playtest yet.** Creatures now make one attack per turn against the same hit points and with the same weapon damage as before, so fights will be longer until damage and hit points are reviewed. A lone fighter from 1st to 10th level has tested fine in the prototype game.
 
 # What Changed
 
@@ -31,7 +31,7 @@ From your last message: Total Defense is removed. Dash is 2 AP, and can't be use
 
 Writing the full pages raised questions we hadn't discussed. I picked something for each so the pages read as complete rules. Items 1 to 5 matter most.
 
-1. **Feint no longer triggers sneak attack.** Feint now halves the target's defenses instead of making it Flat-Footed, and Flat-Footed now only removes Dodge. Sneak attack and other abilities that need a Flat-Footed target no longer work off a Feint, unless you want to allow it. Greater Feint and Improved Feint also need rewording. Improved Feint lowers the cost to 2 AP, but Feint already costs 1.
+1. **Feint no longer triggers sneak attack.** Feint now halves the target's defenses instead of making it Flat-Footed, and Flat-Footed now only removes Dodge. Sneak attack and other abilities that need a Flat-Footed target no longer work off a Feint, unless you want to allow it. Greater Feint also needs rewording. Feint now costs 2 AP, and Improved Feint lowers this to 1.
 2. **Base Defense Bonus is gone.** It was half of Base Attack Bonus added to AC. Melee ranks now do that job for Parry, but nothing does it for Dodge. Defender, Defensive Mastery, and Armor Master still refer to it.
 3. **Armor Sacrifice is removed along with Armor Redirection**, as it needs armor hit points to be tracked. Both are used by Armor Master, some fighter and weapon master abilities, and three magic items, which now need something new.
 4. **Run no longer has its drawbacks.** I dropped the straight line, the ban on difficult terrain, and being Flat-Footed, since it now works like Dash. The limit on rounds of continuous running is kept. As the MP is added to your normal movement, a creature with a speed of 30 feet can move 150 feet in a turn (120 feet in heavy armor).
@@ -62,6 +62,19 @@ Actions and gear:
 
 20. Only a helpless creature loses all of its defenses. Being unaware of an attack counts as Flat-Footed, so a surprised creature can still Parry and Block.
 
+Saves as skills:
+
+21. **Mental and Resilience are now skills**, and Physical is gone. They work like combat skills: ranks + three times the ability modifier + 5 if trained. A character gets 1 free rank each level for either one, in place of the 2 save points per level, and can spend normal skill ranks on them. The free rank is my own number.
+22. **Maneuvers are resisted with MSB.** They were the main use of Physical saves, and still roll a d20 while Dodge is a percentage, so Dodge couldn't replace them directly. MSB(Agi) lets a creature use Agility in place of Strength.
+23. **Undead and constructs are immune to more.** They were immune to Resilience(End) but not Resilience(Psy). As there is only one Resilience now, they are immune to all of it.
+24. Analytical Mind (Intelligence for Mental) and Force of Spirit (Psyche for Resilience) are new minor perks. Force of Personality does the same with Psyche for Mental but is a major perk, so it may be worth lowering.
+25. Great Fortitude, Steel Mind, and Lightning Reflexes still give +2, which is now only 2%. I suggest +5.
+26. Creatures and companions have one good save (ranks equal to Hit Dice) and one bad save (half).
+
+Stances:
+
+27. **Stances may need to be allowed after moving.** They can only be adopted at the beginning of your turn, so a creature that wins initiative has to pick one before it reaches anyone. The prototype game allows it any time before your first attack of the turn. The [stance rule](../../Feats/Stance%20Feats/List%20of%20Stance%20Feats.md) itself hasn't been changed.
+
 # Still Uses the Old Rules
 
 The [list of notes to convert](Combat%20Rework%20-%20Notes%20to%20Convert.md) links to each one. These need a decision rather than a simple conversion:
@@ -73,7 +86,8 @@ The [list of notes to convert](Combat%20Rework%20-%20Notes%20to%20Convert.md) li
 - **The Run feat**, which still says you move five times your speed.
 - **Lightspeed Dash**, which still mentions running and charging.
 - **Static Defenses**, a variant rule based on taking 10 on defense rolls. It doesn't work with percentile checks.
-- **Maneuvers** still use a d20, and Trip and Dirty Trick still use Physical(Agi) saves.
+- **Maneuvers** still use a d20.
+- **Physical saves** in spells, class features, and items. Read them using the table below.
 
 Until a note is converted, read it using the table below.
 
@@ -89,7 +103,10 @@ Until a note is converted, read it using the table below.
 | DR 5/slashing                                           | DR 5 (physical, except slashing)              |
 | DR 5/-                                                  | DR 5 (physical)                               |
 | Resist 3 Fire                                           | DR 15 (fire)                                  |
-| Physical(Agi) or Reflex save against an area            | Dodge                                         |
+| Physical or Reflex save                                 | Dodge                                         |
+| Physical save against a maneuver                        | MSB                                           |
+| Will save                                               | Mental save                                   |
+| Fortitude save                                          | Resilience save                               |
 | Spell or class ability costing AP                       | 1 AP less, minimum 1                          |
 
 # Older Problems I Noticed
@@ -97,7 +114,6 @@ Until a note is converted, read it using the table below.
 I left these alone, as they were there before the rework.
 
 - [Longsword](../../Items/Weapons/Melee/Martial/One-Handed/Longsword.md) has a shield bonus of 3 and a shield rating of 2, which look copied from the Heavy Shield.
-- [Character Advancement](../../Character%20Creation/Character%20Advancement.md) still describes Reflex, Fortitude, and Will saves.
 
 # Open Questions
 
@@ -127,7 +143,8 @@ This is calculated from the rules, not playtested. It assumes same-level opponen
 
 | Target                                   |        | 1st | 5th | 10th | 20th | 30th | 40th |
 | ---------------------------------------- | ------ | --- | --- | ---- | ---- | ---- | ---- |
-| Maximum save points, best ability        | Before | 62% | 66% | 70%  | 81%  | 86%  | 93%  |
-|                                          | Now    | 52% | 53% | 54%  | 57%  | 59%  | 62%  |
-| Half the maximum save points, no ability | Before | 34% | 26% | 20%  | 9%   | 4%   | 0%   |
-|                                          | Now    | 36% | 32% | 28%  | 18%  | 11%  | 1%   |
+| Maximum ranks, best ability              | Before | 62% | 66% | 70%  | 81%  | 86%  | 93%  |
+|                                          | Now    | 56% | 58% | 60%  | 65%  | 70%  | 75%  |
+| Half the maximum ranks, no ability       | Before | 34% | 26% | 20%  | 9%   | 4%   | 0%   |
+|                                          | Now    | 41% | 38% | 34%  | 25%  | 19%  | 10%  |
+| No ranks, no ability                     | Now    | 35% | 30% | 24%  | 10%  | 0%   | 0%   |

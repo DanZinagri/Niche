@@ -10,7 +10,7 @@ Perks and are both split into categories of Major and Minor. At 1st level a char
 
 ## Perks
 
-Major perks tend to do a full conversion of an ability (such as changing will saves from focus to psyche); while minor perks tend to do a partial conversion (such as weapon finesse allowing agility for melee attack rolls, but still using strength for damage rolls). These can be more than expanding or replacing the usage of a stat but tend to be build-defining.
+Major perks tend to do a full conversion of an ability (such as changing Mental saves from Focus to Psyche); while minor perks tend to do a partial conversion (such as weapon finesse allowing agility for melee attack rolls, but still using strength for damage rolls). These can be more than expanding or replacing the usage of a stat but tend to be build-defining.
 
 ### Table: Major Perks
 

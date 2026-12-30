@@ -3,48 +3,48 @@ share: true
 ---
 Table: Character Advancement
 
-| Character Level | Ability Score Points (maximum) | Saving Throw Points(Maximum) | Feat(Type)                                                                                               | Initiative Bonus |
-| --------------- | ------------------------------ | ---------------------------- | -------------------------------------------------------------------------------------------------------- | ---------------- |
-| 1st             | 1 (1)                          | 4(2)                         | 1st (Any), 1st(Racial), 1st(Skill), Major Perk: 1 Minor Perk: 2; (1 Major Drawback or 2 Minor Drawbacks) | +0               |
-| 2nd             | 3(1)                           | 6(3)                         | 1st(Talent)                                                                                              | +0               |
-| 3rd             | 4(2)                           | 8(4)                         | 2nd(Any)                                                                                                 | +0               |
-| 4th             | 6(2)                           | 10(5)                        | 2nd(Racial), 2nd(Talent)                                                                                 | +0               |
-| 5th             | 7(3)                           | 12(5)                        | 3rd(Any), 2nd(Skill)                                                                                     | +1               |
-| 6th             | 9(3)                           | 14(6)                        | 3rd(Talent)                                                                                              | +1               |
-| 7th             | 10(4)                          | 16(7)                        | 4th(Any), 3rd(Racial)                                                                                    | +1               |
-| 8th             | 12(4)                          | 18(8)                        | 4th(Talent)                                                                                              | +1               |
-| 9th             | 13(5)                          | 20(8)                        | 5th(Any)                                                                                                 | +1               |
-| 10th            | 15(5)                          | 22(9)                        | 4th(Racial), 3rd(Skill), 5th(Talent)                                                                     | +2               |
-| 11th            | 16(6)                          | 24(10)                       | 6th(Any)                                                                                                 | +2               |
-| 12th            | 18(6)                          | 26(11)                       | 6th(Talent)                                                                                              | +2               |
-| 13th            | 19(7)                          | 28(11)                       | 7th(Any), 5th(Racial)                                                                                    | +2               |
-| 14th            | 21(7)                          | 30(12)                       | 7th(Talent)                                                                                              | +2               |
-| 15th            | 22(8)                          | 32(13)                       | 8th(Any), 4th(Skill)                                                                                     | +3               |
-| 16th            | 24(8)                          | 34(14)                       | 6th(Racial), 8th(Talent)                                                                                 | +3               |
-| 17th            | 25(9)                          | 36(14)                       | 9th(Any)                                                                                                 | +3               |
-| 18th            | 27(9)                          | 38(15)                       | 9th(Talent)                                                                                              | +3               |
-| 19th            | 28(10)                         | 40(16)                       | 7th(Racial), 10th(Any)                                                                                   | +3               |
-| 20th            | 30(10)                         | 42(17)                       | 5th(Skill), 10th(Talent)                                                                                 | +4               |
-| 21st            | 31(11)                         | 44(17)                       | 11th(Any)                                                                                                | +4               |
-| 22nd            | 33(11)                         | 46(18)                       | 8th(Racial), 11th(Talent)                                                                                | +4               |
-| 23rd            | 34(12)                         | 48(19)                       | 12th(Any)                                                                                                | +4               |
-| 24th            | 36(12)                         | 50(20)                       | 12th(Talent)                                                                                             | +4               |
-| 25th            | 37(13)                         | 52(20)                       | 9th(Racial), 13th(Any),6th(Skill)                                                                        | +5               |
-| 26th            | 39(13)                         | 54(21)                       | 13th(Talent)                                                                                             | +5               |
-| 27th            | 40(14)                         | 56(22)                       | 14th(Any)                                                                                                | +5               |
-| 28th            | 42(14)                         | 58(23)                       | 10th(Racial), 14th(Talent)                                                                               | +5               |
-| 29th            | 43(15)                         | 60(23)                       | 15th(Any)                                                                                                | +5               |
-| 30th            | 45(15)                         | 62(24)                       | 7th(Skill), 15th(Talent)                                                                                 | +6               |
-| 31st            | 46(16)                         | 64(25)                       | 11th(Racial),16th(Any)                                                                                   | +6               |
-| 32nd            | 48(16)                         | 66(26)                       | 16th(Talent)                                                                                             | +6               |
-| 33rd            | 49(17)                         | 68(26)                       | 17th(Any)                                                                                                | +6               |
-| 34th            | 51(17)                         | 70(27)                       | 12th(Racial), 17th(Talent)                                                                               | +6               |
-| 35th            | 52(18)                         | 72(28)                       | 18th(Any), 8th(Skill)                                                                                    | +7               |
-| 36th            | 54(18)                         | 74(29)                       | 18th(Talent)                                                                                             | +7               |
-| 37th            | 55(19)                         | 76(29)                       | 13th(Racial),19th(Any)                                                                                   | +7               |
-| 38th            | 57(19)                         | 78(30)                       | 19th(Talent)                                                                                             | +7               |
-| 39th            | 58(20)                         | 80(31)                       | 20th(Any)                                                                                                | +7               |
-| 40th            | 60(20)                         | 82(32)                       | 14th(Racial), 9th(Skill). 20th(Talent)                                                                   | +8               |
+| Character Level | Ability Score Points (maximum) | Feat(Type)                                                                                               | Initiative Bonus |
+| --------------- | ------------------------------ | -------------------------------------------------------------------------------------------------------- | ---------------- |
+| 1st             | 1 (1)                          | 1st (Any), 1st(Racial), 1st(Skill), Major Perk: 1 Minor Perk: 2; (1 Major Drawback or 2 Minor Drawbacks) | +0               |
+| 2nd             | 3(1)                           | 1st(Talent)                                                                                              | +0               |
+| 3rd             | 4(2)                           | 2nd(Any)                                                                                                 | +0               |
+| 4th             | 6(2)                           | 2nd(Racial), 2nd(Talent)                                                                                 | +0               |
+| 5th             | 7(3)                           | 3rd(Any), 2nd(Skill)                                                                                     | +1               |
+| 6th             | 9(3)                           | 3rd(Talent)                                                                                              | +1               |
+| 7th             | 10(4)                          | 4th(Any), 3rd(Racial)                                                                                    | +1               |
+| 8th             | 12(4)                          | 4th(Talent)                                                                                              | +1               |
+| 9th             | 13(5)                          | 5th(Any)                                                                                                 | +1               |
+| 10th            | 15(5)                          | 4th(Racial), 3rd(Skill), 5th(Talent)                                                                     | +2               |
+| 11th            | 16(6)                          | 6th(Any)                                                                                                 | +2               |
+| 12th            | 18(6)                          | 6th(Talent)                                                                                              | +2               |
+| 13th            | 19(7)                          | 7th(Any), 5th(Racial)                                                                                    | +2               |
+| 14th            | 21(7)                          | 7th(Talent)                                                                                              | +2               |
+| 15th            | 22(8)                          | 8th(Any), 4th(Skill)                                                                                     | +3               |
+| 16th            | 24(8)                          | 6th(Racial), 8th(Talent)                                                                                 | +3               |
+| 17th            | 25(9)                          | 9th(Any)                                                                                                 | +3               |
+| 18th            | 27(9)                          | 9th(Talent)                                                                                              | +3               |
+| 19th            | 28(10)                         | 7th(Racial), 10th(Any)                                                                                   | +3               |
+| 20th            | 30(10)                         | 5th(Skill), 10th(Talent)                                                                                 | +4               |
+| 21st            | 31(11)                         | 11th(Any)                                                                                                | +4               |
+| 22nd            | 33(11)                         | 8th(Racial), 11th(Talent)                                                                                | +4               |
+| 23rd            | 34(12)                         | 12th(Any)                                                                                                | +4               |
+| 24th            | 36(12)                         | 12th(Talent)                                                                                             | +4               |
+| 25th            | 37(13)                         | 9th(Racial), 13th(Any),6th(Skill)                                                                        | +5               |
+| 26th            | 39(13)                         | 13th(Talent)                                                                                             | +5               |
+| 27th            | 40(14)                         | 14th(Any)                                                                                                | +5               |
+| 28th            | 42(14)                         | 10th(Racial), 14th(Talent)                                                                               | +5               |
+| 29th            | 43(15)                         | 15th(Any)                                                                                                | +5               |
+| 30th            | 45(15)                         | 7th(Skill), 15th(Talent)                                                                                 | +6               |
+| 31st            | 46(16)                         | 11th(Racial),16th(Any)                                                                                   | +6               |
+| 32nd            | 48(16)                         | 16th(Talent)                                                                                             | +6               |
+| 33rd            | 49(17)                         | 17th(Any)                                                                                                | +6               |
+| 34th            | 51(17)                         | 12th(Racial), 17th(Talent)                                                                               | +6               |
+| 35th            | 52(18)                         | 18th(Any), 8th(Skill)                                                                                    | +7               |
+| 36th            | 54(18)                         | 18th(Talent)                                                                                             | +7               |
+| 37th            | 55(19)                         | 13th(Racial),19th(Any)                                                                                   | +7               |
+| 38th            | 57(19)                         | 19th(Talent)                                                                                             | +7               |
+| 39th            | 58(20)                         | 20th(Any)                                                                                                | +7               |
+| 40th            | 60(20)                         | 14th(Racial), 9th(Skill). 20th(Talent)                                                                   | +8               |
 
 
 ## Advancement Details
@@ -55,9 +55,9 @@ Below is the description of various character advancement aspects,
 
 At each level (including 1st) a character may allocate points into their ability scores as an inherent  bonus to represent their continued growth as a character. A character gains a point each level to add to his ability scores, as well as an additional point every even level, as an inherent bonus to his stats. This means a character at 1st level will have 1 point, while a character will have 30 points to allocate at level 20; and 60 points at 40th. A single ability score cannot have an inherent bonus to a single ability score for more than half the character's hit dice (rounded up) (maximum +10 inherent bonus to a single stat at 20th, and +20 at 40th)
 
-### Save Allocation
+### Save Skills
 
-In this system saving throws are determined by the player as they level, given a number of points to spend each level with a maximum value for each save. A character has a Reflex, Fortitude, and Will saving throw and must allocate points into it accordingly. At first level a character gains 4 points to spend among their 3 saving throws, with a maximum of 2 in a single save. At 2nd level and every level thereafter the character gains 2 points to allocate in their saving throws up to the maximum for each save. While detailed on the chart the formula for the maximum saving throw value for a single save is 2 + 3/4 of the character’s level. This maximum is simply the base save bonus your character has and does not limit other factors such as ability score modifiers, and other bonuses to saving throws.
+Saving throws are the [[Mental]] and [[Resilience]] skills. At each level (including 1st) a character gains 1 free rank in either of them, in addition to their normal skill ranks. Mental skill ranks may also be spent on Mental, and physical skill ranks on Resilience. See the [[Skills]] page for more information.
 
 ## Class Talent Progression
 

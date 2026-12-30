@@ -35,7 +35,7 @@ The Acrobatics skill has four distinct uses:
 
 ### Avoid a Trip Maneuver
 
-When targeted by a trip maneuver a creature is normally expected to make a Physical(Agi) save, but a creature may instead choose to use their Acrobatics check to avoid a trip maneuver at a -6 penalty.
+When targeted by a trip maneuver a creature normally resists using its MSB(Agi), but a creature may instead choose to use their Acrobatics check to avoid a trip maneuver at a -6 penalty.
 
 ### Cross Narrow Surfaces/Unstable Ground
 

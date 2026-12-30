@@ -7,7 +7,7 @@ tags:
   - Feat
   - Stance-Feat
 feat_type: Stance
-benefit: When in Reckless Stance, you take a -2 penalty to AC and on Physical saves against maneuvers, but gain a +2 bonus on attack rolls.<br><br>At +5 Base Attack Bonus and every 5 points thereafter, the AC penalty and bonus to attack rolls both increase by 1. You may choose to take all, some, or none of this additional penalty, though this choice must be made before you make an attack roll (for example, a character with +20 BAB may chose to take a -3 penalty to gain a +3 bonus, rather than the full -5 penalty for a +5 bonus).
+benefit: When in Reckless Stance, you take a -2 penalty to AC and on saves against maneuvers, but gain a +2 bonus on attack rolls.<br><br>At +5 Base Attack Bonus and every 5 points thereafter, the AC penalty and bonus to attack rolls both increase by 1. You may choose to take all, some, or none of this additional penalty, though this choice must be made before you make an attack roll (for example, a character with +20 BAB may chose to take a -3 penalty to gain a +3 bonus, rather than the full -5 penalty for a +5 bonus).
 special: 
 title: Reckless
 ---

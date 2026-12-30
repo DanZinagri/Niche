@@ -7,6 +7,6 @@ tags:
   - Feat
   - Martial-Feat
 feat_type: Martial
-benefit: You may spend 1 stamina as part of using this ability to make a Resilience(End) Save attack against the target using your MSB, if you succeed the target gains the Dazed condition for 1 round.
+benefit: You may spend 1 stamina as part of using this ability to make a Resilience Save attack against the target using your MSB, if you succeed the target gains the Dazed condition for 1 round.
 special:
 ---

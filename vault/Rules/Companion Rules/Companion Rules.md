@@ -15,48 +15,48 @@ Companions gained through class features may not have talents applied to them fr
 
 Table: Companion
 
-| Spell Prowess Bonus | Hit Dice | Good Saves | Bad Saves | Special  | Maximum Traits |
-| ------------------- | -------- | ---------- | --------- | -------- | -------------- |
-| 1st                 | 1        | +2         | +0        | Feat     | 1              |
-| 2nd                 | 2        | +3         | +1        | -        | 1              |
-| 3rd                 | 3        | +4         | +2        | Feat     | 1              |
-| 4th                 | 4        | +5         | +3        | -        | 1              |
-| 5th                 | 5        | +5         | +3        | Feat     | 2              |
-| 6th                 | 6        | +6         | +4        | Devotion | 2              |
-| 7th                 | 7        | +7         | +5        | -        | 2              |
-| 8th                 | 8        | +8         | +6        | Feat     | 2              |
-| 9th                 | 9        | +8         | +6        | -        | 2              |
-| 10th                | 10       | +9         | +7        | Feat     | 3              |
-| 11th                | 11       | +10        | +8        | -        | 3              |
-| 12th                | 12       | +11        | +9        | Feat     | 3              |
-| 13th                | 13       | +11        | +9        | -        | 3              |
-| 14th                | 14       | +12        | +10       | Feat     | 3              |
-| 15th                | 15       | +13        | +11       | -        | 4              |
-| 16th                | 16       | +14        | +12       | Feat     | 4              |
-| 17th                | 17       | +14        | +12       | -        | 4              |
-| 18th                | 18       | +15        | +13       | Feat     | 4              |
-| 19th                | 19       | +16        | +14       | -        | 4              |
-| 20th                | 20       | +17        | +15       | Feat     | 5              |
-| 21st                | 21       | +17        | +15       | -        | 5              |
-| 22nd                | 22       | +18        | +16       | Feat     | 5              |
-| 23rd                | 23       | +19        | +17       | -        | 5              |
-| 24th                | 24       | +20        | +18       | Feat     | 5              |
-| 25th                | 25       | +20        | +18       | -        | 5              |
-| 26th                | 26       | +21        | +19       | Feat     | 6              |
-| 27th                | 27       | +22        | +20       | -        | 6              |
-| 28th                | 28       | +23        | +21       | Feat     | 6              |
-| 29th                | 29       | +23        | +21       | -        | 6              |
-| 30th                | 30       | +24        | +22       | Feat     | 6              |
-| 31st                | 31       | +25        | +23       | -        | 7              |
-| 32nd                | 32       | +26        | +24       | Feat     | 7              |
-| 33rd                | 33       | +26        | +24       | -        | 7              |
-| 34th                | 34       | +27        | +25       | Feat     | 7              |
-| 35th                | 35       | +28        | +26       | -        | 7              |
-| 36th                | 36       | +29        | +27       | Feat     | 8              |
-| 37th                | 37       | +29        | +27       | -        | 8              |
-| 38th                | 38       | +30        | +28       | Feat     | 8              |
-| 39th                | 39       | +31        | +29       | -        | 8              |
-| 40th                | 40       | +32        | +30       | Feat     | 9              |
+| Spell Prowess Bonus | Hit Dice | Special  | Maximum Traits |
+| ------------------- | -------- | -------- | -------------- |
+| 1st                 | 1        | Feat     | 1              |
+| 2nd                 | 2        | -        | 1              |
+| 3rd                 | 3        | Feat     | 1              |
+| 4th                 | 4        | -        | 1              |
+| 5th                 | 5        | Feat     | 2              |
+| 6th                 | 6        | Devotion | 2              |
+| 7th                 | 7        | -        | 2              |
+| 8th                 | 8        | Feat     | 2              |
+| 9th                 | 9        | -        | 2              |
+| 10th                | 10       | Feat     | 3              |
+| 11th                | 11       | -        | 3              |
+| 12th                | 12       | Feat     | 3              |
+| 13th                | 13       | -        | 3              |
+| 14th                | 14       | Feat     | 3              |
+| 15th                | 15       | -        | 4              |
+| 16th                | 16       | Feat     | 4              |
+| 17th                | 17       | -        | 4              |
+| 18th                | 18       | Feat     | 4              |
+| 19th                | 19       | -        | 4              |
+| 20th                | 20       | Feat     | 5              |
+| 21st                | 21       | -        | 5              |
+| 22nd                | 22       | Feat     | 5              |
+| 23rd                | 23       | -        | 5              |
+| 24th                | 24       | Feat     | 5              |
+| 25th                | 25       | -        | 5              |
+| 26th                | 26       | Feat     | 6              |
+| 27th                | 27       | -        | 6              |
+| 28th                | 28       | Feat     | 6              |
+| 29th                | 29       | -        | 6              |
+| 30th                | 30       | Feat     | 6              |
+| 31st                | 31       | -        | 7              |
+| 32nd                | 32       | Feat     | 7              |
+| 33rd                | 33       | -        | 7              |
+| 34th                | 34       | Feat     | 7              |
+| 35th                | 35       | -        | 7              |
+| 36th                | 36       | Feat     | 8              |
+| 37th                | 37       | -        | 8              |
+| 38th                | 38       | Feat     | 8              |
+| 39th                | 39       | -        | 8              |
+| 40th                | 40       | Feat     | 9              |
 
 ## Contents
 
@@ -67,7 +67,7 @@ Table: Companion
 - **Skill Ranks**: A companion gains 2+Int Modifier skill points per hit die.
 - **Hie Die**: All companions have a d8 hit die. Gaining average hit points plus 5. Hit die progresses at a rate of one hit die per SPB of the caster.
 - **Natural Armor**: Companion's selected form usually determines their natural armor as well as the rate it progresses.
-- **Saves**: A companion has 2 good saves and 1 bad save determined at creation.
+- **Saves**: A companion has a good save and a bad save, chosen from Mental and Resilience at creation. It has ranks in its good save equal to its Hit Dice, and ranks in its bad save equal to half its Hit Dice (rounded down, minimum 1).
 - **Languages**: A companion begins understanding and speaking one language that the caster also speaks.
 - **Feats**: A companion begins with one feat, and gains another feat at every odd Hit Dice. A companion may gain any feat for which it qualifies.
 - **Ability Score Increase**: Just like player characters and monsters, a companion gains a permanent +1 inherent bonus to an ability score of the caster’s choice for every Hit Dice possessed plus an additional +1 every even hit dice. A single stat cannot have more than ½ the creature’s hit dice rounded up in inherent bonus for a single stat.
@@ -83,7 +83,7 @@ Aspects of the companion must first be determined. When you gain a companion eit
 
 ### Saving Throws
 
-A companion gains 2 good and 1 bad save of their choice. Once this selection is made for the particular companion it cannot be changed.
+Choose which of Mental and Resilience is the companion’s good save. The other is its bad save. Once this selection is made for the particular companion it cannot be changed.
 ## Ability Scores
 
 Companions gain a stat array of 16, 16, 12, 10, 10, 8 which may be distributed between their ability scores as desired.

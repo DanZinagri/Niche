@@ -57,10 +57,6 @@ Assistance with an attack or defense can be provided against a target within the
 
 Aid may also be used to assist with skill checks, so long as the creature is within appropriate range to assist the ally with the effort (example: assisting an Athletics check to climb may require the assisting creature to be adjacent to the ally, but assisting on a Knowledge check would only require that the creatures be able to communicate with each other). The creature makes a skill check with the relevant skill and, if the result is greater than 10, successfully grants a +2 bonus to the ally’s skill check; this bonus lasts for 1 round. Some activities, such as picking a lock, may have limitations to how many creatures can assist at the same time.
 
-### Feint
-
-A creature may make a Bluff skill check to Feint as a 1 AP action. This check is opposed by the target’s Sense Motive skill check. If successful, the target’s chance to Dodge, Parry, and Block is halved (rounded down) after all other modifiers, against the next melee attack made by the feinting creature before the end of the feinting creature’s next turn. For each degree of success, this lasts for one additional attack (but still ends at the end of the feinting creature’s next turn). Feinting against a creature who is not a humanoid or monstrous humanoid creature imparts a -4 penalty to the Bluff check, while a Feint against a target with an intelligence of 1 or 2 imparts a -8 penalty to the Bluff check.
-
 ### Use a Skill
 
 Many skills require 1 AP to use during a combat turn, but some may be lower or higher AP cost actions, free actions when used on their own or when combined with another action such as movement, or have activation times measured in minutes. The individual skills will define the action required to perform that skill.
@@ -101,6 +97,10 @@ Ends Movement
 
 A creature may spend 2 AP to make a single attack with a weapon wielded in its off-hand. This action can only be taken after the creature has taken the Focused Attack action with a different weapon on the same turn. An Off-Hand Attack follows the same rules as a Focused Attack, but has its own limit of once each turn. See the [[Rules/Combat Rules/Two-Weapon Fighting|Two-Weapon Fighting]] page for more information.
 
+### Feint
+
+A creature may make a Bluff skill check to Feint as a 2 AP action. This check is opposed by the target’s Sense Motive skill check. If successful, the target’s chance to Dodge, Parry, and Block is halved (rounded down) after all other modifiers, against the next melee attack made by the feinting creature before the end of the feinting creature’s next turn. For each degree of success, this lasts for one additional attack (but still ends at the end of the feinting creature’s next turn). Feinting against a creature who is not a humanoid or monstrous humanoid creature imparts a -4 penalty to the Bluff check, while a Feint against a target with an intelligence of 1 or 2 imparts a -8 penalty to the Bluff check.
+
 ### Dash
 
 A creature may spend 2 AP to gain additional MP equal to its speed divided by 5. This action cannot be taken after the creature has taken an action that Ends Movement on the same turn.
@@ -137,7 +137,7 @@ Ends Movement
 
 As a 3 AP action, a creature may use a melee weapon to Execute a Helpless target. Ranged weapons may also be used to Execute, but require the creature to be adjacent to the target. Performing an execution provokes attacks of opportunity, and counts as this turn’s Focused Attack action.
 
-As part of an Execute, the creature makes an attack against the target; this attack automatically hits and automatically scores a critical hit. If the target survives the damage from this attack, it then must make a Resilience(End) save with a penalty equal to the damage dealt. If the target fails the save it immediately dies. The special functions of the Execute action are ineffective against creatures immune to critical hits, still being treated as an automatic hit and dealing normal weapon damage, but dealing no critical damage not requiring the creature to make a Resilience(End) save.
+As part of an Execute, the creature makes an attack against the target; this attack automatically hits and automatically scores a critical hit. If the target survives the damage from this attack, it then must make a Resilience save with a penalty equal to the damage dealt. If the target fails the save it immediately dies. The special functions of the Execute action are ineffective against creatures immune to critical hits, still being treated as an automatic hit and dealing normal weapon damage, but dealing no critical damage not requiring the creature to make a Resilience save.
 
 ### Cast a Spell
 

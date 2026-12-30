@@ -118,7 +118,7 @@ At 9th level, the blade binder becomes more attuned to his summoned equipment, m
 
 ## Binder’s Mark
 
-At 13th level, the binder learns to leave a trace of his power on his foes. When the blade binder succeeds on a attack roll against a foe using a summoned weapon he may spend a Ki point as a reaction action to make a Resilience(Psy) save attack against the foe he struck (1d20+ Base Attack Bonus + Psyche modifier) the blade binder may add his summon weapon’s enhancement bonus to this save attack. If successful the target gains 2 marks, plus an additional mark per degree of success. If he fails by less than one degree he applies one mark to the target.
+At 13th level, the binder learns to leave a trace of his power on his foes. When the blade binder succeeds on a attack roll against a foe using a summoned weapon he may spend a Ki point as a reaction action to make a Resilience save attack against the foe he struck (1d20+ Base Attack Bonus + Psyche modifier) the blade binder may add his summon weapon’s enhancement bonus to this save attack. If successful the target gains 2 marks, plus an additional mark per degree of success. If he fails by less than one degree he applies one mark to the target.
 
 As a 3 AP action the blade binder may cause these marks to erupt, forcing weapons to be summoned from within the target, damaging them. When causing the marks to erupt the creature takes 1d10 + Psyche modifier damage per every mark on the target. All marks are removed from the target once they have erupted. A creature must be within 30 feet + 5 feet per 3 Blade Binder levels to erupt marks. Marks on the target last 10 minutes per Blade Binder level.
 

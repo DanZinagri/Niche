@@ -2,10 +2,10 @@
 tags: ['Skills', 'Physical']
 PageType: 'Skills'
 SkillTyp: 'Physical'
-Attr: 'Agi'
+Attr: 'End'
 share: true
 ---
-#### Associated Ability Modifier: Agility
+#### Associated Ability Modifier: Endurance
 Tenacity is the representation of your raw endurance in times of stress.
 ## Common Uses
 
