@@ -1,7 +1,9 @@
 name: Deploy site to GitHub Pages
 
-# Manual only for now: add a "push: branches: [main]" trigger to publish on every push.
+# Runs on every push to main; workflow_dispatch keeps the manual "Run workflow" button.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
