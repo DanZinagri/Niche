@@ -4,7 +4,7 @@ share: TRUE
 cost: 40 gp
 weight: 14 lb
 damage: 2d6
-critical: 20 / x3
+critical: 10% / +4d6
 type: B
 range_increment: 
 category: Two-Handed

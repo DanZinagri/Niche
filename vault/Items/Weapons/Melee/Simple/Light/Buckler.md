@@ -3,7 +3,7 @@ share: true
 cost: 5gp
 weight: 5lb
 damage: 1d2
-critical: 20/x2
+critical: 10% / +1d2
 type: B
 range_increment:
 category: Light
@@ -12,7 +12,7 @@ special: Blocking, Distracting, Strong
 tags: ['Weapons', 'Melee', 'Light','Simple-Weapon','Shield']
 keywords: Shield, Light, Dueling, Hammer, Wood or Metal
 block: 10%
-damage_reduction: "-"
+deflection: "-"
 strength_rating: 0
 additonal_effects:
 description: "A small parrying shield, a buckler is the lightest of shields. Used best in a dueling environment and held in one hand. It does not offer as great of protection, but it is also easy to carry."

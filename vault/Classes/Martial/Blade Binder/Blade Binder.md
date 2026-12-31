@@ -125,9 +125,9 @@ As a 3 AP action the blade binder may cause these marks to erupt, forcing weapon
 
 ## Master Binder (Su)
 
-At 15th level, the blade binder’s weapons and armor become equipment of legend. The blade binder may spend 1 additional Ki point as part of summoning his weapons to cause them to ignore a number of points of DR or Hardness equal to 1 + 1 per 5 blade binder levels.
+At 15th level, the blade binder’s weapons and armor become equipment of legend. The blade binder may spend 1 additional Ki point as part of summoning his weapons to cause them to ignore a number of points of DR, Deflection, or Hardness equal to 1 + 1 per 5 blade binder levels.
 
-He may also spend 1 additional Ki point as part of summoning his armor to cause all armor he summons to provide him with DR 1/- improving by 1 per 5 blade binder levels; this DR stacks with other sources of DR the blade binder might possess.
+He may also spend 1 additional Ki point as part of summoning his armor to cause all armor he summons to provide him with an additional 1 Deflection, improving by 1 per 5 blade binder levels.
 
 ## Reality Sphere (Su)
 

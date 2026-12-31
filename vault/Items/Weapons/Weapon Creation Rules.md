@@ -7,9 +7,9 @@ This weapon design system allows you to create a new weapon by buying weapon qua
 
 Increase the weapon’s available Design Points by 1 one-handed weapons, 2 for ranged weapons. or 3 for two-handed weapons. A double weapon, while a two handed-weapon, instead gains 4 design points due to it being designed differently from a normal weapon. Combination weapons work differently from double weapons; see the combination weapon section for a description on calculating their design points.
 
-All new melee weapons begin with the following base statistics: Dmg (M) 1d2; Critical ×2; Type any one (B, P, S).
+All new melee weapons begin with the following base statistics: Dmg (M) 1d2; Critical 10% / +1d2; Type any one (B, P, S).
 
-All new ranged weapons begin with the following base statistics: Dmg (M) 1d2; Critical ×2; unless thrown the damage type is always determined by the ammo, thrown instead choose one (B, P , S). Unless containing the compact or lightweight feature a ranged weapon is always considered a two handed weapon by default. The following additional features are applied based on its type of ranged weapon keyword:
+All new ranged weapons begin with the following base statistics: Dmg (M) 1d2; Critical 10% / +1d2; unless thrown the damage type is always determined by the ammo, thrown instead choose one (B, P , S). Unless containing the compact or lightweight feature a ranged weapon is always considered a two handed weapon by default. The following additional features are applied based on its type of ranged weapon keyword:
 
 - **Sling**: This weapon contains the projectile and throwing keyword, The weapon begins with a range of 20/40 feet and a 1 AP reload.
 - **Bow**: A bow begins with a range of 120/240 feet, Dodge Reduction 15, and a free action reload. It also begins with 2 fewer design points. A bow can never select compact or lightweight properties.
@@ -19,8 +19,8 @@ All new ranged weapons begin with the following base statistics: Dmg (M) 1d2; Cr
 
 **Double**: The weapon gains the double special feature. You pick the damage type of each of the weapon’s ends separately.
 
-- The additional damage, damage type, crit range, and crit multipliers are tracked and purchased separately for each end, but still cost design points for the overall weapon.
-    - For increases in cost each end is treated separately, as such increasing the critical multiplier of each end only costs 2 points, and would progress separately for both.
+- The additional damage, damage type, Critical Chance, and critical damage are tracked and purchased separately for each end, but still cost design points for the overall weapon.
+    - For increases in cost each end is treated separately, as such increasing the critical damage of each end only costs 2 points, and would progress separately for both.
     - For limits on how often something may be taken, track each end separately for how many times it has been taken .
     - All other aspects such as weapon features are shared by both ends of the weapon and as such aren't tracked separately nor need to be bought for each end.
 - Double weapons are utilized in two-hands and cannot be modified to utilize a lower number of hands.
@@ -50,7 +50,7 @@ Price: Price usually is only a factor in the early game, if you wish to create a
 
 ### Keywords
 
-You must choose which keyword that belongs to the weapon to determine the group the weapon belongs. A weapon may have multiple keywords and each should try to correctly represent the fighting style of the weapon, for example Heavy indicates its likely not a finessable or light weapon, while Blade indicates the damage type and general qualities of the weapon, while Axe might be similar these weapons tend to have a different shape and focus on disarms over the higher crit ranges of a blade.
+You must choose which keyword that belongs to the weapon to determine the group the weapon belongs. A weapon may have multiple keywords and each should try to correctly represent the fighting style of the weapon, for example Heavy indicates its likely not a finessable or light weapon, while Blade indicates the damage type and general qualities of the weapon, while Axe might be similar these weapons tend to have a different shape and focus on disarms over the higher Critical Chance of a blade.
 
 
 |Keyword|Description|
@@ -63,7 +63,7 @@ You must choose which keyword that belongs to the weapon to determine the group 
 |Dueling|Meant for all duelist style weapons.|
 |Hammer|All mace/hammer-style weapons or a miscellaneous bludgeoning style weapon.|
 |Spear|Various types of spears fall into this category. Spears are unique in which they tend to share categories alot, as they tend to be thrown but sometimes may be a reach weapon also.|
-|Axe|Axes tend to share a lot of features with heavy blades but generally focus higher damage and crit multiplier over crit range. Mostly slashing weapons, though there can be unique instances with options for piercing. Axes tend to also contain the disarm property.|
+|Axe|Axes tend to share a lot of features with heavy blades but generally focus higher damage and critical damage over Critical Chance. Mostly slashing weapons, though there can be unique instances with options for piercing. Axes tend to also contain the disarm property.|
 |Bow|Longbows, Shortbows, or similar style weapons; generally applied to weapons whose baseline reload speed is already a free action.|
 |Flails|Flails, and weapons attached to chains tend to be in the flail category.|
 |Trigger|Crossbows and Firearms fall into this category. While likely closer to a bow the firing style and longer reloads of crossbows make them share combat-wise a style closer to a firearm. Most ranged weapons with a reload speed above a free action are likely trigger weapons.|
@@ -97,8 +97,8 @@ When designing a new weapon, you can choose from the following weapon qualities.
 |Expanded Range|1|The weapon’s effective range increases by 20 feet if a thrown melee weapon, or 40 feet if a projectile weapon; up to an effective range of 60 feet for thrown melee weapons and 240 feet for bow or trigger weapons or slings. The weapon’s maximum range is always twice its effective range. This quality can be selected multiple times.|
 |Finesse|2|The weapon gains the finesse feature. Only one-handed and exotic melee weapons can have this quality.|
 |Short Grip|-2|The weapon gains the Short Grip feature. This may be only selected for weapons with the finesse feature.|
-|Improved Critical Multiplier|Varies|Increase the weapon’s critical multiplier by 1. This quality can be selected twice. It costs 2 DP the first time it is selected, and an additional 3 DP the second time. It can be selected only once if the weapon has the improved critical threat range quality, in which case the Design Point cost is doubled.|
-|Improved Critical Threat Range|Varies|Increase the weapon’s critical threat range by 1. This quality can be selected twice. It costs 2 DP the first time it is selected and an additional 3 DP the second.|
+|Improved Critical Damage|Varies|Increase the weapon’s critical damage by one set of its damage dice. This quality can be selected twice. It costs 2 DP the first time it is selected, and an additional 3 DP the second time. It can be selected only once if the weapon has the improved critical chance quality, in which case the Design Point cost is doubled.|
+|Improved Critical Chance|Varies|Increase the weapon’s Critical Chance by 10%. This quality can be selected twice. It costs 2 DP the first time it is selected and an additional 3 DP the second.|
 |Improved Damage|1|Increase the weapon’s damage dice by one step (1d2 to 1d3, 1d3 to 1d4, 1d4 to 1d6, 1d6 to 1d8, 1d8 to 1d10, or 1d10 to 2d6). This quality can be selected three times for light weapons, four times for one-handed weapons and ranged weapons, and five times for two-handed weapons. This may be selected an additional time if the weapon is martial or exotic.|
 |Improved Reload|1|This can only be selected for ranged projectile weapons. It requires 1 step lower action to reload the weapon (1 AP becomes a reaction, reaction becomes a free).|
 |Inferior Reload|-1|This can only be selected for ranged projectile weapons. It requires 1 step higher action to reload the weapon (1 AP becomes 2 AP, and 2 AP becomes 4 AP). This may be selected up to two times.|
@@ -107,5 +107,5 @@ When designing a new weapon, you can choose from the following weapon qualities.
 |Steady|1|The weapon gains the steady feature. May only be applied two-handed trigger weapons.|
 |Strong|1|The weapon gains the strong feature.|
 |Tool|1|The weapon can also serve as a specific mundane tool. Add triple the price and double the weight of the tool to the weapon’s final price and weight.|
-|Unarmed|5|Adds the unarmed feature. Cannot be combined with improved damage, improved critical range, or improved critical multiplier.|
+|Unarmed|5|Adds the unarmed feature. Cannot be combined with improved damage, improved critical chance, or improved critical damage.|
 |Weapon Feature|Varies|Choose one of the following weapon special features for the weapon: blocking, brace, deadly, disarm, distracting, grapple, pushing, reach, serrated, sunder, trip. This quality can be selected twice for martial weapons and three times for exotic weapons. It costs 1 DP the first time it is selected, 2 DP the second time, and 3 DP the third time.|

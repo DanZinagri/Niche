@@ -130,7 +130,7 @@ Sometimes, one spell can render a later spell irrelevant. Both spells are still 
 
 ### Multiple Mental Control Effects
 
-Sometimes magical effects that establish mental control render each other irrelevant, such as spells that remove the subject’s ability to act. Mental controls that don’t remove the recipient’s ability to act usually do not interfere with each other. If a creature is under the mental control of two or more creatures, it tends to obey each to the best of its ability, and to the extent of the control each effect allows. If the controlled creature receives conflicting orders simultaneously, the competing controllers must make opposed Charisma checks to determine which one the creature obeys.
+Sometimes magical effects that establish mental control render each other irrelevant, such as spells that remove the subject’s ability to act. Mental controls that don’t remove the recipient’s ability to act usually do not interfere with each other. If a creature is under the mental control of two or more creatures, it tends to obey each to the best of its ability, and to the extent of the control each effect allows. If the controlled creature receives conflicting orders simultaneously, the controller who gave the newest order must succeed at a Psyche test opposed by the Psyche of the other controller, or the creature ignores that order.
 
 ### Spells with Opposite Effects
 Spells with opposite effects apply normally, with all bonuses, penalties, or changes accruing in the order that they apply. Some spells negate or counter each other. This is a special effect that is noted in a spell’s description.

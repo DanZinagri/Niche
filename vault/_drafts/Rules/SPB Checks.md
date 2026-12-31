@@ -46,4 +46,4 @@ SPB check bonus = twice your SPB + three times your casting ability modifier + o
 
 # What Still Rolls a d20
 
-Initiative, plain ability checks, and an unconscious rider staying mounted. Crafting magic items has since moved, see Magic Item Crafting.
+Initiative (stays on a d20), and an unconscious rider staying mounted. Ability checks have since become attribute tests, see Saving Throws. Crafting magic items has since moved, see Magic Item Crafting.

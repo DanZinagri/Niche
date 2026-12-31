@@ -45,7 +45,7 @@ Sort file.name ascending
 ```
 # Shields
 ```dataview
-Table without ID "[[" + file.name + "]]" AS "Name", block AS "Block", damage_reduction AS "Damage Reduction", strength_rating AS "Strength Rating", proficiency AS "Proficiency"
+Table without ID "[[" + file.name + "]]" AS "Name", block AS "Block", deflection AS "Deflection", strength_rating AS "Strength Rating", proficiency AS "Proficiency"
 FROM #Weapons AND #Shield
 Sort block ascending, file.name ascending
 ```
@@ -77,11 +77,11 @@ When making armor for a creature that is not a humanoid or monstrous humanoid, s
 
 ## Armor Rating
 
-Each type of armor grants an Armor Rating. After subtracting damage reduction, the remaining physical damage of an attack is reduced by the Armor Rating for every full 10 points of physical damage the attack dealt before damage reduction, to a minimum of 1 damage. An attack that dealt less than 10 is reduced by the Armor Rating once. See [[Combat Statistics]] for more information.
+Each type of armor grants an Armor Rating. After subtracting damage reduction and Deflection, the remaining physical damage of an attack is reduced by the Armor Rating for every full 10 points of physical damage the attack dealt before any reduction, to a minimum of 1 damage. An attack that dealt less than 10 is reduced by the Armor Rating once. See [[Combat Statistics]] for more information.
 
-Armor only grants damage reduction through its enhancement bonus. It grants DR (physical) equal to its enhancement bonus, which stacks with all other damage reduction. The Armor Rating of a suit of armor doesn’t stack with other effects or items that grant an Armor Rating.
+Armor also grants Deflection equal to its enhancement bonus, which reduces the physical damage of each hit by that amount. The Armor Rating of a suit of armor doesn’t stack with other effects or items that grant an Armor Rating.
 
-Touch attacks and elemental damage ignore the Armor Rating of armor, and the Damage Reduction of armor and shields.
+Touch attacks and elemental damage ignore the Armor Rating and Deflection of armor and shields.
 
 Nonproficient with Armor Worn: A character who wears armor with which he is not proficient double’s the armor strength rating requirement. If the armor has a strength rating of 0 or lower it instead becomes 1. In addition the armor’s Armor Rating is treated as 1 lower (minimum 0).
 
@@ -102,7 +102,7 @@ Increase the hardness of the armor by 2 per +1 enhancement bonus it possesses.
 
 Armor has a number of hit points equal to 12x its Armor Rating. For each +1 enhancement bonus the armor possesses it gains 8 + twice its Armor Rating as additional hit points.
 
-Armor that has taken damage in excess of half their total hit points gain the broken condition, meaning they are less effective at their designated task. The broken condition reduces the Armor Rating and Damage Reduction granted by the armor to half, rounded down.
+Armor that has taken damage in excess of half their total hit points gain the broken condition, meaning they are less effective at their designated task. The broken condition reduces the Armor Rating and Deflection granted by the armor to half, rounded down.
 
 ## Armor Keywords
 
@@ -145,11 +145,11 @@ This column gives the weight of the armor sized for a Medium wearer. Armor fitte
 |Razored|Whenever the wearer avoids an unarmed strike, natural weapon, or unarmed touch attack with a Dodge or Parry by less than 1 degree of success, the attacker takes 1d4 piercing damage plus the armor’s enhancement bonus. This damage applies to any creature grappling or being grappled by the wearer once per round when a grapple is successfully started or maintained, or whenever the wearer succeeds at a reposition maneuver.|
 |Slumbering|The wearer may sleep in heavy armor without penalty; but the wearer takes a -1 penalty on all saves against hot weather, and a -5 penalty on all Athletics checks to swim while wearing the armor.|
 |Strong|The armor grants a +10 bonus to saves against sunder attempts against the armor.|
-|Vital-Guard|The wearer reduces the damage from critical strikes against them by an amount equal to the critical multiplier of the weapon that struck them (to a minimum of 1 damage).|
+|Vital-Guard|The wearer reduces the damage from critical strikes against them by an amount equal to 1 + the number of sets of damage dice added by the critical hit (to a minimum of 1 damage).|
 |Weather Ready|The armor counts as hot weather or a cold weather outfit.|
 
 ## Shield Rules
-For most, shields can be an additional way to protect oneself beyond the armor that they wear. Shields are simpler than armor coming in a baseline of 4 variants of Buckler, Light, Heavy, and Tower shields. Light and Heavy shields may be made of either metal or wood but outside of weight and hardness have no direct impact on other statistics for the shield. Proficiencies for shields are defined through weapons, as such bucklers fall into simple, light and heavy shields are martial, and tower shields are considered exotic. As such proficiency, damage, cost, and other factors are listed in the weapon section, while the Block, Damage Reduction, Strength Rating, and other special notes are listed in the shield table.
+For most, shields can be an additional way to protect oneself beyond the armor that they wear. Shields are simpler than armor coming in a baseline of 4 variants of Buckler, Light, Heavy, and Tower shields. Light and Heavy shields may be made of either metal or wood but outside of weight and hardness have no direct impact on other statistics for the shield. Proficiencies for shields are defined through weapons, as such bucklers fall into simple, light and heavy shields are martial, and tower shields are considered exotic. As such proficiency, damage, cost, and other factors are listed in the weapon section, while the Block, Deflection, Strength Rating, and other special notes are listed in the shield table.
 
 ### Cost/Weight
 
@@ -159,7 +159,7 @@ The cost and weight for shields are listed in the weapon page as while a defensi
 
 Each type of shield lists a Block, which is the wielder’s chance to avoid an attack with the shield after failing to Dodge or Parry it. The enhancement bonus of the shield is added to its Block. See [[Combat Statistics]] for more information.
 
-Most shields also grant Damage Reduction against physical damage while wielded, which stacks with all other damage reduction. If a creature is wielding more than one shield, it only uses the Block and Damage Reduction of one of them.
+Most shields also grant Deflection while wielded, which reduces the physical damage of each hit and adds to the Deflection of armor. If a creature is wielding more than one shield, it only uses the Block and Deflection of one of them.
 
 Non-proficient with a Shield: A character who uses a shield with which he is not proficient double’s the shield's strength rating requirement. If the shield has a strength rating of 0 or lower it instead becomes 1. In addition the shield’s Block is treated as 5% lower. In addition any penalties associated with lacking proficiency in a weapon apply to a shield when attempting to use it to make shield bashes.
 
@@ -180,7 +180,7 @@ Increase the hardness of the shield by 2 per +1 enhancement bonus it possesses.
 
 Shields have hit points as per the chart above; and for each +1 enhancement bonus the shield possesses it gains 10 additional hit points.
 
-Shields that have taken damage in excess of half their total hit points gain the broken condition, meaning they are less effective at their designated task. The broken condition reduces the Block and Damage Reduction granted by the shield to half, rounded down.
+Shields that have taken damage in excess of half their total hit points gain the broken condition, meaning they are less effective at their designated task. The broken condition reduces the Block and Deflection granted by the shield to half, rounded down.
 
 ### Strength Rating
 

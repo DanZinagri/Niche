@@ -1,7 +1,22 @@
 ---
 share: true
 ---
-Many abilities or magical attacks target a creature’s other statistics rather than their defenses, and instead attack them more directly. A creature resists these with a saving throw, made with one of its ability scores. When a spell or ability calls for a saving throw, the target makes a percentile check to resist it. The creature using the spell or ability does not roll.
+### Attribute Tests
+
+An attribute test measures one of a creature’s ability scores directly, without the training of a skill. It is a percentile check: roll a d100, and if the result is equal to or lower than your chance, the test succeeds.
+
+Chance = 50 + three times the ability modifier + difficulty modifier + other modifiers
+
+A chance of 100% or more always succeeds, and a chance of 0% or less always fails. An attribute test is used in one of two ways:
+
+- **Attempting a task**: Used when a creature attempts something that no skill covers, such as a Strength test to burst a rope. The difficulty modifier works like that of a skill check, and the creature may make a routine or thorough check in the same way (see [[Skills]]). Any ability score may be used, including Agility. If another creature opposes the task, subtract three times its ability modifier in place of the difficulty modifier; only the creature attempting the task rolls.
+- **Saving throws**: Used when a creature resists something done to it. The save penalty of the effect takes the place of the difficulty modifier.
+
+Bonuses and penalties to attribute tests apply to both. Bonuses and penalties to saving throws only apply to saving throws.
+
+### Saving Throws
+
+Many abilities or magical attacks target a creature’s other statistics rather than their defenses, and instead attack them more directly. A creature resists these with a saving throw, made with one of its ability scores. When a spell or ability calls for a saving throw, the target makes an attribute test to resist it. The creature using the spell or ability does not roll.
 
 Effects that a creature would avoid by moving out of the way use Dodge instead of a saving throw (see [[Combat Statistics]]). Maneuvers are resisted with a creature’s MSB (see [[Maneuvers]]).
 

@@ -43,8 +43,8 @@ A maneuver check made against a DC instead of a creature has a penalty of -2 for
 
 ### Maneuvers and Critical Hits
 
-- Even if a weapon is being used to perform the maneuver, the maneuver itself cannot critically hit nor cause a critical threat.
-    - If an ability would allow a creature to perform a maneuver in addition to an attack, the attack itself can result in a critical threat, but the maneuver performed subsequently or separately from the attack gains no benefits from the critical and usually requires a separate roll for the maneuver check.
+- Even if a weapon is being used to perform the maneuver, the maneuver itself cannot critically hit.
+    - If an ability would allow a creature to perform a maneuver in addition to an attack, the attack itself can be a critical hit, but the maneuver performed subsequently or separately from the attack gains no benefits from the critical and usually requires a separate roll for the maneuver check.
 
 ## Types of Maneuvers
 
@@ -114,7 +114,7 @@ When a creature successfully maintains a grapple, it can also perform one of the
 - **Move**: A creature may move itself and its grappled target up to ¼ its speed using any movement method available to it. For every two degrees of success, it may move an additional ¼ of its speed (up to a maximum of its speed). In addition, at the end of the movement it may place the target into any adjacent space. If the target would be placed in a hazardous location, such as over a pit, the target immediately receives a free attempt to escape the grapple with a +25 morale bonus. This movement is involuntary for the grappled creature, and does not provoke attacks of opportunity, though the grappling creature may still provoke attacks from creatures other than its target for this movement.
 - **Damage**: A creature may damage the target as if it had successfully hit the target with an attack using a weapon that is either currently wielded or can be drawn before the end of its turn. For every two degrees of success, this deals additional nonlethal damage equal to ½ the original damage. If the creature is capable of dealing nonlethal damage with that weapon, it may choose to do so. A creature may only choose to deal damage in this way with unarmed strikes, natural weapons, light weapons, or one-handed weapons; if a weapon with the Grapple special feature was used to initiate the grapple, it may be used to deal damage regardless of its category. Dealing damage in this way is not treated as an attack for the purpose of features that modify attacks (such as Vital Strike or Power Stance) but is affected by features that modify weapon damage (including unarmed damage).
 - **Pin**: The target gains the Pinned condition in place of the Grappled condition, but the grappling creature retains the Grappled condition. The grappling creature is considered Flat-Footed while pinning a target.
-- **Tie Up**: If the target has the Pinned condition, the grappling creature can use a rope or other available object to tie up the target. A creature that is tied up can attempt to escape, similar to escaping a pin, but takes a -50 penalty instead of the usual -25. If its chance is 0% or less it cannot escape in this way (although it may attempt other means of escape such as using a Strength check to burst the rope). A tied up creature gains the Helpless condition.
+- **Tie Up**: If the target has the Pinned condition, the grappling creature can use a rope or other available object to tie up the target. A creature that is tied up can attempt to escape, similar to escaping a pin, but takes a -50 penalty instead of the usual -25. If its chance is 0% or less it cannot escape in this way (although it may attempt other means of escape such as using a Strength test to burst the rope). A tied up creature gains the Helpless condition.
 
 If the creature in control of a grapple is forcibly moved (such as through a Reposition maneuver), it drags along the creature that it is holding in the grapple. This functions similarly to the forced movement when a grapple is initiated on a non-adjacent creature, and the dragged creature is moved into the closest available adjacent space to its original position at the end of the forced movement.
 
@@ -178,7 +178,7 @@ Stationary, unattended items can be sundered without the need for a check and ar
 
 Rather than targeting an opponent’s equipment, a Sunder maneuver may be utilized to damage and hinder the opponent’s natural weapons or natural armor (chosen at the time the attempt is made).
 
-On a success, the Sunder deals half its damage to the opponent (minimum 1), which may be further reduced by any DR other abilities possessed by the opponent. If the Sunder deals at least 1 damage after all reductions, the Sunder is a success.
+On a success, the Sunder deals half its damage to the opponent (minimum 1), which may be further reduced by any DR, Deflection, or other abilities possessed by the opponent. If the Sunder deals at least 1 damage after all reductions, the Sunder is a success.
 
 When sundering a natural weapon, a creature must target a specific one of the opponent’s natural weapons. A sundered natural weapon suffers a -10 penalty on its attacks, plus an additional -5 for every two degrees of success. A natural weapon may be sundered multiple times, but this penalty does not stack with itself, and only the highest penalty applies. If the opponent has multiple natural weapons, even of the same type (such as 2 claws), Sunder affects each natural weapon separately. When the opponent regains hit points (whether through magical healing or natural rest) it may reduce the penalty on all of its natural weapons by 5; if the opponent returns to full hit points all penalties are fully removed.
 

@@ -4,7 +4,7 @@ prerequisite: Empowered Arrow, Sharpshooter talent
 tags:
   - Sharpshooter
   - Sharpshooter-Talents
-description: Whenever wielding a weapon under the effects of Empowered Arrow the Sharpshooter may choose to make a single attack as a 3 AP action. If the attack hits, the elemental damage from his Empowered Arrow ability is applied to all creatures within 5 feet + 5 feet per 2 Sharpshooter levels of the creature he confirmed the critical on. Creatures in the area may attempt to Dodge for half damage. Upon using this ability the effects of the Elemental Arrow immediately ends.
+description: Whenever wielding a weapon under the effects of Empowered Arrow the Sharpshooter may choose to make a single attack as a 3 AP action. If the attack hits, the elemental damage from his Empowered Arrow ability is applied to all creatures within 5 feet + 5 feet per 2 Sharpshooter levels of the creature he scored the critical hit on. Creatures in the area may attempt to Dodge for half damage. Upon using this ability the effects of the Elemental Arrow immediately ends.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

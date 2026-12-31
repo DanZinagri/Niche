@@ -4,7 +4,7 @@ share: TRUE
 cost: 30 gp
 weight: 3 lb
 damage: 1d3
-critical: x3
+critical: 10% / +2d3
 type: S
 range_increment: 
 category: Light

@@ -65,7 +65,7 @@ Unless stated otherwise, any melee or thrown weapon may be used to deal nonletha
 
 ##### Nonlethal, Temporary Hit Points and Damage Reduction
 
-Nonlethal damage is still treated as normal damage for the purpose of its interaction with sources that reduce damage that a creature takes such as temporary hit points and DR.
+Nonlethal damage is still treated as normal damage for the purpose of its interaction with sources that reduce damage that a creature takes such as temporary hit points, DR, and Deflection.
 
 #### Excessive Nonlethal Damage
 

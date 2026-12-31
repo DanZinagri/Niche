@@ -4,7 +4,7 @@ share: TRUE
 cost: 25 gp
 weight: 10 lb
 damage: 1d8
-critical: 19-20/ x2
+critical: 20% / +1d8
 type: B or P
 range_increment: 
 category: One-Handed

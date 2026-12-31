@@ -14,7 +14,7 @@ The druid may create her ironwood equipment out of stone. Ironwood armor made of
 
 The hardness and hit points of any ironwood equipment made of stone is increased by 50%, but weighs twice as much as well. Any weapon made of stone has its damage converted to bludgeoning if it normally deals Piercing or Slashing damage, and armor has its strength rating increased by 1.
 
-While wearing armor made of stone the druid gains DR 1/- and improves by an additional 1 for every 5 levels of druid she possesses. Stone weapons wielded by the druid, including either through boulder toss druid magic talent or this root power of the earth realm, bypass 1 DR or hardness plus an additional 1 for every 5 levels of druid she possesses. If within an area of stone or loose rubble her stone weapons and armor heal any damage they have taken at the rate of 1 hit point per minute while she remains within these areas.
+While wearing armor made of stone the druid gains Deflection 1, improving by an additional 1 for every 5 levels of druid she possesses. Stone weapons wielded by the druid, including either through boulder toss druid magic talent or this root power of the earth realm, bypass 1 DR, Deflection, or hardness plus an additional 1 for every 5 levels of druid she possesses. If within an area of stone or loose rubble her stone weapons and armor heal any damage they have taken at the rate of 1 hit point per minute while she remains within these areas.
 
 In addition you may summon your ironwood out of stone objects of at least medium size if this root power would be applied to them.
 ## Nature Stride

@@ -4,7 +4,7 @@ prerequisite: Ranger 4th
 tags:
   - Ranger-Hunter-Training
   - Ranger
-description: The ranger’s melee attacks with his ranged weapons are no longer considered improvised and deals damage equal to the weapon's damage dice; though the damage type changes to bludgeoning when used as a melee weapon and has a crit of 20/x2. This only applies to ranged weapons being used as improvised melee weapons and not combination weapons with both a ranged and melee component.
+description: The ranger’s melee attacks with his ranged weapons are no longer considered improvised and deals damage equal to the weapon's damage dice; though the damage type changes to bludgeoning when used as a melee weapon and has a Critical Chance of 10%, adding one set of its damage dice. This only applies to ranged weapons being used as improvised melee weapons and not combination weapons with both a ranged and melee component.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

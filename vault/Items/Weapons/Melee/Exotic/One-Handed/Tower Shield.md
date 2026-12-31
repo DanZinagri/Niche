@@ -4,7 +4,7 @@ share: TRUE
 cost: 30 gp
 weight: 40 lb
 damage: 1d8
-critical: 20 / x3
+critical: 10% / +2d8
 type: B
 range_increment: 
 category: One-Handed
@@ -13,7 +13,7 @@ tags: ['Weapons', 'Melee', 'One-Handed','Exotic-Weapon','Shield']
 special: Blocking, Strong
 keywords: Shield, Balanced, Wood or Metal
 block: 25%
-damage_reduction: DR 3 (physical)
+deflection: 3
 strength_rating: 4
 additonal_effects: 
 description: See shield description.

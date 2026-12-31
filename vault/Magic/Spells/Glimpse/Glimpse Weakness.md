@@ -5,7 +5,7 @@ fileClass: ['Talent']
 share:  
 Prerequisite: Glimpse, BCB 4th 
 Benefit: |-
-  You gain a +4 insight bonus on your next critical confirmation roll. When you score a
+  The Critical Chance of your next attack that hits is 20% higher. When you score a
   critical hit
-  , roll the attack’s damage dice (but not extra or precision damage dice) twice and take the highest result. 
+  , roll the attackï¿½s damage dice (but not extra or precision damage dice) twice and take the highest result. 
 ---

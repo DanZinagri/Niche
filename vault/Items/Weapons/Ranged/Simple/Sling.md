@@ -4,7 +4,7 @@ share: TRUE
 cost: 4 gp
 weight: 1 lb
 damage: 1d4
-critical: 20 /x 3
+critical: 10% / +2d4
 type: B
 range: 100/200 ft
 category: 

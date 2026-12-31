@@ -3,7 +3,7 @@ share: true
 cost: 2gp
 weight: 2lb
 damage: 1d6
-critical: 20/x3
+critical: 10% / +2d6
 type: B
 range: 40/80 ft
 category: Light

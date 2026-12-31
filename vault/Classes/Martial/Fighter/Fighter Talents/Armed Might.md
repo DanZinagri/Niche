@@ -2,7 +2,7 @@
 share: false
 prerequisite: Fighter 7th, Weapon Training
 tags: ['Fighter-Talents', 'Fighter']
-description: The fighter ignores a number of points of damage reduction a creature possesses equal to his weapon training bonus.
+description: The fighter ignores a number of points of damage reduction or Deflection a creature possesses equal to his weapon training bonus.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

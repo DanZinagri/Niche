@@ -5,7 +5,7 @@ cost: 6000
 bcb: 7
 weight: 4
 tags: ['Magic-Items','Head-Slot-Magic']
-effect: Once per day when using armor sacrifice to redirect a critical hit to your armor, you may instead treat the hit, and the resulting damage, as if the critical hit did not successfully confirm. When using this ability you may reduce the damage further by an amount equal to your Psyche modifier (minimum 0).
+effect: Once per day when using armor sacrifice to redirect a critical hit to your armor, you may instead treat the hit, and the resulting damage, as if it were not a critical hit. When using this ability you may reduce the damage further by an amount equal to your Psyche modifier (minimum 0).
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

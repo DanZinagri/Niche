@@ -104,7 +104,7 @@ This site is a reference for the rules of Xolyn RPG, a tabletop roleplaying game
 **[[Rules/Basic Rules/Basic Rules|Basic Rules]]**
 
 - [[Rules/Basic Rules/Common Rules|Common Rules]]
-- [[Rules/Basic Rules/Saving Throws|Saving Throws]]
+- [[Rules/Basic Rules/Saving Throws|Attribute Tests & Saving Throws]]
 - [[Rules/Basic Rules/Bonus Types|Bonus Types]]
 - [[Rules/Basic Rules/Status Conditions/Status Conditions|Status Conditions]]
 - [[Rules/Basic Rules/Creature Size|Creature Size]]

@@ -10,7 +10,7 @@ Spells gain the keywords of any talents applied to them, though some talents or 
 |Keyword|Description|
 |---|---|
 |Affinity|Affinity in itself is not the keyword, but a reference to spells with Cold, Earth, Fire, Nature, Deacy, Void, Air, or Water. This affinity is always determined by the prerequisite affinity talent, and its Essence or Anima element, being used to cast it. For example Cure is a Water(Essence) affinity talent and thus is a Water affinity spell gaining the Water keyword. This is generally important when determining what spells a character can cast and their interaction with creatures with Resistance to an element.|
-|Clinging|Clinging spells are spells that require some sort of check (such as a combat maneuver, escape artist or strength check) to escape from them.|
+|Clinging|Clinging spells are spells that require some sort of check (such as a combat maneuver, escape artist check, or Strength test) to escape from them.|
 |Curse|Curse keyword spells create an ongoing detrimental effect that is attached to a creature or object.|
 |Emanation|Emanation keyword spells create an area that interferes with creatures, objects, or effects inside of it.|
 |Fear|This is a subtype of mind-affecting spells. This usually is associated with spells that inflict shaken, frightened, panicked, and cowering type of fear ailments.|

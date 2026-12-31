@@ -4,7 +4,7 @@ prerequisite: Weapon Training
 tags:
   - Fighter-Talents
   - Fighter
-description: When making a save against a demoralize attempt, the fighter increases their save by an amount equal to his bonus from Weapon Training when wielding a weapon of the appropriate keyword.
+description: When making a save against a demoralize attempt, the fighter increases their save by an amount equal to five times his Weapon Training bonus (maximum +30) when wielding a weapon of the appropriate keyword.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

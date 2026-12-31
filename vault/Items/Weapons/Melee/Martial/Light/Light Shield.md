@@ -3,7 +3,7 @@ share: true
 cost: 3gp
 weight: 5lb
 damage: 1d4
-critical: 20/x3
+critical: 10% / +2d4
 type: B
 range_increment:
 category: Light
@@ -12,7 +12,7 @@ special: Attached, Blocking, Strong
 tags: ['Weapons', 'Melee', 'Light','Martial-Weapon','Shield']
 keywords: Shield, Light, Wood or Metal
 block: 15%
-damage_reduction: DR 1 (physical)
+deflection: 1
 strength_rating: 1
 additonal_effects:
 description: "A light shield is larger than a buckler, but instead of being carried it is strapped to the wielder’s arm. Unlike other shields a light shield does not directly interfere with spellcasting due to keeping the wielder’s hand more free to utilize (see the attached weapon feature)."

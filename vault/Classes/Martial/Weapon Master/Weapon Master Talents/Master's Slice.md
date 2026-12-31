@@ -4,7 +4,7 @@ prerequisite: Double Slice, Weapon Master 6th
 tags:
   - Weapon-Master
   - Weapon-Master-Talents
-description: When using the Double Slice feat the Weapon Master may use the better of both his Main and Off-hand weapon's crit range and crit multiplier for the attack. In addition he may add his weapon training bonus to his off-hand weapon if it would be a weapon that possesses a keyword of his weapon training.
+description: When using the Double Slice feat the Weapon Master may use the better of both his Main and Off-hand weapon's Critical Chance and critical damage for the attack. In addition he may apply the bonuses from his weapon training to his off-hand weapon if it would be a weapon that possesses a keyword of his weapon training.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

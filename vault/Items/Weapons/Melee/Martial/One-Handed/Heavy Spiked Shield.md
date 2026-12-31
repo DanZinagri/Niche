@@ -4,7 +4,7 @@ share: TRUE
 cost: 17 gp
 weight: 11 lb
 damage: 1d6
-critical: 20 / x2
+critical: 10% / +1d6
 type: P
 range_increment:
 category: One-Handed
@@ -13,7 +13,7 @@ tags: ['Weapons', 'Melee', 'One-Handed','Martial-Weapon', 'Shield']
 special: integrated, blocking, strong
 keywords: Shield, Balanced, Metal
 block: 20%
-damage_reduction: DR 2 (physical)
+deflection: 2
 strength_rating: 2
 additonal_effects: 
 description: “Similar to a heavy shield, this weapon deals piercing damage instead of bludgeoning damage when used to make a shield bash.”

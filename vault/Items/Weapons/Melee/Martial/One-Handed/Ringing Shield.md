@@ -3,7 +3,7 @@ share: TRUE
 cost: 25 gp
 weight: 15 lb
 damage: 1d6
-critical: x2
+critical: 10% / +1d6
 type: B
 range_increment:
 category: One-Handed
@@ -12,7 +12,7 @@ tags: ['Weapons', 'Melee', 'One-Handed','Martial-Weapon','Shield']
 special: "Blocking, Integrated, Heavy Shield, Tool (Perform: Percussion)"
 keywords: Balanced, Metal, Performance, Shield
 block: 20%
-damage_reduction: DR 2 (physical)
+deflection: 2
 strength_rating: 2
 additonal_effects:  "The shield can be struck with a separate bludgeoning weapon to make a Perform: Percussion check."
 description: 

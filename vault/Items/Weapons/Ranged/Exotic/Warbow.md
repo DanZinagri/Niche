@@ -4,7 +4,7 @@ share: TRUE
 cost: 450 gp
 weight: 7 lb
 damage: 2d6
-critical: 20 / x3
+critical: 10% / +4d6
 type: P
 range: 200/400 ft
 dodge_reduction: 15

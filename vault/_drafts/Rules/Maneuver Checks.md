@@ -59,4 +59,4 @@ A degree is now 10 points of a d100 instead of 5 points of a d20, so degrees com
 
 # What Still Rolls a d20
 
-Crafting magic items, initiative, and plain ability checks. Dispelling and other SPB checks have since moved, see SPB Checks.
+Initiative, which stays on a d20. Crafting magic items and ability checks have since moved too. Dispelling and other SPB checks have since moved, see SPB Checks.

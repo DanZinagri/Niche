@@ -36,4 +36,4 @@ It is a skill check in every other way, so a crafter with a chance of 50% or mor
 
 # What Still Rolls a d20
 
-Initiative, plain ability checks, and an unconscious rider staying mounted.
+Initiative (stays on a d20), and an unconscious rider staying mounted. Ability checks have since become attribute tests, see Saving Throws.

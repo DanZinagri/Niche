@@ -4,7 +4,7 @@ prerequisite: Weapon Master 3rd, Weapon Training
 tags:
   - Weapon-Master
   - Weapon-Master-Talents
-description: The Weapon Master may adds his Weapon Training bonus to his AC rolls against attacks originating from weapons matching his Weapon Training's chosen keywords.
+description: The Weapon Master adds five times his Weapon Training bonus (maximum +30) to his defenses against attacks originating from weapons matching his Weapon Training's chosen keywords.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

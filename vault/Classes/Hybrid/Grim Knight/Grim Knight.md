@@ -111,7 +111,7 @@ At 3rd level, the Grim knight expands his tactics, gaining additional prowess ba
 - **Blight Bomb(Plague Doctor)**: The plague doctor learns to imbue Alchemical bombs with some of the Blight by spending 2 ki points. Alchemical bombs modified in this way have their damage and affinity changed to Decay and creatures damaged by it are treated as if they were struck by the Grim Knight’s Blight Touch spell, making a saving throw as normal. This modification lasts for 24 hours until the effect dissipates and the Alchemical Bomb returns to its normal state. In addition, once per round when making a Focused Attack the Grim Knight may throw a single Alchemical Bomb as a bonus attack.
 ## Grim Reaper’s Swing (Su)
 
-At 5th level, the Grim Knight gains additional proficiency with Sickles and Scythes. When wielding a Sickle or Scythe appropriately sized for him these weapons deal damage as if they were one size category larger, and are treated as having the keen masterwork modification; this ability does not stack with keen or other abilities that increase the critical threat range of a weapon. In addition the Grim Knight gains a +1 Profane bonus to attacks and damage rolls with a Scythe or Sickle; this bonus improves by +1 for every 4 levels after 5th.
+At 5th level, the Grim Knight gains additional proficiency with Sickles and Scythes. When wielding a Sickle or Scythe appropriately sized for him these weapons deal damage as if they were one size category larger, and are treated as having the honed masterwork modification; this ability does not stack with honed or other abilities that increase the Critical Chance listed by a weapon. In addition the Grim Knight gains a +5 Profane bonus to attacks and a +1 Profane bonus to damage rolls with a Scythe or Sickle; for every 4 levels after 5th the bonus to attacks improves by 5, and the bonus to damage rolls improves by 1.
 ## Misfortune Aura (Su)
 
 At 7th level, the grim knight learns that misfortune and death go hand in hand gaining an aura of misfortune. Once per round whenever a living creature attempts to roll a d20 or a percentile check within 20 feet of a grim knight, he may spend 2 ki pool points as a reaction. The targeted creature must roll twice and take the worse roll before applying any modifiers. The area of this misfortune aura is 5 feet plus 5 feet for every 5 levels of Grim Knight he possesses..
@@ -141,7 +141,7 @@ In addition the grim knight gains access to the following list of special traits
 
 At 15th level, the grim knight’s aura of misfortune becomes more powerful. Any living foe that enters the area of the grim knight’s aura of misfortune must succeed at a Psyche save (save penalty of three times his casting ability modifier), adding any enhancement bonuses from his implement to the save penalty. On a failure the creature has for the next minute a 20% chance upon rolling a 96 or higher on an attack, saving throw, or defense to suffer a dreadful mishap causing one of the following events to occur, randomly chosen:
 - The creature slips and falls prone.
-- The creature hurts themself attempting their task, taking 1d4+1 nonlethal damage, bypassing any DR they might possess.
+- The creature hurts themself attempting their task, taking 1d4+1 nonlethal damage, bypassing any DR or Deflection they might possess.
 - The creature becomes sickened for 1 round.
 - The creature gains the disoriented condition for 1 round.
 

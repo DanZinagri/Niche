@@ -3,7 +3,7 @@ share: true
 cost: 10gp
 weight: 2lb
 damage:
-critical: 19-20/x2
+critical: 20% / +1 set of dice
 type:
 range_increment:
 category: Light

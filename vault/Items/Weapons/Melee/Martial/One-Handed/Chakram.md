@@ -3,7 +3,7 @@ share: TRUE
 cost: 4 gp
 weight: 1 lb
 damage: 1d8
-critical: 19-20 / x3
+critical: 20% / +2d8
 type: S
 range: 60/120 ft
 category: One-Handed

@@ -127,7 +127,7 @@ Double Weapons: A character can fight with both ends of a double weapon as if fi
 
 Combination Weapons: A character can fight with a combination weapon by alternating between the part of the weapon he is using. This is not considered two-weapon fighting (though two combination weapons may be used to do so), this simply allows a character to freely alternate the attack or weapons provided by the combination weapon (usually ranged and melee) for attacks made by the limb holding it (as such a off-hand weapon cannot be part of the alternating attacks of the main-hand though may still make its own attacks as per the rules for fighting with two weapons).
 
-Thrown Keyword Weapons: When making a thrown weapon attack the wielder uses the Ranged skill to hit, and adds his Agility modifier and half of his Strength modifier to damage dealt by thrown weapons, even when throwing with two hands (except for splash weapons, which add neither). A penalty for low Strength applies in full. It is possible to throw a weapon that isn’t designed to be thrown (that is, a melee weapon that doesn’t have a numeric entry in the Range column on Table: Weapons), and a character who does so takes a -10 penalty on the attack and provokes an attack of opportunity when throwing. Throwing a light or one-handed weapon uses the Focused Attack action, while throwing a two-handed weapon is a 4 AP action that uses the creature’s main-hand attack for the turn and Ends Movement. Regardless of the type of weapon, such an attack has a critical threat range of 20 and deals double damage on a critical hit. Such a weapon has an effective range of 20 feet and a maximum range of 40 feet.
+Thrown Keyword Weapons: When making a thrown weapon attack the wielder uses the Ranged skill to hit, and adds his Agility modifier and half of his Strength modifier to damage dealt by thrown weapons, even when throwing with two hands (except for splash weapons, which add neither). A penalty for low Strength applies in full. It is possible to throw a weapon that isn’t designed to be thrown (that is, a melee weapon that doesn’t have a numeric entry in the Range column on Table: Weapons), and a character who does so takes a -10 penalty on the attack and provokes an attack of opportunity when throwing. Throwing a light or one-handed weapon uses the Focused Attack action, while throwing a two-handed weapon is a 4 AP action that uses the creature’s main-hand attack for the turn and Ends Movement. Regardless of the type of weapon, such an attack has a Critical Chance of 10% and adds one set of its damage dice on a critical hit. Such a weapon has an effective range of 20 feet and a maximum range of 40 feet.
 
 Bow Keyword Weapons: Bow weapons require two hands to use. They have Dodge Reduction 15, which is subtracted from the target's chance to Dodge (see [[Combat Statistics]]). A character adds their Agility modifier to damage rolls with a bow weapon. They also add half of their Strength bonus to those damage rolls, up to a maximum of +5. Composite shortbows, composite longbows, and warbows add 1.5x this amount instead, up to a maximum of +7. If the character has a penalty for low Strength, apply all of it to damage rolls when he uses a bow.
 
@@ -135,7 +135,7 @@ Trigger Keyword Weapons: Most trigger weapons require two hands to fire or reloa
 
 Crossbow Keyword Weapons: Crossbows have Dodge Reduction 10, which is subtracted from the target's chance to Dodge, and an Armor Penetration that is listed on each weapon (see [[Combat Statistics]]).
 
-Firearm Keyword Weapons: Firearm weapons ignore half the Armor Rating granted by any armor a creature wears (other sources such as natural armor, shields, or damage reduction are unaffected by this), when firing within half of their effective range. A crossbow or firearm may be stored loaded with ammunition, allowing it to be drawn and fired without requiring an action to load it on draw.
+Firearm Keyword Weapons: Firearm weapons ignore half the Armor Rating granted by any armor a creature wears (other sources such as natural armor, Deflection, or damage reduction are unaffected by this), when firing within half of their effective range. A crossbow or firearm may be stored loaded with ammunition, allowing it to be drawn and fired without requiring an action to load it on draw.
 
 Ammunition: Projectile weapons use ammunition: arrows (for bows), bolts (for crossbows), or sling bullets (for slings). When using one of these weapons each one requires an action for reloading the specific weapon (as noted in their descriptions), drawing and performing the reload as part of the specific action (A bow would be a free action to both draw and reload, while a heavy crossbow requires a single 4 AP action to draw and reload the weapon). Reloading a weapon, even a bow as a free action, provokes an attack of opportunity unless specifically noted otherwise. If a weapon allows for reloading as a reaction, the creature must still perform this reload on their own turn.
 
@@ -163,16 +163,16 @@ The category of light, one-handed, and two-handed is altered by one step for eac
 
 ### Improvised Weapons
 
-Many objects are not designed for use as a weapon, but may be used in combat. A creature that uses such a weapon in combat is considered to not be proficient, taking a -10 penalty on attacks, and provoking when making attacks with the object. To determine size category and appropriate damage when using an improvised weapon, compare its object size and damage potential to to find a reasonable match. An improvised weapon has a critical threat range of 20 and deals x2 damage on a critical hit. An improvised thrown weapon has an effective range of 20 feet and a maximum range of 40 feet.  The following table is the rough damage an improvised weapon should have. A GM may determine a weapon to have higher damage, or even special abilities depending on the object used. In addition the weapon may receive the Hammer or Blade keyword depending on the type of damage it deals (Hammer usually does bludgeoning and Blade can be Piercing or Slashing).
+Many objects are not designed for use as a weapon, but may be used in combat. A creature that uses such a weapon in combat is considered to not be proficient, taking a -10 penalty on attacks, and provoking when making attacks with the object. To determine size category and appropriate damage when using an improvised weapon, compare its object size and damage potential to to find a reasonable match. An improvised weapon has a Critical Chance of 10% and adds one set of its damage dice on a critical hit. An improvised thrown weapon has an effective range of 20 feet and a maximum range of 40 feet.  The following table is the rough damage an improvised weapon should have. A GM may determine a weapon to have higher damage, or even special abilities depending on the object used. In addition the weapon may receive the Hammer or Blade keyword depending on the type of damage it deals (Hammer usually does bludgeoning and Blade can be Piercing or Slashing).
 
 Some feats and class features may improved improvised weapons as well as reduce the penalties for using such awkward objects.
 
 |   |   |   |   |
 |---|---|---|---|
 |Name|Damage|Crit|Range|
-|Light Improvised Weapon|1d4|20 / x2|10 feet|
-|One-Handed Improvised Weapon|1d6|20 / x2|10 feet|
-|Two-Handed Improvised Weapon|1d8|20 / x2|10 feet|
+|Light Improvised Weapon|1d4|10% / +1d4|10 feet|
+|One-Handed Improvised Weapon|1d6|10% / +1d6|10 feet|
+|Two-Handed Improvised Weapon|1d8|10% / +1d8|10 feet|
 
 ### Weapon Health
 
@@ -191,7 +191,7 @@ All weapons gain +2 hardness and +10 hit points for each point of enhancement bo
 
 ### Damaged Weapons
 
-Weapons that lose over half their hit points gain the broken condition; attacks made with a weapon with the broken condition suffer a -10 penalty on attacks and a -2 penalty on damage rolls. Such weapons only score a critical hit on a natural 20 and only deal ×2 damage on a critical hit.
+Weapons that lose over half their hit points gain the broken condition; attacks made with a weapon with the broken condition suffer a -10 penalty on attacks and a -2 penalty on damage rolls. The Critical Chance of such a weapon is 10%, and it only adds one set of its damage dice on a critical hit.
 
 ### Weapon Qualities
 
@@ -201,21 +201,11 @@ Price: This value is the weapon’s price in gold pieces (gp) or silver pieces (
 
 Dmg: These columns give the damage dealt by the weapon on a successful hit. The column labeled “Dmg (S)” is for Small weapons. The column labeled “Dmg (M)” is for Medium weapons. If two damage ranges are given, then the weapon is a double weapon. Use the second damage figure given for the double weapon’s extra attack.
 
-Critical: The entry in this column notes how the weapon is used with the rules for critical hits. When your character scores a critical hit, roll the damage two, three, or four times, as indicated by its critical multiplier (using all applicable modifiers on each roll), and add all the results together.
+Critical: The first number is the Critical Chance of the weapon, which is the chance for an attack that hits to be a critical hit. The second is its critical damage, the additional damage dice added by a critical hit. The weapon’s enhancement bonus is added again for each set of its damage dice, while other extra damage is not. See [[Combat Statistics]].
 
-Extra damage over and above a weapon’s normal damage is not multiplied when you score a critical hit.
+10% / +2d8: On a weapon that deals 1d8 damage, 10% of hits are critical hits, and deal 3d8 damage in total.
 
-20 / ×2: The weapon deals double damage on a critical hit.
-
-20 / ×3: The weapon deals triple damage on a critical hit.
-
-20 / ×4: The weapon deals quadruple damage on a critical hit.
-
-19–20 / ×2: The weapon scores a critical on a natural roll of 19 or 20 (instead of just 20) and deals double damage on a critical hit.
-
-18–20 / ×2: The weapon scores a critical on a natural roll of 18, 19, or 20 (instead of just 20) and deals double damage on a critical hit.
-
-19–20 / ×3: The weapon scores a critical on a natural roll of 19 or 20 (instead of just 20) and deals triple damage on a critical hit.
+20% / +1d8: On a weapon that deals 1d8 damage, 20% of hits are critical hits, and deal 2d8 damage in total.
 
 Range: Ranged weapons list two distances, their effective range followed by their maximum range. An attack up to the effective range uses the full chance to hit, while an attack beyond it halves the chance to hit. A weapon cannot attack a target beyond its maximum range. For example, a dagger (20/40 ft) thrown at a target that is 25 feet away would halve its chance to hit.
 
@@ -245,7 +235,7 @@ A weapon or attack that deals 2d4 should be treated as a weapon dealing 1d8 for 
 |Counterbalance|A counterbalance weapon grants the wielder a +10 against trip attempts, either when resisting with MSB or using acrobatics to avoid the trip; this effect does not stack for having multiple weapons with the same feature.|
 |Blocking|When you use this weapon to fight defensively, you gain an additional +5 bonus to all defenses.|
 |Brace|If you are not flat footed, while wielding a brace weapon you may spend an reaction to make a melee attack against a creature who is attempting to charge you. You may only use this reaction once against the creature charging you per charge they perform.|
-|Deadly|Deadly weapons deal an additional +2 damage on a critical hit. This damage is not multiplied by the critical multiplier of the weapon and is instead added after.|
+|Deadly|Deadly weapons deal an additional +2 damage on a critical hit. This damage is only added once, regardless of the critical damage of the weapon.|
 |Disarm|When you use a disarm weapon, you get a +10 bonus on disarm attempts with that weapon.|
 |Distracting|You gain a +10 bonus on Bluff skill checks to feint in combat while wielding this weapon, this becomes a +15 bonus if you are wielding two distracting weapons.|
 |Double|You can use a double weapon to fight as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. You can choose to wield one end of a double weapon two-handed, but it cannot be used as a double weapon when wielded in this way and only one end of the weapon can be used in any given round.|
@@ -270,7 +260,7 @@ A weapon or attack that deals 2d4 should be treated as a weapon dealing 1d8 for 
 
 ### Keywords
 
-You must choose which keyword that belongs to the weapon to determine the group the weapon belongs. A weapon may have multiple keywords and each should try to correctly represent the fighting style of the weapon, for example Heavy indicates its likely not a finessable or light weapon, while Blade indicates the damage type and general qualities of the weapon, while Axe might be similar these weapons tend to have a different shape and focus on disarms over the higher crit ranges of a blade.
+You must choose which keyword that belongs to the weapon to determine the group the weapon belongs. A weapon may have multiple keywords and each should try to correctly represent the fighting style of the weapon, for example Heavy indicates its likely not a finessable or light weapon, while Blade indicates the damage type and general qualities of the weapon, while Axe might be similar these weapons tend to have a different shape and focus on disarms over the higher Critical Chance of a blade.
 
 |   |   |
 |---|---|
@@ -283,7 +273,7 @@ You must choose which keyword that belongs to the weapon to determine the group 
 |Dueling|Meant for all duelist style weapons.|
 |Hammer|All mace/hammer-style weapons or a miscellaneous bludgeoning style weapon.|
 |Spear|Various types of spears fall into this category. Spears are unique in which they tend to share categories alot, as they tend to be thrown but sometimes may be a reach weapon also.|
-|Axe|Axes tend to share a lot of features with heavy blades but generally focus higher damage and crit multiplier over crit range. Mostly slashing weapons, though there can be unique instances with options for piercing. Axes tend to also contain the disarm property.|
+|Axe|Axes tend to share a lot of features with heavy blades but generally focus higher damage and critical damage over Critical Chance. Mostly slashing weapons, though there can be unique instances with options for piercing. Axes tend to also contain the disarm property.|
 |Bow|Longbows, Shortbows, or similar style weapons; generally applied to weapons whose baseline reload speed is already a free action.|
 |Flails|Flails, and weapons attached to chains tend to be in the flail category.|
 |Trigger|Crossbows and Firearms fall into this category. While likely closer to a bow the firing style and longer reloads of crossbows make them share combat-wise a style closer to a firearm. Most ranged weapons with a reload speed above a free action are likely trigger weapons.|

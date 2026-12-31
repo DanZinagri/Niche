@@ -19,8 +19,8 @@ Every full 10 points between the result of a percentile check and its chance is 
 
 1. **Hit**: A melee attack hits automatically. A ranged attack must succeed at a percentile check to hit.
 2. **Defend**: If the attack hits, the target attempts each defense it qualifies for: Dodge, then Parry, then Block. The first success avoids the attack, and no further defenses are rolled.
-3. **Critical Hit**: If every defense fails, check the last defense rolled against the weapon's critical threat range.
-4. **Damage**: Roll damage, subtract the target's Damage Reduction and then its Armor Rating, and apply the remainder.
+3. **Critical Hit**: If every defense fails, the attacker rolls a d100 against the weapon's Critical Chance.
+4. **Damage**: Roll damage, subtract the target's Damage Reduction, Deflection, and then its Armor Rating, and apply the remainder.
 
 See the [[Attacks]] page for the difference between melee and ranged attacks.
 
@@ -32,7 +32,7 @@ A melee attack does not require a check to hit. The chance to hit with a ranged 
 
 A spell that makes a ranged attack uses the Spellcraft skill in place of Ranged, and the enhancement bonus of the caster's implement in place of a weapon's. See the [[Skills]] page for how combat skills are determined.
 
-For every full 10% the final chance to hit exceeds 100%, the attack's critical threat range is increased by 5%.
+For every full 10% the final chance to hit exceeds 100%, the attack's Critical Chance is increased by 5%.
 
 ### Bonuses and Penalties to Attacks
 
@@ -50,31 +50,36 @@ Some effects allow an attack to be rolled more than once, taking the better or w
 
 ## Critical Hits
 
-An attack becomes a critical hit when the target's last defense roll fails and the result falls within the weapon's critical threat range. If the target does not attempt a defense, the attacker rolls a d100 and compares the result to the same range. An attack that is avoided by a defense is never a critical hit.
+When an attack hits and every defense against it fails, the attacker rolls a d100, usually at the same time as the damage. If the result is equal to or lower than the attack's Critical Chance, the attack is a critical hit. An attack that is avoided by a defense is never a critical hit.
 
-### Critical Multipliers
+### Critical Chance
 
-When an attack is a critical hit, usually this results in additional damage added to the attack. The additional damage from a critical hit is determined by a weapon’s critical multiplier, which indicates the amount of increase from base weapon damage and the weapon’s enhancement bonus (for example: a x3 multiplier on a 1d6 base damage weapon would roll 3d6 for the weapon damage and add the weapon’s enhancement bonus to the damage three times). Unless otherwise specified,  no additional dice, modifiers, abilities, or bonuses are multiplied by this critical (such as a melee weapon’s strength modifier bonus damage). If a weapon or attack does not specify a critical multiplier, the multiplier is x2.
+Each weapon lists its Critical Chance. If a weapon or attack does not list one, its Critical Chance is 10%. The following also increase it:
 
-### Critical Threat Range
+- **Melee attacks**: 5% for every full 10 points the attacker's Melee skill bonus is higher than the target's. This doesn't apply to attacks made with a spell.
+- **Ranged attacks**: 5% for every full 10% the final chance to hit exceeds 100%, including spells that make a ranged attack.
 
-A weapon's critical threat range is specified in its statistical breakdown. If a weapon or attack does not specify a critical threat range, its critical threat range is 20.
+### Critical Damage
 
-| Critical Threat Range | d100 Result |
-| --------------------- | ----------- |
-| 20                    | 96-100      |
-| 19-20                 | 91-100      |
-| 18-20                 | 86-100      |
+A critical hit adds the critical damage listed by the weapon, which is one or more additional sets of the weapon's damage dice. For example, a battleaxe deals 1d8 damage and lists +2d8, which is two sets. If a weapon or attack does not list its critical damage, it adds one set.
 
-Each increase of 1 to a weapon's critical threat range increases the range of results by 5.
+- The weapon's enhancement bonus is added again for each set.
+- No other dice, modifiers, abilities, or bonuses are added again (such as a melee weapon's Strength modifier), unless they say they are multiplied on a critical hit. Those are added again for each set.
+- If the damage dice of the weapon change, such as from its size, the dice of its critical damage change in the same way.
+
+### Critical Chance Above 100%
+
+If the Critical Chance of an attack is higher than 100%, the attack is automatically a critical hit. The attacker then rolls again against the amount above 100%, and on a success adds the critical damage of the attack an additional time. If the amount remaining is still higher than 100%, repeat this process.
 
 Examples:
 
-A +1 weapon with 1d8 base damage and a critical range of 19-20/x2 strikes a creature with a 40% chance to Dodge and no other defenses. If the creature rolls a 72, the attack deals normal damage. If the creature rolls a 94, the attack is a critical hit and deals double weapon damage (2d8+2, plus additional modifiers).
+A +1 longsword (1d8 damage, Critical 20% / +1d8) hits a creature. The attacker's Melee skill bonus is 35 and the target's is 20, which increases the Critical Chance by 5% to 25%. On a roll of 72, the attack deals 1d8+1 damage, plus additional modifiers. On a roll of 14, it is a critical hit and deals 2d8+2 damage, plus the same modifiers.
+
+If the same attack had a Critical Chance of 130%, it would deal 2d8+2 damage, and have a 30% chance to deal 3d8+3 damage instead.
 
 ### Spells and Critical Hits
 
-Any spell or other ability that makes an attack (whether melee or ranged) can critically hit if it also would deal damage on a successful hit. Unless otherwise specified, spells have a 20/x2 critical range and multiply both the spell’s base damage and the enhancement bonus of the implement for the purpose of determining the total damage of a critical hit. Spells that call for a saving throw, affect an area, or simulate maneuvers cannot critically hit.
+Any spell or other ability that makes an attack (whether melee or ranged) can critically hit if it also would deal damage on a successful hit. Unless otherwise specified, spells have a Critical Chance of 10%, and a critical hit adds one additional set of the spell’s base damage and the enhancement bonus of the implement. Spells that call for a saving throw, affect an area, or simulate maneuvers cannot critically hit.
 
 ## Stamina
 
@@ -127,7 +132,6 @@ Blocking is placing a shield between yourself and an attack. A creature must be 
 
 ### Other Modifiers
 
-- Deflection Bonus: Magical deflection effects ward off attacks. A deflection bonus is added to all of a creature's defenses.
 - Dodge Bonuses: Dodge bonuses represent actively avoiding blows, and are added to a creature's chance to Dodge. Unlike most sorts of bonuses, dodge bonuses stack with each other.
 - Size Modifier: You receive a bonus or penalty to your Dodge based on your size. (See the [[Creature Size]] chart under Basic Rules)
 
@@ -135,7 +139,7 @@ Blocking is placing a shield between yourself and an attack. A creature must be 
 
 Some attacks may bypass armor, including shields and natural armor. The attacker need only touch a foe for such attacks to take full effect. The attacker makes a touch attack, which may be a melee or ranged touch attack based on the effect calling for the touch attack.
 
-The only defense a creature may attempt against a touch attack is Dodge. A touch attack ignores the target's Armor Rating, as well as any Damage Reduction granted by its armor or shield.
+The only defense a creature may attempt against a touch attack is Dodge. A touch attack ignores the target's Armor Rating and Deflection.
 
 ## Damage
 
@@ -157,13 +161,23 @@ Damage reduction can reduce the damage of a hit to 0. Whenever damage reduction 
 
 Attacks that deal no damage because of the target’s damage reduction do not disrupt spells. Spells that deal physical damage count as magical for the purposes of overcoming damage reduction.
 
-If a creature has damage reduction from more than one source that would apply to the same damage, only the highest applies. The damage reduction granted by shields and by the enhancement bonus of armor is an exception, and stacks with all other damage reduction.
+If a creature has damage reduction from more than one source that would apply to the same damage, only the highest applies.
+
+### Deflection
+
+Deflection is the protection granted by shields, enhanced armor, and some magical effects. It reduces the physical damage of each hit by the amount listed, after any damage reduction. It doesn't reduce elemental damage, and can reduce the damage of a hit to 0 in the same way as damage reduction.
+
+- Armor grants Deflection equal to its enhancement bonus.
+- Most shields list the Deflection they grant while wielded. Only one shield grants its Deflection at a time.
+- Deflection from different sources adds together, and applies in addition to any damage reduction.
+- Deflection is not damage reduction. An effect that ignores, bypasses, or changes damage reduction only affects Deflection if it says so, and no damage type or material overcomes it.
+- Touch attacks ignore Deflection.
 
 ### Armor Rating
 
-Armor grants an Armor Rating. After subtracting damage reduction, reduce the remaining physical damage of an attack by the Armor Rating for every full 10 points of physical damage the attack dealt before damage reduction. If the attack dealt less than 10, reduce it by the Armor Rating once. An attack cannot be reduced below 1 damage by an Armor Rating.
+Armor grants an Armor Rating. After subtracting damage reduction and Deflection, reduce the remaining physical damage of an attack by the Armor Rating for every full 10 points of physical damage the attack dealt before any reduction. If the attack dealt less than 10, reduce it by the Armor Rating once. An attack cannot be reduced below 1 damage by an Armor Rating.
 
-Example: A creature in full plate (Armor Rating 5) with a heavy shield (DR 2) is hit for 47 damage, which contains four full 10s. DR 2 reduces this to 45, the Armor Rating reduces it by a further 20, and the creature takes 25 damage. A hit for 8 damage would be reduced to 6 by the shield, then by 5 from the Armor Rating, and the creature takes 1 damage.
+Example: A creature in full plate (Armor Rating 5) with a heavy shield (Deflection 2) is hit for 47 damage, which contains four full 10s. Deflection 2 reduces this to 45, the Armor Rating reduces it by a further 20, and the creature takes 25 damage. A hit for 8 damage would be reduced to 6 by the shield, then by 5 from the Armor Rating, and the creature takes 1 damage.
 
 Many creatures are protected by thick fur, hide, or scales, which gives them a natural Armor Rating (see [[Creating Creatures]]). A natural armor bonus increases a creature's natural Armor Rating by half the bonus (rounded down); a creature without a natural Armor Rating is treated as having one of 0. A natural Armor Rating can't be higher than 6.
 
@@ -171,7 +185,7 @@ A creature with an Armor Rating from more than one source, such as natural armor
 
 ### Armor Penetration
 
-Some weapons, such as crossbows, have an Armor Penetration. The Armor Rating of any armor the target wears is treated as that much lower against the attack, to a minimum of 1. Armor with an Armor Rating of 1 or lower is unaffected, as are other sources such as natural armor, shields, and damage reduction.
+Some weapons, such as crossbows, have an Armor Penetration. The Armor Rating of any armor the target wears is treated as that much lower against the attack, to a minimum of 1. Armor with an Armor Rating of 1 or lower is unaffected, as are other sources such as natural armor, Deflection, and damage reduction.
 
 Example: A heavy crossbow (Armor Penetration 2) hits a creature in full plate for 47 damage. The Armor Rating of 5 is treated as 3. This reduces the damage by 12, and the creature takes 35 damage.
 

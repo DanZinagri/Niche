@@ -7,6 +7,6 @@ tags:
   - Feat
   - Goblinoid-Orc
 feat_type: Race
-benefit: Even for an orc you seem impossible to take down. When a creature rolls to confirm a critical hit against you, it must roll twice and take the lowest result.
+benefit: Even for an orc you seem impossible to take down. When a creature rolls its Critical Chance against you, it must roll twice and take the worse result.
 special:
 ---

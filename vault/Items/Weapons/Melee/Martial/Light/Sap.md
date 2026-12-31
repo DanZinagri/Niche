@@ -3,7 +3,7 @@ share: true
 cost: 2gp
 weight: 2lb
 damage: 1d4
-critical: 20/x3
+critical: 10% / +2d4
 type: B
 range_increment:
 category: Light

@@ -4,7 +4,7 @@ share: TRUE
 cost: 5 gp
 weight: ½ lb
 damage: 1d3
-critical: 19-20 / x2
+critical: 20% / +1d3
 type: P
 range: 40/80 ft
 category: 

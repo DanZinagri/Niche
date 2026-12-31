@@ -3,7 +3,7 @@ share: TRUE
 cost: 17 gp
 weight: 11 lb
 damage: 1d6
-critical: 20 / x2
+critical: 10% / +1d6
 type: B
 range_increment:
 category: One-Handed
@@ -12,7 +12,7 @@ tags: ['Weapons', 'Melee', 'One-Handed','Martial-Weapon','Shield']
 special: integrated, blocking, strong
 keywords: Shield, Balanced, Wood or Metal
 block: 20%
-damage_reduction: DR 2 (physical)
+deflection: 2
 strength_rating: 2
 additonal_effects: 
 description: “A heavy shield is one of the larger shields, due to the size and weight it is both strapped to the wielder’s arm and requires them to hold onto, resulting in a heavy shield disallowing that hand from being used to hold other items, but also being the most difficult to disarm. (see the integrated weapon feature).”

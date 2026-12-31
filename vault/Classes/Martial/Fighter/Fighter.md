@@ -75,7 +75,7 @@ In addition the Fighter gains Quick Draw (Martial) as a bonus feat if he did not
 
 Starting at 5th level, a fighter selects one of the following keywords: Blade, Dueling, Hammer, Spear, Axe, Bow, Flail, Throwing, Trigger, Polearm, Monastic, Shield, or Sling.
 
-Whenever he attacks with a weapon with this keyword, he gains a +1 bonus to attacks and damage rolls. Every four levels after 5th these bonuses increase by +1 each. Five times this bonus (maximum +30) also applies to MSB for maneuvers made with the weapon, as well as the fighter’s saves when defending against disarm and sunder attempts made against his weapons with this keyword.
+Whenever he attacks with a weapon with this keyword, he gains a +5 bonus to attacks and a +1 bonus to damage rolls. Every four levels after 5th the bonus to attacks increases by 5, and the bonus to damage rolls increases by 1. The bonus to damage rolls is called his Weapon Training bonus when used by other abilities. Five times his Weapon Training bonus (maximum +30) also applies to MSB for maneuvers made with the weapon, as well as the fighter’s saves when defending against disarm and sunder attempts made against his weapons with this keyword.
 
 At 10th level the fighter may select an additional weapon keyword to apply these bonuses to. Bonuses granted from multiple keywords on the same weapon do not stack.
 ## Signature Feat
