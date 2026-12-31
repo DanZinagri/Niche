@@ -14,18 +14,18 @@ Hit Die:  `= this.HitDie`
 Type: `= this.Type`
 Prerequisites: `= this.Prerequisites`
 
-| Level | Special                                                       |
-| ----- | ------------------------------------------------------------- |
-| 1st   | Improved Armor Focus, Improved Fighter's Flexibility, Stamina |
-| 2nd   | Martial Training, Armor Master Talents                        |
-| 3rd   | Armor Specialization                                          |
-| 4th   | Martial Training                                              |
-| 5th   | Armored Juggernaut                                            |
-| 6th   | Martial Training                                              |
-| 7th   | Greater Armor Redirection                                     |
-| 8th   | Martial Training                                              |
-| 9th   | Greater Armor Sacrifice                                       |
-| 10th  | Martial Training, Armor Mastery                               |
+| Level | Special                                                       | Combat Talents |
+| ----- | ------------------------------------------------------------- | -------------- |
+| 1st   | Improved Armor Focus, Improved Fighter's Flexibility, Stamina | 0              |
+| 2nd   | Martial Training, Armor Master Talents                        | 1              |
+| 3rd   | Armor Specialization                                          | 1              |
+| 4th   | Martial Training                                              | 2              |
+| 5th   | Armored Juggernaut                                            | 2              |
+| 6th   | Martial Training                                              | 3              |
+| 7th   | Greater Armor Redirection                                     | 3              |
+| 8th   | Martial Training                                              | 4              |
+| 9th   | Greater Armor Sacrifice                                       | 4              |
+| 10th  | Martial Training, Armor Mastery                               | 5              |
 # Class Features
 
 The following are class features of the Weapon Master. 
@@ -35,6 +35,9 @@ Weapon Master gain no additional proficiencies with any weapon or armor.
 ## Stamina
 
 At 1st level, a Armor Master gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+## Combat Talents
+
+An armor master gains a combat talent at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the armor master qualifies for. The table lists the total gained from armor master levels.
 ## Improved Armor Focus
 
 At 1st level, the Armor Master increases the bonuses from his Armor Focus class feature. In addition he may add his Armor Master levels to his Fighter levels for the purposes of determining the bonuses from his Armor Focus class feature.

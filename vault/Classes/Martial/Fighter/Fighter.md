@@ -13,18 +13,18 @@ title: Fighter
 Hit Die: `= this.HitDie`
 Type: `= this.Type`
 
-| Level | Special                                                  |
-| ----- | -------------------------------------------------------- |
-| 1st   | Martial Training, Stamina                                |
-| 2nd   | Fighter Talents, Martial Training, Fighter's Flexibility |
-| 3rd   | Armor Focus                                              |
-| 4th   | Armed Expertise, Martial Training                        |
-| 5th   | Weapon Training                                          |
-| 6th   | Martial Training                                         |
-| 7th   | Signature Feat                                           |
-| 8th   | Martial Training, Fighter's Flexibility(2)               |
-| 9th   | -                                                        |
-| 10th  | Greater Stamina, Martial Training                        |
+| Level | Special                                                  | Combat Talents |
+| ----- | -------------------------------------------------------- | -------------- |
+| 1st   | Martial Training, Stamina                                | 1              |
+| 2nd   | Fighter Talents, Martial Training, Fighter's Flexibility | 2              |
+| 3rd   | Armor Focus                                              | 2              |
+| 4th   | Armed Expertise, Martial Training                        | 3              |
+| 5th   | Weapon Training                                          | 3              |
+| 6th   | Martial Training                                         | 4              |
+| 7th   | Signature Feat                                           | 4              |
+| 8th   | Martial Training, Fighter's Flexibility(2)               | 5              |
+| 9th   | -                                                        | 5              |
+| 10th  | Greater Stamina, Martial Training                        | 6              |
 
 # Class Features
 
@@ -35,6 +35,9 @@ A fighter is proficient with all simple weapons and armor. If this is the charac
 ## Stamina
 
 At 1st level, a fighter gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus his levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+## Combat Talents
+
+A fighter gains a combat talent at 1st level and at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the fighter qualifies for. The table lists the total gained from fighter levels. The combat talent at 1st level is only gained if this is the character’s first level in a martial or hybrid class.
 ## Martial Training
 
 At 1st, 2nd, and at every even level thereafter, a fighter gains a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as Combat Feats or Martial feats. The fighter may instead gain a combat talent in place of any of these bonus feats, used to learn a [[Combat Abilities/Combat Abilities|combat ability]] or one of its talents.

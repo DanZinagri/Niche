@@ -14,18 +14,18 @@ Hit Die:  `= this.HitDie`
 Type: `= this.Type`
 Prerequisites: `= this.Prerequisites`
 
-| Level | Special                               |
-| ----- | ------------------------------------- |
-| 1st   | Stamina, Trained Savagery, Steel Rage |
-| 2nd   | Steel Savage Talents, Steel Pressure  |
-| 3rd   | Steel Body, Aggression                |
-| 4th   | Steel Fury                            |
-| 5th   | Steel Dodge                           |
-| 6th   | Improved Armor Focus, Aggression      |
-| 7th   | -                                     |
-| 8th   | Steel Mind                            |
-| 9th   | Cold Steel Vengeance, Aggression      |
-| 10th  | Adamantine Rage                       |
+| Level | Special                               | Combat Talents |
+| ----- | ------------------------------------- | -------------- |
+| 1st   | Stamina, Trained Savagery, Steel Rage | 0              |
+| 2nd   | Steel Savage Talents, Steel Pressure  | 1              |
+| 3rd   | Steel Body, Aggression                | 1              |
+| 4th   | Steel Fury                            | 2              |
+| 5th   | Steel Dodge                           | 2              |
+| 6th   | Improved Armor Focus, Aggression      | 3              |
+| 7th   | -                                     | 3              |
+| 8th   | Steel Mind                            | 4              |
+| 9th   | Cold Steel Vengeance, Aggression      | 4              |
+| 10th  | Adamantine Rage                       | 5              |
 
 # Class Features
 
@@ -36,6 +36,9 @@ Steel Savages gain no additional proficiencies with any weapon or armor.
 ## Stamina
 
 At 1st level, a Steel Savage gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Constitution modifier plus his levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+## Combat Talents
+
+A steel savage gains a combat talent at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the steel savage qualifies for. The table lists the total gained from steel savage levels.
 ## Trained Savagery
 
 At 1st level, a Steel Savage may treat his levels in fighter and barbarian as 1 higher for the purposes of determining the power of any barbarian or fighter class features he possesses dependent on class level. At 3rd, 5th, 7th, 9th, and 10th this bonus improves by an additional 1

@@ -14,18 +14,18 @@ Hit Die:  `= this.HitDie`
 Type: `= this.Type`
 Prerequisites: `= this.Prerequisites`
 
-| Level | Special                                                           |
-| ----- | ----------------------------------------------------------------- |
-| 1st   | Improved Weapon Training, Improved Fighter's Flexibility, Stamina |
-| 2nd   | Martial Training, Weapon Master Talents                           |
-| 3rd   | Master's Initiative                                               |
-| 4th   | Martial Training                                                  |
-| 5th   | Weapon Versatility                                                |
-| 6th   | Martial Training                                                  |
-| 7th   | Master's Improvisation                                            |
-| 8th   | Martial Training                                                  |
-| 9th   | Damage Type Mastery                                               |
-| 10th  | Martial Training, Weapon Mastery                                  |
+| Level | Special                                                           | Combat Talents |
+| ----- | ----------------------------------------------------------------- | -------------- |
+| 1st   | Improved Weapon Training, Improved Fighter's Flexibility, Stamina | 0              |
+| 2nd   | Martial Training, Weapon Master Talents                           | 1              |
+| 3rd   | Master's Initiative                                               | 1              |
+| 4th   | Martial Training                                                  | 2              |
+| 5th   | Weapon Versatility                                                | 2              |
+| 6th   | Martial Training                                                  | 3              |
+| 7th   | Master's Improvisation                                            | 3              |
+| 8th   | Martial Training                                                  | 4              |
+| 9th   | Damage Type Mastery                                               | 4              |
+| 10th  | Martial Training, Weapon Mastery                                  | 5              |
 # Class Features
 
 The following are class features of the Weapon Master. 
@@ -35,6 +35,9 @@ Weapon Master gain no additional proficiencies with any weapon or armor.
 ## Stamina
 
 At 1st level, a Weapon Master gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+## Combat Talents
+
+A weapon master gains a combat talent at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the weapon master qualifies for. The table lists the total gained from weapon master levels.
 ## Improved Weapon Training
 
 At 1st level, the Weapon Master may add his Weapon Master levels to his Fighter levels for the purposes of determining the bonuses from his Weapon Training class feature. In addition, the bonus to damage from Weapon Training may now be multiplied on a critical hit.

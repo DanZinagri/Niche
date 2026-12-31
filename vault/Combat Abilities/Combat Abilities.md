@@ -13,7 +13,7 @@ Each combat ability lists its cost, whether it uses one of the character's attac
 - A combat ability that uses an attack cannot be used if that attack has already been used this turn. See [[Rules/Combat Rules/Actions In Combat#Attacks Each Turn|Attacks Each Turn]].
 - A combat ability is not a Focused Attack for the purpose of effects that modify the Focused Attack action, unless it specifies otherwise.
 - A character with a mystic pool and no stamina may spend a point from their mystic pool in place of each stamina a combat ability or its talents would cost.
-- A creature with neither may use a combat ability that costs stamina once per short rest, without paying the stamina.
+- A creature with neither may use a combat ability that costs stamina once per fight, without paying the stamina.
 
 ## Talents
 

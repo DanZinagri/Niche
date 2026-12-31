@@ -11,28 +11,28 @@ title: Blade Binder
 Hit Die: `= this.HitDie`
 Type: `= this.Type`
 
-| Level | Special                                                     |
-| ----- | ----------------------------------------------------------- |
-| 1st   | Stamina, Summon Equipment                                   |
-| 2nd   | Binder Talent, Bind Enhancement                             |
-| 3rd   | Binder Specialization, Equipment Improvement, Ki Pool       |
-| 4th   | Binder Talent                                               |
-| 5th   | Stable Binding                                              |
-| 6th   | Binder Talent                                               |
-| 7th   | Equipment Improvement, Binder Specialization                |
-| 8th   | Binder Talent                                               |
-| 9th   | Binder’s Resilience(+3)                                     |
-| 10th  | Binder Talent                                               |
-| 11th  | Equipment Improvement, Binder Specialization                |
-| 12th  | Binder Talent                                               |
-| 13th  | Binder’s Mark, Binder’s Resilience(+4)                      |
-| 14th  | Binder Talent                                               |
-| 15th  | Equipment Improvement, Master Binder, Binder Specialization |
-| 16th  | Binder Talent                                               |
-| 17th  | Binder’s Resilience(+5)                                     |
-| 18th  | Binder Talent                                               |
-| 19th  | Equipment Improvement, Binder Specialization                |
-| 20th  | Binder Talent, Reality Sphere, Binder’s Resilience(+5)      |
+| Level | Special                                                     | Combat Talents |
+| ----- | ----------------------------------------------------------- | -------------- |
+| 1st   | Stamina, Summon Equipment                                   | 1              |
+| 2nd   | Binder Talent, Bind Enhancement                             | 2              |
+| 3rd   | Binder Specialization, Equipment Improvement, Ki Pool       | 2              |
+| 4th   | Binder Talent                                               | 3              |
+| 5th   | Stable Binding                                              | 3              |
+| 6th   | Binder Talent                                               | 4              |
+| 7th   | Equipment Improvement, Binder Specialization                | 4              |
+| 8th   | Binder Talent                                               | 5              |
+| 9th   | Binder’s Resilience(+3)                                     | 5              |
+| 10th  | Binder Talent                                               | 6              |
+| 11th  | Equipment Improvement, Binder Specialization                | 6              |
+| 12th  | Binder Talent                                               | 7              |
+| 13th  | Binder’s Mark, Binder’s Resilience(+4)                      | 7              |
+| 14th  | Binder Talent                                               | 8              |
+| 15th  | Equipment Improvement, Master Binder, Binder Specialization | 8              |
+| 16th  | Binder Talent                                               | 9              |
+| 17th  | Binder’s Resilience(+5)                                     | 9              |
+| 18th  | Binder Talent                                               | 10             |
+| 19th  | Equipment Improvement, Binder Specialization                | 10             |
+| 20th  | Binder Talent, Reality Sphere, Binder’s Resilience(+5)      | 11             |
 
 # Class Features
 
@@ -45,6 +45,10 @@ A blade binder is proficient with all simple weapons and armor. If this is the c
 ## Stamina (Ex)
 
 At 1st level, a blade binder gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a>points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus his levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+
+## Combat Talents
+
+A blade binder gains a combat talent at 1st level and at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the blade binder qualifies for. The table lists the total gained from blade binder levels. The combat talent at 1st level is only gained if this is the character’s first level in a martial or hybrid class.
 
 ## Summon Equipment (Su)
 

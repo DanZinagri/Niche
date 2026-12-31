@@ -13,18 +13,18 @@ title: Rogue
 Hit Die: `= this.HitDie`
 Type: `= this.Type`
 
-| Level | Special                                                                   |
-| ----- | ------------------------------------------------------------------------- |
-| 1st   | Rogue’s Footing, Stamina, Rogue’s Insight(+1), Rogue’s Niche              |
-| 2nd   | Nose for Danger +1                                                        |
-| 3rd   | Evasion, Sneak Attack(1d6)                                                |
-| 4th   | Skillful(1), Rogue’s Insight(+2)                                          |
-| 5th   | Improved Niche(1), Sneak Attack(2d6)                                      |
-| 6th   | Skill Mastery, Nose for Danger +2                                         |
-| 7th   | Light Steps, Improved Niche(2), Rogue’s Insight(+3)                       |
-| 8th   | Skillful(2), Stalker                                                      |
-| 9th   | Mobile Combatant                                                          |
-| 10th  | Perfect Dodge, Sneak Attack(3d6), Nose for Danger +3, Rogue’s Insight(+4) |
+| Level | Special                                                                   | Combat Talents |
+| ----- | ------------------------------------------------------------------------- | -------------- |
+| 1st   | Stamina, Rogue’s Insight(+1), Rogue’s Niche                               | 1              |
+| 2nd   | Nose for Danger +1                                                        | 2              |
+| 3rd   | Evasion, Sneak Attack(1d6)                                                | 2              |
+| 4th   | Skillful(1), Rogue’s Insight(+2)                                          | 3              |
+| 5th   | Improved Niche(1), Sneak Attack(2d6)                                      | 3              |
+| 6th   | Skill Mastery, Nose for Danger +2                                         | 4              |
+| 7th   | Light Steps, Improved Niche(2), Rogue’s Insight(+3)                       | 4              |
+| 8th   | Skillful(2), Stalker                                                      | 5              |
+| 9th   | Mobile Combatant                                                          | 5              |
+| 10th  | Perfect Dodge, Sneak Attack(3d6), Nose for Danger +3, Rogue’s Insight(+4) | 6              |
 
 # Class Features
 
@@ -37,6 +37,10 @@ A rogue is proficient with all simple weapons and armor. If this is the characte
 ## Stamina (Ex)
 
 At 1st level, a rogue gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allows her to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus her levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+
+## Combat Talents
+
+A rogue gains a combat talent at 1st level and at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the rogue qualifies for. The table lists the total gained from rogue levels. The combat talent at 1st level is only gained if this is the character’s first level in a martial or hybrid class.
 
 ## Rogue’s Niche (Ex)
 

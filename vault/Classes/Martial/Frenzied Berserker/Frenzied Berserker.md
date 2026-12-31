@@ -14,18 +14,18 @@ Hit Die:  `= this.HitDie`
 Type: `= this.Type`
 Prerequisites: `= this.Prerequisites`
 
-| Level | Special                                  |
-| ----- | ---------------------------------------- |
-| 1st   | Berserker, Berserker's Vitality, Stamina |
-| 2nd   | Frenzied Berserker Talents, Haunted      |
-| 3rd   | Overwhelming Might, Aggression           |
-| 4th   | Frenzied Vigor                           |
-| 5th   | Frenzy                                   |
-| 6th   | Frenzied Speed, Aggression               |
-| 7th   | Vengeful Spirits                         |
-| 8th   | Frightful Charge                         |
-| 9th   | Sated Bloodlust, Aggression              |
-| 10th  | Storm of Souls                           |
+| Level | Special                                  | Combat Talents |
+| ----- | ---------------------------------------- | -------------- |
+| 1st   | Berserker, Berserker's Vitality, Stamina | 0              |
+| 2nd   | Frenzied Berserker Talents, Haunted      | 1              |
+| 3rd   | Overwhelming Might, Aggression           | 1              |
+| 4th   | Frenzied Vigor                           | 2              |
+| 5th   | Frenzy                                   | 2              |
+| 6th   | Frenzied Speed, Aggression               | 3              |
+| 7th   | Vengeful Spirits                         | 3              |
+| 8th   | Frightful Charge                         | 4              |
+| 9th   | Sated Bloodlust, Aggression              | 4              |
+| 10th  | Storm of Souls                           | 5              |
 
 # Class Features
 
@@ -36,6 +36,9 @@ Frenzied Berserker gain no additional proficiencies with any weapon or armor.
 ## Stamina
 
 At 1st level, a Frenzied Berserker gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+## Combat Talents
+
+A frenzied berserker gains a combat talent at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the frenzied berserker qualifies for. The table lists the total gained from frenzied berserker levels.
 ## Berserker
 
 At 1st level, The Frenzied Berserker learns to throw caution to the wind, choosing to explore the depths of your rage. While raging, before making an attack you may choose to take a -5 penalty on all attacks until the start of your next turn to gain a +3 bonus on all weapon damage rolls for the same duration. This bonus to damage is increased by half (+50%) if you are making an attack with a weapon that adds 1.5 times your Strength modifier or more on damage rolls (such as using a melee weapon in two hands). At 8 ranks in Melee, and every 8 ranks thereafter, you may increase the attack penalty by an additional -5 to increase the damage bonus by an additional +3.

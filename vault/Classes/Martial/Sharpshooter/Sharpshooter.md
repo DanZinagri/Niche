@@ -14,18 +14,18 @@ Hit Die:  `= this.HitDie`
 Type: `= this.Type`
 Prerequisites: `= this.Prerequisites`
 
-| Level | Special                                      |
-| ----- | -------------------------------------------- |
-| 1st   | Sharpshooter's Aim, Trained Spotter, Stamina |
-| 2nd   | Sharpshooter Talents                         |
-| 3rd   | Rain of Arrows                               |
-| 4th   | Sniper                                       |
-| 5th   | Homing Arrow                                 |
-| 6th   | Marksman's Accuracy                          |
-| 7th   | Sniper Shot                                  |
-| 8th   | Sharpshooter's Eye                           |
-| 9th   | Twofold Flurry                               |
-| 10th  | Impossible Shot                              |
+| Level | Special                                      | Combat Talents |
+| ----- | -------------------------------------------- | -------------- |
+| 1st   | Sharpshooter's Aim, Trained Spotter, Stamina | 0              |
+| 2nd   | Sharpshooter Talents                         | 1              |
+| 3rd   | Rain of Arrows                               | 1              |
+| 4th   | Sniper                                       | 2              |
+| 5th   | Homing Arrow                                 | 2              |
+| 6th   | Marksman's Accuracy                          | 3              |
+| 7th   | Sniper Shot                                  | 3              |
+| 8th   | Sharpshooter's Eye                           | 4              |
+| 9th   | Twofold Flurry                               | 4              |
+| 10th  | Impossible Shot                              | 5              |
 
 # Class Features
 
@@ -36,6 +36,10 @@ Sharpshooter gain no additional proficiencies with any weapon or armor.
 ## Stamina
 
 At 1st level, a Sharpshooter gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+
+## Combat Talents
+
+A sharpshooter gains a combat talent at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the sharpshooter qualifies for. The table lists the total gained from sharpshooter levels.
 
 ## Sharpshooter's Aim
 

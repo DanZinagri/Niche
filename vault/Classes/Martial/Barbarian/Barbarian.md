@@ -12,18 +12,18 @@ title: Barbarian
 Hit Die:  `= this.HitDie`
 Type: `= this.Type`
 
-| Level | Special                                                |
-| ----- | ------------------------------------------------------ |
-| 1st   | Powerful Strikes, Rage(+1), Stamina, Barbaric Vitality |
-| 2nd   | Battle Scars                                           |
-| 3rd   | Aggression, Fury                                       |
-| 4th   | Barbaric Bond                                          |
-| 5th   | Rage(+2)                                               |
-| 6th   | Sixth Sense, Aggression                                |
-| 7th   | Vigor (1)                                              |
-| 8th   | Roused Anger                                           |
-| 9th   | Focused Rage, Aggression                               |
-| 10th  | Unstoppable, Rage(+3), Aggression                      |
+| Level | Special                                                | Combat Talents |
+| ----- | ------------------------------------------------------ | -------------- |
+| 1st   | Rage(+1), Stamina, Barbaric Vitality                   | 1              |
+| 2nd   | Battle Scars                                           | 2              |
+| 3rd   | Aggression, Fury                                       | 2              |
+| 4th   | Barbaric Bond                                          | 3              |
+| 5th   | Rage(+2)                                               | 3              |
+| 6th   | Sixth Sense, Aggression                                | 4              |
+| 7th   | Vigor (1)                                              | 4              |
+| 8th   | Roused Anger                                           | 5              |
+| 9th   | Focused Rage, Aggression                               | 5              |
+| 10th  | Unstoppable, Rage(+3), Aggression                      | 6              |
 
 # Class Features
 
@@ -36,6 +36,9 @@ A barbarian is proficient with all simple weapons and armor. If this is the char
 ## Stamina
 
 At 1st level, a barbarian gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+## Combat Talents
+
+A barbarian gains a combat talent at 1st level and at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the barbarian qualifies for. The table lists the total gained from barbarian levels. The combat talent at 1st level is only gained if this is the character’s first level in a martial or hybrid class.
 ## Rage
 
 A barbarian can call upon inner reserves of strength and ferocity, granting him additional combat prowess. Starting at 1st level, a barbarian can spend 1 point of stamina to rage for 1 minute. A barbarian can enter rage as a free action.

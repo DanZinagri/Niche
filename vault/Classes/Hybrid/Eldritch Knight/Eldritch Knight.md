@@ -14,18 +14,18 @@ Hit Die:  `= this.HitDie`
 Type: `= this.Type`
 Prerequisites: `= this.Prerequisites`
 
-| Level | Special                                                                         | Talents      | Base Casting Bonus |
-| ----- | ------------------------------------------------------------------------------- | ------------ | ------------------ |
-| 1st   | Casting, Caster's Concentration, Mystic Pool, Implements, Eldritch Combat Style | 1            | 0                  |
-| 2nd   | Eldritch Knight Talents                                                         | 1            | +1                 |
-| 3rd   | Eldritch Jaunt, Eldritch Prowess                                                | 2(+1 Spell)  | +2                 |
-| 4th   | Mystic Conversion                                                               | 2(+1 Spell)  | +3                 |
-| 5th   | Eldritch Parry                                                                  | 3(+1 Spell)  | +3                 |
-| 6th   | Invigorating Magic                                                              | 3(+2 Spells) | +4                 |
-| 7th   | Eldritch Strike                                                                 | 4(+2 Spells) | +5                 |
-| 8th   | Spell Shroud                                                                    | 4(+2 Spells) | +6                 |
-| 9th   | Mighty Magic                                                                    | 5(+3 Spells) | +6                 |
-| 10th  | Eldrtich Might                                                                  | 5(+3 Spells) | +7                 |
+| Level | Special                                                                         | Talents      | Combat Talents | Base Casting Bonus |
+| ----- | ------------------------------------------------------------------------------- | ------------ | -------------- | ------------------ |
+| 1st   | Casting, Caster's Concentration, Mystic Pool, Implements, Eldritch Combat Style | 1            | 0              | 0                  |
+| 2nd   | Eldritch Knight Talents                                                         | 1            | 0              | +1                 |
+| 3rd   | Eldritch Jaunt, Eldritch Prowess                                                | 2(+1 Spell)  | 0              | +2                 |
+| 4th   | Mystic Conversion                                                               | 2(+1 Spell)  | 0              | +3                 |
+| 5th   | Eldritch Parry                                                                  | 3(+1 Spell)  | 1              | +3                 |
+| 6th   | Invigorating Magic                                                              | 3(+2 Spells) | 1              | +4                 |
+| 7th   | Eldritch Strike                                                                 | 4(+2 Spells) | 1              | +5                 |
+| 8th   | Spell Shroud                                                                    | 4(+2 Spells) | 1              | +6                 |
+| 9th   | Mighty Magic                                                                    | 5(+3 Spells) | 2              | +6                 |
+| 10th  | Eldrtich Might                                                                  | 5(+3 Spells) | 2              | +7                 |
 # Class Features
 
 The following are class features of the Eldritch Knight. 
@@ -48,6 +48,9 @@ An eldritch knight learns to push their natural energies to create both the magi
 At 3rd level and every 3 levels thereafter the mystic pool’s size increases by an additional 1. If she obtains a mystic pool from another class or source she may combine the pools and their levels to determine the total capacity of the mystic pool.
 
 Classes with a mystic pool count as both Martial and Casting classes for the purposes of determining MPB and SPB.
+## Combat Talents
+
+An eldritch knight gains a combat talent at 5th level and every 4 levels thereafter, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the eldritch knight qualifies for. The table lists the total gained from eldritch knight levels.
 ## Magic Talents
 
 An eldritch knight gains 1 magic talent every odd level, each magic talent may be used to learn a new talent or new spell the eldritch knight qualifies for. In addition, she gains a bonus spell (but not talent) for every 3 levels she gains from this class.

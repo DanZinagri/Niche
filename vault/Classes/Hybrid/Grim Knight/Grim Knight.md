@@ -14,28 +14,28 @@ title: Grim Knight
 Hit Die: `= this.HitDie`
 Type: `= this.Type`
 
-| Level | Special                                          | Talents       | Base Casting Bonus |
-| ----- | ------------------------------------------------ | ------------- | ------------------ |
-| 1st   | Casting, Mystic Pool, Implements, Death Affinity | 0             | +0(+1)             |
-| 2nd   | Dark Gift, Grim Touch                            | 1             | +1                 |
-| 3rd   | Grim Tactics, Ki Pool                            | 1             | +1                 |
-| 4th   | Dark Gift                                        | 2             | +2                 |
-| 5th   | Grim Reaper’s Swing(+1)                          | 2             | +2                 |
-| 6th   | Dark Gift                                        | 3(+1 spell)   | +3                 |
-| 7th   | Misfortune Aura                                  | 3(+1 spell)   | +3                 |
-| 8th   | Dark Gift                                        | 4(+1 spell)   | +4                 |
-| 9th   | Grim Reaper’s Swing(+2)                          | 4(+1 spell)   | +4                 |
-| 10th  | Dark Gift                                        | 5(+1 spell)   | +5                 |
-| 11th  | Unlife Transformation                            | 5(+1 spell)   | +5                 |
-| 12th  | Dark Gift                                        | 6(+2 spells)  | +6                 |
-| 13th  | Dark Form, Grim Reaper’s Swing(+4)               | 6(+2 spells)  | +6                 |
-| 14th  | Dark Gift                                        | 7(+2 spells)  | +7                 |
-| 15th  | Greater Misfortune Aura                          | 7(+2 spells)  | +7                 |
-| 16th  | Dark Gift                                        | 8(+2 spells)  | +8                 |
-| 17th  | Unholy Might, Grim Reaper’s Swing(+5)            | 8(+2 spells)  | +8                 |
-| 18th  | Dark Gift                                        | 9(+3 spells)  | +9                 |
-| 19th  | Greater Death Affinity                           | 9(+3 spells)  | +9                 |
-| 20th  | Master of Death, Dark Gift                       | 10(+3 spells) | +10                |
+| Level | Special                                          | Talents       | Combat Talents | Base Casting Bonus |
+| ----- | ------------------------------------------------ | ------------- | -------------- | ------------------ |
+| 1st   | Casting, Mystic Pool, Implements, Death Affinity | 0             | 1              | +0(+1)             |
+| 2nd   | Dark Gift, Grim Touch                            | 1             | 1              | +1                 |
+| 3rd   | Grim Tactics, Ki Pool                            | 1             | 1              | +1                 |
+| 4th   | Dark Gift                                        | 2             | 1              | +2                 |
+| 5th   | Grim Reaper’s Swing(+1)                          | 2             | 2              | +2                 |
+| 6th   | Dark Gift                                        | 3(+1 spell)   | 2              | +3                 |
+| 7th   | Misfortune Aura                                  | 3(+1 spell)   | 2              | +3                 |
+| 8th   | Dark Gift                                        | 4(+1 spell)   | 2              | +4                 |
+| 9th   | Grim Reaper’s Swing(+2)                          | 4(+1 spell)   | 3              | +4                 |
+| 10th  | Dark Gift                                        | 5(+1 spell)   | 3              | +5                 |
+| 11th  | Unlife Transformation                            | 5(+1 spell)   | 3              | +5                 |
+| 12th  | Dark Gift                                        | 6(+2 spells)  | 3              | +6                 |
+| 13th  | Dark Form, Grim Reaper’s Swing(+4)               | 6(+2 spells)  | 4              | +6                 |
+| 14th  | Dark Gift                                        | 7(+2 spells)  | 4              | +7                 |
+| 15th  | Greater Misfortune Aura                          | 7(+2 spells)  | 4              | +7                 |
+| 16th  | Dark Gift                                        | 8(+2 spells)  | 4              | +8                 |
+| 17th  | Unholy Might, Grim Reaper’s Swing(+5)            | 8(+2 spells)  | 5              | +8                 |
+| 18th  | Dark Gift                                        | 9(+3 spells)  | 5              | +9                 |
+| 19th  | Greater Death Affinity                           | 9(+3 spells)  | 5              | +9                 |
+| 20th  | Master of Death, Dark Gift                       | 10(+3 spells) | 5              | +10                |
 
 # Class Features
 
@@ -58,6 +58,9 @@ A grim knight learns to push their natural energies to create both the magical a
 At 3rd level and every 3 levels thereafter the mystic pool’s size increases by an additional 1. If he obtains a mystic pool from another class or source he may combine the pools and their levels to determine the total capacity of the mystic pool. If this is the character’s first level in a class their mystic pool’s capacity increases by an additional 2.
 
 Classes with a mystic pool count as both Martial and Casting classes for the purposes of determining MPB and SPB, and if this is their first level in a martial or magic class.
+## Combat Talents
+
+A grim knight gains a combat talent at 1st level, and at 5th level and every 4 levels thereafter, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the grim knight qualifies for. The table lists the total gained from grim knight levels. The combat talent at 1st level is only gained if this is the character’s first level in a martial or hybrid class.
 ## Implements
 
 A grim knight may choose a grimoire, sickle, or scythe as an implement.

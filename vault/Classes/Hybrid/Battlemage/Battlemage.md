@@ -14,28 +14,28 @@ title: Battlemage
 Hit Die: `= this.HitDie`
 Type: `= this.Type`
 
-| Level | Special                                             | Talents | Base Casting Bonus |
-| ----- | --------------------------------------------------- | ------- | ------------------ |
-| 1st   | Casting, Mystic Pool, Implements, Elemental Stance  | 0       | +0(+1)             |
-| 2nd   | Hybrid Training, Elemental Stance(2)                | 1       | +1                 |
-| 3rd   | Elemental Blending, Stance Spell                    | 1       | +1                 |
-| 4th   | Battlemage Specialization(I), Stance Spell          | 2       | +2                 |
-| 5th   | Practiced Spellcasting I (+1)                       | 2       | +2                 |
-| 6th   | Hybrid Training                                     | 3       | +3                 |
-| 7th   | Battlemage’s Flexibility, Elemental Stance(3)       | 3       | +3                 |
-| 8th   | Stance Spell                                        | 4       | +4                 |
-| 9th   | Practiced Spellcasting II (+2)                      | 4       | +4                 |
-| 10th  | Hybrid Training                                     | 5       | +5                 |
-| 11th  | Battlemage Specialization(II)                       | 5       | +5                 |
-| 12th  | Stance Spell, Elemental Stance(4)                   | 6       | +6                 |
-| 13th  | Stance Blending, Practiced Spellcasting III (+3)    | 6       | +6                 |
-| 14th  | Hybrid Training                                     | 7       | +7                 |
-| 15th  | Perfected Spellcasting                              | 7       | +7                 |
-| 16th  | Stance Spell, Greater Pool                          | 8       | +8                 |
-| 17th  | Elemental Stance(5), Practiced Spellcasting IV (+4) | 8       | +8                 |
-| 18th  | Hybrid Training                                     | 9       | +9                 |
-| 19th  | Favored Stance                                      | 9       | +9                 |
-| 20th  | Warmage, Stance Spell                               | 10      | +10                |
+| Level | Special                                             | Talents | Combat Talents | Base Casting Bonus |
+| ----- | --------------------------------------------------- | ------- | -------------- | ------------------ |
+| 1st   | Casting, Mystic Pool, Implements, Elemental Stance  | 0       | 1              | +0(+1)             |
+| 2nd   | Hybrid Training, Elemental Stance(2)                | 1       | 1              | +1                 |
+| 3rd   | Elemental Blending, Stance Spell                    | 1       | 1              | +1                 |
+| 4th   | Battlemage Specialization(I), Stance Spell          | 2       | 1              | +2                 |
+| 5th   | Practiced Spellcasting I (+1)                       | 2       | 2              | +2                 |
+| 6th   | Hybrid Training                                     | 3       | 2              | +3                 |
+| 7th   | Battlemage’s Flexibility, Elemental Stance(3)       | 3       | 2              | +3                 |
+| 8th   | Stance Spell                                        | 4       | 2              | +4                 |
+| 9th   | Practiced Spellcasting II (+2)                      | 4       | 3              | +4                 |
+| 10th  | Hybrid Training                                     | 5       | 3              | +5                 |
+| 11th  | Battlemage Specialization(II)                       | 5       | 3              | +5                 |
+| 12th  | Stance Spell, Elemental Stance(4)                   | 6       | 3              | +6                 |
+| 13th  | Stance Blending, Practiced Spellcasting III (+3)    | 6       | 4              | +6                 |
+| 14th  | Hybrid Training                                     | 7       | 4              | +7                 |
+| 15th  | Perfected Spellcasting                              | 7       | 4              | +7                 |
+| 16th  | Stance Spell, Greater Pool                          | 8       | 4              | +8                 |
+| 17th  | Elemental Stance(5), Practiced Spellcasting IV (+4) | 8       | 5              | +8                 |
+| 18th  | Hybrid Training                                     | 9       | 5              | +9                 |
+| 19th  | Favored Stance                                      | 9       | 5              | +9                 |
+| 20th  | Warmage, Stance Spell                               | 10      | 5              | +10                |
 
 # Class Features
 
@@ -57,6 +57,9 @@ A battlemage learns to push their natural energies to create both the magical an
 At 3rd level and every 3 levels thereafter the mystic pool’s size increases by an additional 1. If he obtains a mystic pool from another class or source he may combine the pools and their levels to determine the total capacity of the mystic pool. If this is the character’s first level in a class their mystic pool’s capacity increases by an additional 2.
 
 Classes with a mystic pool count as both Martial and Casting classes for the purposes of determining MPB and SPB, and if this is their first level in a martial or magic class.
+## Combat Talents
+
+A battlemage gains a combat talent at 1st level, and at 5th level and every 4 levels thereafter, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the battlemage qualifies for. The table lists the total gained from battlemage levels. The combat talent at 1st level is only gained if this is the character’s first level in a martial or hybrid class.
 ## Implements
 
 A battlemage may choose a staff, amulet, or spellbook as his implement. In addition, the battlemage may create a magical bond with a masterwork quality weapon as an implement in a ritual that takes 1 hour and consumes exotic spell reagents costing 100 gp per SPB. The battlemage may have only one bonded weapon at a time, and only the most recently bonded weapon functions as the battlemage’ implement.

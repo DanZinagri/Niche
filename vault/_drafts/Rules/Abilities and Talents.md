@@ -148,7 +148,7 @@ The feat also doubles what each additional AP adds at 20 ranks. I left that out 
 Everything after Charging Vital Strike is new and mine. AP spent on a talent doesn't add weapon dice, so each one is a choice between more damage and another effect.
 
 - Charging Vital Strike is rewritten because the Charge action no longer exists.
-- Creatures with Vital Strike and no stamina need a limit of their own, such as once per short rest. **(mine)**
+- Creatures with no stamina can use Vital Strike once per fight. **(decided 2026-12-30)**
 - The fighter talent Overhead Chop stays a class talent, without its Power Stance requirement. The ranger's Deadeye Shot and the Weapon Master's Rending Strike work as they do now.
 
 ## General Talents

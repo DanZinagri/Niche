@@ -11,18 +11,18 @@ title: Ranger
 Hit Die: `= this.HitDie`
 Type: `= this.Type`
 
-| Level | Special                                                                |
-| ----- | ---------------------------------------------------------------------- |
-| 1st   | Stamina, Aim, Animal Companion, Tracker’s Training                     |
-| 2nd   | Ranger Talents, Animal Focus                                           |
-| 3rd   | Ranger's Mark                                                          |
-| 4th   | Animal Focus                                                           |
-| 5th   | Hunter’s Command                                                       |
-| 6th   | Animal Focus                                                           |
-| 7th   | Hunter's Mark                                                          |
-| 8th   | Animal Focus                                                           |
-| 9th   | Hawkeye                                                                |
-| 10th  | Deadeye Shot, Animal Focus                                             |
+| Level | Special                                                                | Combat Talents |
+| ----- | ---------------------------------------------------------------------- | -------------- |
+| 1st   | Stamina, Aim, Animal Companion, Tracker’s Training                     | 1              |
+| 2nd   | Ranger Talents, Animal Focus                                           | 2              |
+| 3rd   | Ranger's Mark                                                          | 2              |
+| 4th   | Animal Focus                                                           | 3              |
+| 5th   | Hunter’s Command                                                       | 3              |
+| 6th   | Animal Focus                                                           | 4              |
+| 7th   | Hunter's Mark                                                          | 4              |
+| 8th   | Animal Focus                                                           | 5              |
+| 9th   | Hawkeye                                                                | 5              |
+| 10th  | Deadeye Shot, Animal Focus                                             | 6              |
 
 # Class Features
 
@@ -34,6 +34,9 @@ A ranger is proficient with all simple weapons and armor. If this is the charact
 ## Stamina
 
 At 1st level, a ranger gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allows her to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus his levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+## Combat Talents
+
+A ranger gains a combat talent at 1st level and at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the ranger qualifies for. The table lists the total gained from ranger levels. The combat talent at 1st level is only gained if this is the character’s first level in a martial or hybrid class.
 ## Tracker’s Training
 
 At 1st level, the ranger may select any two of the following: perception, ride, survival, stealth, or a knowledge skill; the ranger gains a +1 class bonus in the selected skills improving by an additional 1 at 4th level and levels thereafter.

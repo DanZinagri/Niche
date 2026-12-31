@@ -14,28 +14,28 @@ title: Magus
 Hit Die: `= this.HitDie`
 Type: `= this.Type`
 
-| **Level** | **Special**                                                                    | **Talents**   | **Base Casting Bonus** |
-| --------- | ------------------------------------------------------------------------------ | ------------- | ---------------------- |
-| 1st       | Casting, Magus’s Training,  Mystic Pool, Implements, Spellblade Focus Initiate | 0             | +0(+1)                 |
-| 2nd       | Mystic Combat, Practiced Arcana                                                | 1             | +1                     |
-| 3rd       | Basic Spellblade Focus, ki pool                                                | 2             | +2                     |
-| 4th       | Improved Blade Magic                                                           | 3             | +3                     |
-| 5th       | Practiced Arcana                                                               | 3             | +3                     |
-| 6th       | Spellblade Magics                                                              | 4             | +4                     |
-| 7th       | Improved Spellblade Focus                                                      | 5             | +5                     |
-| 8th       | Practiced Arcana                                                               | 6(+1 spell)   | +6                     |
-| 9th       | Greater Blade Magic                                                            | 6(+1 spell)   | +6                     |
-| 10th      | Spellblade Arcana                                                              | 7(+1 spell)   | +7                     |
-| 11th      | Practiced Arcana                                                               | 8(+1 spell)   | +8                     |
-| 12th      | Spellblade Magics                                                              | 9(+1 spell)   | +9                     |
-| 13th      | Advanced Spellblade Focus                                                      | 9(+1 spell)   | +9                     |
-| 14th      | Practiced Arcana                                                               | 10(+1 spell)  | +10                    |
-| 15th      | Spellblade Arcana                                                              | 11(+1 spell)  | +11                    |
-| 16th      | Greater Pool                                                                   | 12(+2 spells) | +12                    |
-| 17th      | Master Spellblade Focus, Practiced Arcana                                      | 12(+2 spells) | +12                    |
-| 18th      | Spellblade Magics                                                              | 13(+2 spells) | +13                    |
-| 19th      | Grand Blade Magic                                                              | 14(+2 spells) | +14                    |
-| 20th      | Mythic Spellblade Focus, Practiced Arcana, Spellblade Arcana                   | 15(+2 spells) | +15                    |
+| **Level** | **Special**                                                                    | **Talents**   | **Combat Talents** | **Base Casting Bonus** |
+| --------- | ------------------------------------------------------------------------------ | ------------- | ------------------ | ---------------------- |
+| 1st       | Casting, Magus’s Training,  Mystic Pool, Implements, Spellblade Focus Initiate | 0             | 1                  | +0(+1)                 |
+| 2nd       | Mystic Combat, Practiced Arcana                                                | 1             | 1                  | +1                     |
+| 3rd       | Basic Spellblade Focus, ki pool                                                | 2             | 1                  | +2                     |
+| 4th       | Improved Blade Magic                                                           | 3             | 1                  | +3                     |
+| 5th       | Practiced Arcana                                                               | 3             | 2                  | +3                     |
+| 6th       | Spellblade Magics                                                              | 4             | 2                  | +4                     |
+| 7th       | Improved Spellblade Focus                                                      | 5             | 2                  | +5                     |
+| 8th       | Practiced Arcana                                                               | 6(+1 spell)   | 2                  | +6                     |
+| 9th       | Greater Blade Magic                                                            | 6(+1 spell)   | 3                  | +6                     |
+| 10th      | Spellblade Arcana                                                              | 7(+1 spell)   | 3                  | +7                     |
+| 11th      | Practiced Arcana                                                               | 8(+1 spell)   | 3                  | +8                     |
+| 12th      | Spellblade Magics                                                              | 9(+1 spell)   | 3                  | +9                     |
+| 13th      | Advanced Spellblade Focus                                                      | 9(+1 spell)   | 4                  | +9                     |
+| 14th      | Practiced Arcana                                                               | 10(+1 spell)  | 4                  | +10                    |
+| 15th      | Spellblade Arcana                                                              | 11(+1 spell)  | 4                  | +11                    |
+| 16th      | Greater Pool                                                                   | 12(+2 spells) | 4                  | +12                    |
+| 17th      | Master Spellblade Focus, Practiced Arcana                                      | 12(+2 spells) | 5                  | +12                    |
+| 18th      | Spellblade Magics                                                              | 13(+2 spells) | 5                  | +13                    |
+| 19th      | Grand Blade Magic                                                              | 14(+2 spells) | 5                  | +14                    |
+| 20th      | Mythic Spellblade Focus, Practiced Arcana, Spellblade Arcana                   | 15(+2 spells) | 5                  | +15                    |
 
 # Class Features
 
@@ -58,6 +58,9 @@ A magus learns to push their natural energies to create both the magical and ext
 At 3rd level and every 3 levels thereafter the mystic pool’s size increases by an additional 1. If he obtains a mystic pool from another class or source he may combine the pools and their levels to determine the total capacity of the mystic pool. If this is the character’s first level in a class their mystic pool’s capacity increases by an additional 2.
 
 Classes with a mystic pool count as both Martial and Casting classes for the purposes of determining MPB and SPB, and if this is their first level in a martial or magic class.
+## Combat Talents
+
+A magus gains a combat talent at 1st level, and at 5th level and every 4 levels thereafter, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the magus qualifies for. The table lists the total gained from magus levels. The combat talent at 1st level is only gained if this is the character’s first level in a martial or hybrid class.
 ## Implements
 
 A magus may choose a staff, amulet, or spellbook as his implement. In addition, the magus may create a magical bond with a masterwork quality weapon as an implement in a ritual that takes 1 hour and consumes exotic spell reagents costing 100 gp per SPB. The magus may have only one bonded weapon at a time, and only the most recently anointed weapon functions as the magus’ implement.
