@@ -7,6 +7,10 @@ Unlike magic classes that have a spell point pool; martial classes possess a <a 
 ## Martial Prowess Bonus (MPB)
 
 Martial Prowess Bonus is the count of all levels in classes with the stamina class feature. Classes with the stamina feature are considered martial classes. This value is generally used to help determine things such as the scaling of saves for certain effects.
+## Combat Talents
+
+Martial classes gain a combat talent at 1st level and at every even level, used to learn [[Combat Abilities/Combat Abilities|combat abilities]] and their talents. The combat talent at 1st level is only gained if this is the character's first level in a martial or hybrid class.
+
 ## List of Martial Classes
 
 ```dataview

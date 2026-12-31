@@ -1,10 +1,10 @@
 ---
 share: false
-prerequisite: Cleave feat
+prerequisite: Cleave
 tags:
   - Fighter-Talents
   - Fighter
-description: You may make another Bonus Attack as part of the cleave feat against an additional target without spending the additional stamina.
+description: You may make another Bonus Attack as part of Cleave against an additional target without spending the additional stamina.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

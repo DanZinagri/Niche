@@ -7,7 +7,7 @@ HitDie: d12
 Type: Martial
 share: true
 title: Frenzied Berserker
-Prerequisites: Barbarian 8th, Power Stance
+Prerequisites: Barbarian 8th
 ---
 # Class Details
 Hit Die:  `= this.HitDie`
@@ -38,7 +38,7 @@ Frenzied Berserker gain no additional proficiencies with any weapon or armor.
 At 1st level, a Frenzied Berserker gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
 ## Berserker
 
-At 1st level, The Frenzied Berserker learns to throw caution to the wind, choosing to explore the depths of your rage. While raging and in power stance you gain an additional +1 to damage for every -5 penalty you take on your attacks with power stance (this is added to the damage of power stance before it is increased by an additional 50% for a weapon in 2h or a 1-1/2x Str damage weapon)
+At 1st level, The Frenzied Berserker learns to throw caution to the wind, choosing to explore the depths of your rage. While raging, before making an attack you may choose to take a -5 penalty on all attacks until the start of your next turn to gain a +3 bonus on all weapon damage rolls for the same duration. This bonus to damage is increased by half (+50%) if you are making an attack with a weapon that adds 1.5 times your Strength modifier or more on damage rolls (such as using a melee weapon in two hands). At 8 ranks in Melee, and every 8 ranks thereafter, you may increase the attack penalty by an additional -5 to increase the damage bonus by an additional +3.
 
 In addition, he may treat his levels in Frenzied Berserker as Barbarian levels for the purposes of determining the bonuses and effects of your Barbarian Rage class feature.
 ## Berserker's Vitality

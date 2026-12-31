@@ -9,6 +9,22 @@ An action can only be taken once each turn unless it specifies otherwise, and th
 
 Described below are a number of basic actions available to all characters and the associated AP cost for those actions.
 
+# Attacks Each Turn
+
+A creature has two attacks it may use each turn: a main-hand attack and an off-hand attack. Any action that makes an attack specifies which of these it uses. Once an attack has been used, the creature cannot take another action that uses the same attack until its next turn.
+
+| Action                                | Uses                                                         |
+| ------------------------------------- | ------------------------------------------------------------ |
+| Focused Attack                        | Main-hand attack                                             |
+| Off-Hand Attack                       | Off-hand attack, only after the main-hand attack has been used |
+| Execute                               | Main-hand attack                                             |
+| Casting a spell that makes an attack  | Main-hand attack                                             |
+| [Combat abilities](/Combat%20Abilities) | As listed by the ability                  |
+
+An action that uses both attacks cannot be taken if either has already been used this turn. A creature without an off-hand weapon may still use these actions.
+
+Bonus attacks and attacks of opportunity do not use either attack.
+
 # Movement
 
 At the start of its turn a creature gains MP equal to its speed divided by 5; a creature with a speed of 30 feet has 6 MP. A creature may move and act in any order, and may split its movement between other actions. Unless otherwise specified, any voluntary movement provokes attacks of opportunity when leaving a space within an opponent’s threatened area.
@@ -41,13 +57,13 @@ Shift can only be used if the creature’s movement isn’t hampered by difficul
 
 Ends Movement
 
-A creature may spend 1 AP to make a single attack with a weapon. A creature can only take one Focused Attack action each turn. Casting a spell that makes an attack counts as this turn’s Focused Attack action and Ends Movement.
+A creature may spend 1 AP to make a single attack with a weapon. This uses the creature’s main-hand attack for the turn. Casting a spell that makes an attack also uses the creature’s main-hand attack and Ends Movement.
 
 Feats, features, and other abilities may modify the effect of the Focused Attack action either for no additional AP cost or by requiring payment of additional AP beyond base action cost. Some special actions granted by feats, features, or other sources may allow for one or more attacks to be made as part of that special action, but are not themselves the Focused Attack action for the purpose of effects that modify the Focused Attack action.
 
 |   |
 |---|
-|Author's Note: What is a Bonus Attack?<br><br>A bonus attack is an extra attack granted by a feat, feature, or other ability. It does not count as a Focused Attack, does not count against the limit of one Focused Attack each turn, and does not end movement unless specified.|
+|Author's Note: What is a Bonus Attack?<br><br>A bonus attack is an extra attack granted by a feat, feature, or other ability. It does not count as a Focused Attack, does not use the creature’s main-hand or off-hand attack for the turn, and does not end movement unless specified.|
 
 ### Aid
 
@@ -95,7 +111,7 @@ You may spend 1 AP to pick up an item that is in your square or a square adjacen
 
 Ends Movement
 
-A creature may spend 2 AP to make a single attack with a weapon wielded in its off-hand. This action can only be taken after the creature has taken the Focused Attack action with a different weapon on the same turn. An Off-Hand Attack follows the same rules as a Focused Attack, but has its own limit of once each turn. See the [[Rules/Combat Rules/Two-Weapon Fighting|Two-Weapon Fighting]] page for more information.
+A creature may spend 2 AP to make a single attack with a weapon wielded in its off-hand. This uses the creature’s off-hand attack for the turn, and can only be done after the creature has used its main-hand attack with a different weapon on the same turn. An Off-Hand Attack otherwise follows the same rules as a Focused Attack. See the [[Rules/Combat Rules/Two-Weapon Fighting|Two-Weapon Fighting]] page for more information.
 
 ### Feint
 
@@ -135,7 +151,7 @@ If the check is unsuccessful by less than 1 degree of failure, the object simply
 
 Ends Movement
 
-As a 3 AP action, a creature may use a melee weapon to Execute a Helpless target. Ranged weapons may also be used to Execute, but require the creature to be adjacent to the target. Performing an execution provokes attacks of opportunity, and counts as this turn’s Focused Attack action.
+As a 3 AP action, a creature may use a melee weapon to Execute a Helpless target. Ranged weapons may also be used to Execute, but require the creature to be adjacent to the target. Performing an execution provokes attacks of opportunity, and uses the creature’s main-hand attack for the turn.
 
 As part of an Execute, the creature makes an attack against the target; this attack automatically hits and automatically scores a critical hit. If the target survives the damage from this attack, it then must make a Resilience save with a penalty equal to the damage dealt. If the target fails the save it immediately dies. The special functions of the Execute action are ineffective against creatures immune to critical hits, still being treated as an automatic hit and dealing normal weapon damage, but dealing no critical damage not requiring the creature to make a Resilience save.
 
@@ -203,7 +219,7 @@ Some weapons or abilities, or simply being a creature of larger size, can cause 
 
 #### Making an Attack of Opportunity
 
-An attack of opportunity is a single melee attack, and uses up one of a creature’s Reactions for the round to perform. Creatures are never required to take an opportunity attack when one is provoked, but only one opportunity attack can be made in response to a single provoking event. An attack of opportunity includes any bonuses and penalties that might apply to the creature’s attacks, such as from Power Stance. It does not count against the limit of one Focused Attack each turn, and does not end movement.
+An attack of opportunity is a single melee attack, and uses up one of a creature’s Reactions for the round to perform. Creatures are never required to take an opportunity attack when one is provoked, but only one opportunity attack can be made in response to a single provoking event. An attack of opportunity includes any bonuses and penalties that might apply to the creature’s attacks, such as from Power Stance. It does not use the creature’s main-hand or off-hand attack for the turn, and does not end movement.
 
 An attack of opportunity (and any Reactions made in response to it) is resolved before the event that provoked it; the provoking event resolves normally after the attack of opportunity is resolved. A creature’s order in initiative is not changed by taking an attack of opportunity and the flow of combat continues as normal after resolving it. Unless stated otherwise, an attack of opportunity normally does not interrupt the action that provoked it unless the creature would be no longer capable of performing that action (such as being slain by the opportunity attack).
 

@@ -1,6 +1,5 @@
 ---
 share: true
-stance: Defensive Stance
 tags:
   - Magus
   - Spellblade-Focus
@@ -8,16 +7,15 @@ affinity: Earth (Water-Anima) Affinity
 title: Arcane Knight
 ---
 
-- **Bonus Stamce**: `= this.stance` 
 - **Bonus Affinity**: `= this.affinity`
 ## Basic Training
-The magus gains Armored Caster a second time as a bonus feat. If the magus already possesses this feat or gains it later he may add half his armor bonus, up to maximum equal to his magus level, to his touch AC and CMD; this ability stacks with similar abilities such as the nimble property of armor; this bonus only applies while the magus is in defense stance.
+The magus gains Armored Caster a second time as a bonus feat. If the magus already possesses this feat or gains it later he may add half his armor bonus, up to maximum equal to his magus level, to his touch AC and CMD; this ability stacks with similar abilities such as the nimble property of armor; this bonus only applies while the magus is fighting defensively.
 ## Improved Training
-While in defensive stance, the magus may use his mystic combat ability as part of taking a total defense action without increasing the AP cost. At 8th level the magus gains two additional uses of mystic combat per day.
+The magus may use his mystic combat ability as part of taking a total defense action without increasing the AP cost. At 8th level the magus gains two additional uses of mystic combat per day.
 ## Advanced Training
-When in defensive stance, the magus gains 5% spell resistance for every 4 magus levels he possesses when he takes the total defense action. If the magus takes a 4 AP action to total defense this spell resistance is doubled.
+The magus gains 5% spell resistance for every 4 magus levels he possesses when he takes the total defense action. If the magus takes a 4 AP action to total defense this spell resistance is doubled.
 ## Master Training
-Once per round, while in defensive stance, if the magus is struck by an attack after taking the total defense action he may spend 1 point from his mystic pool to cast a single spell with spellstrike against the creature who struck the magus as a reaction. The magus may only use this ability against creatures within his reach to successfully complete the attack.
+Once per round, if the magus is struck by an attack after taking the total defense action he may spend 1 point from his mystic pool to cast a single spell with spellstrike against the creature who struck the magus as a reaction. The magus may only use this ability against creatures within his reach to successfully complete the attack.
 ## Mythic Training
 The magus learns to extend the benefits of his mystic combat to his allies. The magus may target one adjacent ally instead of himself as the target of a mystic combat spell he is attempting to cast. In addition, each time the magus uses his mystic combat ability he gains a +2 dodge bonus to his AC until the start of his next turn.
 ## Spellblade Magics

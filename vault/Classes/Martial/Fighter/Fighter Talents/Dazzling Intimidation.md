@@ -2,7 +2,7 @@
 share: false
 prerequisite: Weapon Training
 tags: ['Fighter-Talents', 'Fighter']
-description: The fighter applies his weapon training bonus to Intimidate checks to demoralize a creature. If he has the Demoralizing Display feat, he reduces the AP cost of the ability by 1 (minimum 1). If he has the Bullying Blow feat he may use this feat an additional number of times per round equal to his weapon training bonus.
+description: The fighter applies his weapon training bonus to Intimidate checks to demoralize a creature. If he has the Demoralizing Display combat ability, he reduces the AP cost of the ability by 1 (minimum 1). If he has the Bullying Blow feat he may use this feat an additional number of times per round equal to his weapon training bonus.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

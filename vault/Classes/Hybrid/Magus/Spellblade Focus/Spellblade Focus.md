@@ -6,7 +6,7 @@ title: Spellblade Focus
 Below is a list of Spellblade Focus:
 
 ```dataview
-Table without ID "[" + file.name + "](/Classes/Hybrid/Magus/Spellblade Focus/" + file.name + ")" AS "Name", affinity AS "Affinity", stance AS "Stance" 
+Table without ID "[" + file.name + "](/Classes/Hybrid/Magus/Spellblade Focus/" + file.name + ")" AS "Name", affinity AS "Affinity"
 FROM #Magus AND #Spellblade-Focus
-SORT file.name ASC, affinity, stance
+SORT file.name ASC, affinity
 ```

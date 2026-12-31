@@ -18,7 +18,7 @@ The Angelic Bloodline adjusts the following sorcerer progressions:
 The sorcerer may use a light or heavy mace, flail, or whip as his implement.
 
 ## Innate Power - Demonic Nature
-If this is your first level in a casting class you gain void (Air Anima) or Fire (Essence) affinity as a bonus affinity talent. In addition the sorcerer gains power stance as a bonus feat.
+If this is your first level in a casting class you gain void (Air Anima) or Fire (Essence) affinity as a bonus affinity talent.
 
 ## Bloodline Trait - Demonic Body
 The sorcerer’s skin begins to take on more fiendish tone as their body begins to manifest the traits of their demonic heritage. The sorcerer gains resist 1 against Void and Fire. If the sorcerer already possesses any of these resistances from their race they instead improve by 1. At 5th level and every 4 levels thereafter these resistances improve by an additional 1.

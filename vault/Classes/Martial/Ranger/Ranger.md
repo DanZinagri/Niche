@@ -13,7 +13,7 @@ Type: `= this.Type`
 
 | Level | Special                                                                |
 | ----- | ---------------------------------------------------------------------- |
-| 1st   | Stamina, Ranger’s Precision, Aim, Animal Companion, Tracker’s Training |
+| 1st   | Stamina, Aim, Animal Companion, Tracker’s Training                     |
 | 2nd   | Ranger Talents, Animal Focus                                           |
 | 3rd   | Ranger's Mark                                                          |
 | 4th   | Animal Focus                                                           |
@@ -34,9 +34,6 @@ A ranger is proficient with all simple weapons and armor. If this is the charact
 ## Stamina
 
 At 1st level, a ranger gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allows her to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus his levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
-## Ranger’s Precision
-
-If this is the character’s first level in a martial class, the ranger gains Power Stance and Precision Stance as bonus stance feats.
 ## Tracker’s Training
 
 At 1st level, the ranger may select any two of the following: perception, ride, survival, stealth, or a knowledge skill; the ranger gains a +1 class bonus in the selected skills improving by an additional 1 at 4th level and levels thereafter.
@@ -89,8 +86,8 @@ At 9th level, the Ranger learns to further their prowess with ranged weapons inc
 
 At 10th level, a Ranger learns to take careful aim for a single deadly shot.
 
-The ranger gains Vital Strike feat as a bonus feat even if he would not meet the prerequisites; if the ranger already possesses this feat or later gains it the ranger may instead treat their ranks in Melee and Ranged as higher by half their levels in ranger for the purposes of determining the benefits of this feat, though this does not affect the attack made with this feat.
+The ranger gains Vital Strike as a bonus combat ability even if he would not meet the prerequisites; if the ranger already possesses this ability or later gains it the ranger may instead treat their ranks in Melee and Ranged as higher by half their levels in ranger for the purposes of determining the benefits of this ability, though this does not affect the attack made with it.
 
-When using the vital strike feat to make an attack the ranger automatically gains the benefit of their Aim ability against the target for no additional action. 
+When using Vital Strike to make an attack the ranger automatically gains the benefit of their Aim ability against the target for no additional action. 
 
 In addition, when spending additional AP to add additional weapon damage dice to the vital strike you may instead choose to make an additional attack against the same target. Each successful attack deals the ranger's aim bonus damage an additional time in addition to the normal effects of spending additional AP on the vital strike. A failed hit instead adds no additional damage or weapon damage effectively wasting the additional AP spent. Critical hits made this way turn the attack into a critical hit even if the original attack wasn't, this only multiplies the base damage of the weapon as normal and not the additional damage of the vital strike. For each additional critical beyond the first with this vital strike you may treat the critical multiplier of the weapon as 1 higher.

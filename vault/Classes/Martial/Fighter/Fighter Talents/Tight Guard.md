@@ -1,8 +1,8 @@
 ---
 share: false
-prerequisite: Defensive Stance feat
+prerequisite: 
 tags: ['Fighter-Talents', 'Fighter']
-description: The fighter’s defensive posture is naturally strong, requiring less effort to fight while maintaining it. The fighter reduces the penalties for fighting defensively by 1.
+description: The fighter’s defensive posture is naturally strong, requiring less effort to fight while maintaining it. The fighter reduces the penalties for fighting defensively by 5.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

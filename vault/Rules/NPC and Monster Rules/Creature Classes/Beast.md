@@ -15,7 +15,7 @@ Requirements: Must be the Beast creature type. May only be taken at 1st level.
 
 | Level | Special                                                            |
 | ----- | ------------------------------------------------------------------ |
-| 1st   | Stamina, Beast Archetype, Beast Weapons, Beast Trait, Wild Fighter |
+| 1st   | Stamina, Beast Archetype, Beast Weapons, Beast Trait               |
 | 2nd   | Beast Hide, Beast Vitality                                         |
 | 3rd   | Home Terrain, Beast Trait                                          |
 | 4th   | Cornered Animal                                                    |
@@ -65,10 +65,6 @@ At 1st level, it should be decided what type of beast the creature is. This dete
     - Attribute Bonus: +2 class bonus to Endurance.
     - Size Adjustment: None
     - Additional ability: Quadruped(2)
-
-### Wild Fighter (Ex)
-
-At 1st level, If this is the creature’s first level in a class, they gain Reckless Stance as a bonus feat.
 
 ### Beast Weapons (Ex)
 

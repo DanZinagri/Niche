@@ -1,10 +1,10 @@
 ---
 share: false
-prerequisite: Power Stance, Vital Strike feat, Fighter 5th
+prerequisite: Vital Strike, Fighter 5th
 tags:
   - Fighter-Talents
   - Fighter
-description: When the fighter makes an attack using the Vital Strike feat, is in power stance, and is wielding a melee weapon using two hands you deal an additional 50% of your strength modifier on your damage rolls.
+description: When the fighter makes an attack using Vital Strike and is wielding a melee weapon using two hands you deal an additional 50% of your strength modifier on your damage rolls.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

@@ -121,6 +121,7 @@ This site is a reference for the rules of Xolyn RPG, a tabletop roleplaying game
 - [[Rules/Combat Rules/Combat Statistics|Combat Statistics]]
 - [[Rules/Combat Rules/Actions In Combat|Actions In Combat]]
 - [[Rules/Combat Rules/Attacks|Attacks]]
+- [[Combat Abilities/Combat Abilities|Combat Abilities]]
 - [[Rules/Combat Rules/Combat Modifiers|Combat Modifiers]]
 - [[Rules/Combat Rules/Damage Types|Damage Types]]
 - [[Rules/Combat Rules/Initiative and Combat|Initiative and Combat]]

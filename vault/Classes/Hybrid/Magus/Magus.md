@@ -68,7 +68,7 @@ A magus gains 1 magic talent at every time he gains 1 BCB from his magus level, 
 
 At 1st level, a magus gains the spellstrike meta universal talent as a bonus magic talent.
 
-In addition the magus learns to further hone their capabilities in combat, electing to embrace a single style of combat. The magus selects a single Spellblade Focus. If this is the magus’s first level in a martial class he gains the associated stance as a bonus feat, and if this is the magus’s first level in a casting class he gains associated affinity as a bonus talent.
+In addition the magus learns to further hone their capabilities in combat, electing to embrace a single style of combat. The magus selects a single Spellblade Focus. If this is the magus’s first level in a casting class he gains the associated affinity as a bonus talent.
 
 For a complete listing of spellblade focus, see [[Spellblade Focus]]
 ## Mystic Combat (Su)

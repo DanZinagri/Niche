@@ -8,6 +8,6 @@ tags:
   - Centaur-Any
   - Beastkin-Any
 feat_type: Race
-benefit: You do not take a -2 penalty to AC when using the charge action, or when using the cleave or duelist lunge feat.
+benefit: You do not take a penalty to your defenses when using the charge action, Cleave, or the Duelist Lunge talent.
 special:
 ---

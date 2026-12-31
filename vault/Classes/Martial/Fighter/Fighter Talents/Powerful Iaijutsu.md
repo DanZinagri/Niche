@@ -1,6 +1,6 @@
 ---
 share: false
-prerequisite: Iaijutsu Strike feat, Fighter 3rd.
+prerequisite: Iaijutsu Strike, Fighter 3rd.
 tags: ['Fighter-Talents', 'Fighter']
 description: The fighter may spend a point of stamina and increase the AP cost of Iaijutsu Strike by 1 to increase the damage from Iajutsu strike to 1d6 per 2 levels in fighter.
 ---

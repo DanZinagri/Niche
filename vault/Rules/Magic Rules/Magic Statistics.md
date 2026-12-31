@@ -73,7 +73,7 @@ Spell Prowess Bonus (SPB) is a representation of one level in casting classes. S
 
 A spell that affects an unwilling creature is usually resolved in one of three ways:
 
-- **Attack**: The spell launches a projectile or requires a touch. It is resolved as an attack, using the Spellcraft skill in place of Ranged if it is a ranged attack. The target may attempt its defenses. Casting the spell counts as this turn’s Focused Attack action, and Ends Movement.
+- **Attack**: The spell launches a projectile or requires a touch. It is resolved as an attack, using the Spellcraft skill in place of Ranged if it is a ranged attack. The target may attempt its defenses. Casting the spell uses the caster’s main-hand attack for the turn, and Ends Movement.
 - **Area**: The spell fills an area. Each creature in the area may attempt to Dodge. On a success it takes half damage and avoids any other effect.
 - **Save**: The spell affects a creature directly. The creature attempts a saving throw.
 

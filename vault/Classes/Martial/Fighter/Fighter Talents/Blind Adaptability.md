@@ -1,8 +1,8 @@
 ---
 share: false
-prerequisite: Blind Adept Feat, Fighter 5th
+prerequisite: Perception 5 ranks, Fighter 5th
 tags: ['Fighter-Talents', 'Fighter']
-description: You reduce your miss chance against opponents by 5% per 5 levels of fighter you possess while in Blind Warrior Stance (minimum 0%); in addition you may treat your ranks in Perception as 5 higher for the purposes of qualifying for feats with Blind Warrior Stance as a prerequisite.
+description: You reduce your miss chance against opponents by 5% per 5 levels of fighter you possess (minimum 0%).
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

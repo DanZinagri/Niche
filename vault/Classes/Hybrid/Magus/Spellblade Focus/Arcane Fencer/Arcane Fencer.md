@@ -1,25 +1,23 @@
 ---
 share: true
-stance: Duelist Stance
 tags:
   - Magus
   - Spellblade-Focus
 affinity: Water (Essence) Affinity
 title: Arcane Fencer
 ---
-- **Bonus Stamce**: `= this.stance` 
 - **Bonus Affinity**: `= this.affinity`
 
 ## Basic Training
-When in duelist stance, the magus gains a +1 competence bonus to AC. This bonus improves by 1 at 5th level and every 5 levels thereafter. The magus loses this bonus until the start of his next turn if he wields or makes an attack with an off-hand weapon.
+When wielding a weapon with the dueling keyword, the magus gains a +1 competence bonus to AC. This bonus improves by 1 at 5th level and every 5 levels thereafter. The magus loses this bonus until the start of his next turn if he wields or makes an attack with an off-hand weapon.
 ## Improved Training
-When in duelist stance, when the magus successfully hits with an attack using spellstrike, the magus may make a single bonus attack at a -2 penalty. The magus may not make an attack with an off-hand weapon when using this ability.
+When wielding a weapon with the dueling keyword, when the magus successfully hits with an attack using spellstrike, the magus may make a single bonus attack at a -2 penalty. The magus may not make an attack with an off-hand weapon when using this ability.
 ## Advanced Training
-When in duelist stance, and wielding nothing in their off hand, the magus may spend 1 point from their ki pool as a reaction to add half their magus level to all their weapon damage rolls for 1 minute. This effect ends if the magus ends their duelist stance, or makes an attack with a weapon in their off hand.
+When wielding a weapon with the dueling keyword, and wielding nothing in their off hand, the magus may spend 1 point from their ki pool as a reaction to add half their magus level to all their weapon damage rolls for 1 minute. This effect ends if the magus is no longer wielding a weapon with the dueling keyword, or makes an attack with a weapon in their off hand.
 ## Master Training
-When in duelist stance, when the magus makes an attack he gains 5% spell resistance. This bonus improves by 5% at 5th level and every 5 levels thereafter. This effect ends if the magus ends their duelist stance, or makes an attack with a weapon in their off hand.
+When wielding a weapon with the dueling keyword, when the magus makes an attack he gains 5% spell resistance. This bonus improves by 5% at 5th level and every 5 levels thereafter. This effect ends if the magus is no longer wielding a weapon with the dueling keyword, or makes an attack with a weapon in their off hand.
 ## Mythic Training
-When in duelist stance, the magus gains a stacking +5 competence bonus to attacks and save penalties for each successful attack he makes against a single target against that target; this bonus lasts until the start of their next turn. The magus loses this bonus if he wields or makes an attack with a weapon in his off-hand.
+When wielding a weapon with the dueling keyword, the magus gains a stacking +5 competence bonus to attacks and save penalties for each successful attack he makes against a single target against that target; this bonus lasts until the start of their next turn. The magus loses this bonus if he wields or makes an attack with a weapon in his off-hand.
 
 In addition when the magus critically strikes with an attack made with spelstrike he adds ½ his magus level to the damage of the attack; adding this an additional time per critical multiplier above x2 (magus level a x3, 1.5x magus level at x4). This damage is of the same type as the spell; if the spell does not deal damage it instead is of the type matching that of the magus’s weapon.
 ## Spellblade Magics

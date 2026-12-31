@@ -459,7 +459,7 @@ fs.writeFileSync(path.join(OUT, "Search.md"), '---\ntitle: Search\nnosearch: tru
 
 // ---------------------------------------------------------------- search records and report
 const strip = (s) => s.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()
-const SKIP = new Set(["share", "tags", "fileClass", "title", "name", "spell"])
+const SKIP = new Set(["share", "tags", "fileClass", "title", "name", "spell", "ability"])
 const entries = []
 for (const n of notes) {
   if (n.published || n.draft) continue
@@ -472,7 +472,7 @@ for (const n of notes) {
   const best = n.listedOn.toSorted((a, b) => near(b) - near(a))[0]
   entries.push({
     title: n.name,
-    kind: n.fm.spell ? `${n.fm.spell} talent` : path.posix.basename(n.folder),
+    kind: n.fm.spell || n.fm.ability ? `${n.fm.spell || n.fm.ability} talent` : path.posix.basename(n.folder),
     section: n.id.split("/")[0],
     url: `${urlOf(best.page)}#${best.anchor}`,
     text: Object.entries(n.fm).filter(([k, v]) => !SKIP.has(k) && v != null).map(([, v]) => strip(String(v))).join(" "),

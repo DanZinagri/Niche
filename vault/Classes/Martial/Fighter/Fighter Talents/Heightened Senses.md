@@ -1,8 +1,8 @@
 ---
 share: false
-prerequisite: Blind Warrior Stance feat
+prerequisite: 
 tags: ['Fighter-Talents', 'Fighter']
-description: When in the blind warrior stance and you are unable to see (such as being in darkness or closing your eyes) you gain a +4 bonus on perception checks to hear enemies or use any other senses you possess besides sight (such as scent).
+description: When you are unable to see (such as being in darkness or closing your eyes) you gain a +4 bonus on perception checks to hear enemies or use any other senses you possess besides sight (such as scent).
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

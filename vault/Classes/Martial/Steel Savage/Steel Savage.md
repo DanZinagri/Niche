@@ -22,7 +22,7 @@ Prerequisites: `= this.Prerequisites`
 | 4th   | Steel Fury                            |
 | 5th   | Steel Dodge                           |
 | 6th   | Improved Armor Focus, Aggression      |
-| 7th   | Steel Stance                          |
+| 7th   | -                                     |
 | 8th   | Steel Mind                            |
 | 9th   | Cold Steel Vengeance, Aggression      |
 | 10th  | Adamantine Rage                       |
@@ -74,9 +74,6 @@ At 6th level, the Steel Savage gains one of the following benefits based on the 
 - Heavy Armor Focus: The Steel Savage gains Armored Fortress ability for heavy armor.
 - Light Armor Focus: The Steel Savage gains Armored Fortress ability for light armor.
 - Unarmored Focus: The Steel Savage gains the Second Skin fighter talent even if he would not meet the prerequisites.
-## Steel Stance
-
-At 7th level, the Steel Savage may treat his Steel Rage as being in Defensive Stance for the purposes of qualifying for feats that would require him to be in Defensive Stance. This does not grant the benefits of Defensive Stance while in a Steel Rage unless he enters the stance, but also does not interfere with the Steel Savage’s battle stance ability. If the Steel Savage does not have Defensive Stance he may still qualify for feats with Defensive Stance as a prerequisite.
 ## Steel Mind
 
 At 8th level, the Steel Savage may also apply his bonus to Physical and Resilience saves from Steel Body to his Willpower saves. In addition, whenever the Steel Savage succeeds at a Willpower save he gains a number of temporary hit points equal to his Steel Savage level until the start of his next turn.

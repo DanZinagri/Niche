@@ -2,7 +2,7 @@
 share: false
 prerequisite: Battle Focus talent
 tags: ['Fighter-Talents', 'Fighter']
-description: When in Battle Focus you gain access to a new type of stance known as a “Battle Stance”. This is treated as a stance feat for the purposes of maintaining this Battle Stance and other stance feats. While in Battle Stance you cause all squares adjacent to you to be treated as difficult terrain by foes. You may spend 1 stamina during your turn as a 2 AP action to double this area of difficult terrain.<br><br>As long as the fighter remains in combat he gains 1 round at the start of each turn to the duration of his battle focus while he is in Battle Stance and in Battle Focus.
+description: When in Battle Focus you may enter a “Battle Stance” as a Reaction at the start of your turn. Your Battle Stance lasts until the end of the combat, or until your Battle Focus ends. While in Battle Stance you cause all squares adjacent to you to be treated as difficult terrain by foes. You may spend 1 stamina during your turn as a 2 AP action to double this area of difficult terrain.<br><br>As long as the fighter remains in combat he gains 1 round at the start of each turn to the duration of his battle focus while he is in Battle Stance and in Battle Focus.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

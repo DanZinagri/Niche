@@ -1,26 +1,24 @@
 ---
 share: true
-stance: Whirlwind Stance
 tags:
   - Magus
   - Spellblade-Focus
 affinity: Air (Essence) Affinity
 title: Whirling Dervish
 ---
-- **Bonus Stamce**: `= this.stance` 
 - **Bonus Affinity**: `= this.affinity`
 ## Basic Training
-While in whirlwind stance, and wielding a weapon with the balanced keyword in each hand, the magus may treat the weapon in his offhand as a light weapon for the purposes of determining the penalties from two weapon fighting.
+While wielding a weapon with the balanced keyword in each hand, the magus may treat the weapon in his offhand as a light weapon for the purposes of determining the penalties from two weapon fighting.
 ## Improved Training
-While in whirlwind stance, and wielding a weapon with the balanced keyword in each hand, the magus may make a single attack with his off-hand taking the usual penalties for two-weapon fighting with an off-hand weapon when making a spellstrike.
+While wielding a weapon with the balanced keyword in each hand, the magus may make a single attack with his off-hand taking the usual penalties for two-weapon fighting with an off-hand weapon when making a spellstrike.
 
 When using spellstrike in this way the magus may choose to reduce the BCB of the spell by half (minimum 1) to allow the effects of the spell to be applied to both his main-hand and off-hand attack, as long as he attacks two separate creatures with this main and off-hand attack. When the magus gains Greater blade magic he may choose to make the second spell strike as part of an additional attack made as part of a focused attack.
 ## Advanced Training
-While in whirlwind stance, the magus is treated as if he had moved more than 5 feet, for the purposes of whirlwind stance or any feat with whirlwind stance as a prerequisite, anytime he makes an attack with both his main and off hand weapon in the same turn.
+When the magus moves more than 5 feet in a turn, or makes an attack with both his main and off hand weapon in the same turn, he gains 25% concealment against all ranged attacks until the start of his next turn.
 ## Master Training
-The magus gains spell resistance equal to his concealment chance from whirlwind stance if he is currently benefiting from it. Effects that allow a creature to bypass or reroll against this concealment allow the creature to also bypass or reroll against this spell resistance.
+The magus gains spell resistance equal to the concealment chance granted by his advanced training if he is currently benefiting from it. Effects that allow a creature to bypass or reroll against this concealment allow the creature to also bypass or reroll against this spell resistance.
 ## Mythic Training
-While in whirlwind stance, the magus gains a +3 bonus to BCB when making an attack with spellstrike with his main-hand and off-hand weapon using Improved Training from Whirling Dervish; and the magus may choose to attack the same creature rather than two separate creatures using this ability.
+The magus gains a +3 bonus to BCB when making an attack with spellstrike with his main-hand and off-hand weapon using Improved Training from Whirling Dervish; and the magus may choose to attack the same creature rather than two separate creatures using this ability.
 ## Spellblade Magics
 The Magus may select one of the following bonus talents using their spellblade magics class feature: Elemental Weapon, Elemental Blast, Improved Elemental Blast, Air Geyser
 ## Spellblade Arcana

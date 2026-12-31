@@ -1,16 +1,14 @@
 ---
 share: true
-stance: Defensive Stance
 tags:
   - Magus
   - Spellblade-Focus
 affinity: Air (Essence) Affinity
 title: Shield Magus
 ---
-- **Bonus Stamce**: `= this.stance` 
 - **Bonus Affinity**: `= this.affinity`
 ## Basic Training
-When in defensive stance, and wielding a shield, the magus reduces the penalties for fighting defensively by half when making an attack with his shield through a spellstrike. The magus takes penalties as normal for fighting defensively when attacking with a weapon that isn’t a shield, or with an attack not through a spellstrike.
+When wielding a shield, the magus reduces the penalties for fighting defensively by half when making an attack with his shield through a spellstrike. The magus takes penalties as normal for fighting defensively when attacking with a weapon that isn’t a shield, or with an attack not through a spellstrike.
 ## Improved Training
 As a 3 AP  action the magus may spend 1 point from his ki pool to imbue his shield with a single spell, spending any spell points or other resources as part of casting at this time. Once imbued the spell remains imbued in the shield for 10 minutes per magus level. When a creature attempts to hit the magus with a melee attack and misses, or the magus successfully hits the creature with the shield, he may as a reaction expend the spell imbued within his shield casting and targeting the creature. The spell is treated as if it had successfully hit if it requires a touch attack. Once the spell has been cast from the shield the shield is no longer imbued.
 

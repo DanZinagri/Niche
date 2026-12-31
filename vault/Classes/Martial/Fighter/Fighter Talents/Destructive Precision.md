@@ -1,8 +1,8 @@
 ---
 share: false
-prerequisite: Precision Stance feat
+prerequisite: 
 tags: ['Fighter-Talents', 'Fighter']
-description: When in Precision Stance and a creature redirects damage to their armor you may deal an additional 1 damage to that creature’s armor in addition to the damage you dealt as part of your attack. This damage increases by an additional 1 per 5 fighter levels you possess.
+description: When a creature redirects damage from your attack to their armor you may deal an additional 1 damage to that creature’s armor in addition to the damage you dealt as part of your attack. This damage increases by an additional 1 per 5 fighter levels you possess.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

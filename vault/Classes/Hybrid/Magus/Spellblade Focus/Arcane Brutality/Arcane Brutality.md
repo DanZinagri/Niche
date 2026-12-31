@@ -1,6 +1,5 @@
 ---
 share: true
-stance: Power Stance
 tags:
   - Magus
   - Spellblade-Focus
@@ -8,20 +7,19 @@ affinity: Fire (Essence) Affinity
 title: Arcane Brutality
 ---
 
-- **Bonus Stamce**: `= this.stance` 
 - **Bonus Affinity**: `= this.affinity`
 ## Basic Training
-When wielding a two-handed weapon the magus may add the damage bonus from power stance to any spell cast using spellstrike even if the spell would not normally deal damage.
+When wielding a two-handed weapon the magus may add half his magus level (minimum 1) to the damage of any spell cast using spellstrike even if the spell would not normally deal damage.
 ## Improved Training
-When in power stance and attempting a combat maneuver with a two handed weapon, the magus may spend 1 point from his ki pool as part of the combat maneuver to treat his ranks in Melee as equal to twice his magus level, if higher, for the purposes of determining his MSB for that combat maneuver.
+When attempting a combat maneuver with a two handed weapon, the magus may spend 1 point from his ki pool as part of the combat maneuver to treat his ranks in Melee as equal to twice his magus level, if higher, for the purposes of determining his MSB for that combat maneuver.
 ## Advanced Training
-When in power stance and wielding a two handed weapon the magus ignores a number of points of elemental damage reduction from elemental resist equal to his damage bonus from power stance (this includes the increase from wielding a weapon in two hands)
+When wielding a two handed weapon the magus ignores a number of points of elemental damage reduction from elemental resist equal to half his magus level.
 ## Master Training
-The magus gains Vital strike as a bonus feat if he did not already possess it. When casting a spell to use through spellstrike as a 3 AP action or greater, the magus may increase the AP cost of this ability by 1 to replace the melee attack with a vital strike (allowing further AP to be spent to further improve the vital strike).
+The magus gains Vital Strike as a bonus combat ability if he did not already possess it. When casting a spell to use through spellstrike as a 3 AP action or greater, the magus may increase the AP cost of this ability by 1 to replace the melee attack with a vital strike (allowing further AP to be spent to further improve the vital strike).
 
 If used with the brutal explosion or brutal eruption Spellblade arcana the area damaged by these abilities improves by an additional 5 feet plus 5 feet per additional AP spent on the vital strike. If the magus already possesses vital strike when gaining this ability or later gains it he further increases the area with these abilities by an additional 5 feet plus 5 feet per additional AP spent on the vital strike.
 ## Mythic Training
-When in power stance and wielding a two-handed weapon the magus may attempt a sunder combat maneuver against a creature using spellstrike, as if targeting a creature’s natural armor (even if they do not possess natural armor). If he succeeds the creature gains vulnerability to the associated damage type of the spell used with the spellstrike, and the creature’s spell resistance is reduced by 20%. This penalty lasts until the creature is healed or recovers hit points naturally (such as through rest).
+When wielding a two-handed weapon the magus may attempt a sunder combat maneuver against a creature using spellstrike, as if targeting a creature’s natural armor (even if they do not possess natural armor). If he succeeds the creature gains vulnerability to the associated damage type of the spell used with the spellstrike, and the creature’s spell resistance is reduced by 20%. This penalty lasts until the creature is healed or recovers hit points naturally (such as through rest).
 ## Spellblade Magics
 The Magus may select one of the following bonus talents using their spellblade magics class feature: Elemental Weapon, Elemental Blast, Improved Elemental Blast, Alter Self
 ## Spellblade Arcana

@@ -15,7 +15,7 @@ Type: `= this.Type`
 
 | Level | Special                                                  |
 | ----- | -------------------------------------------------------- |
-| 1st   | Martial Training, Combat Stance, Stamina                 |
+| 1st   | Martial Training, Stamina                                |
 | 2nd   | Fighter Talents, Martial Training, Fighter's Flexibility |
 | 3rd   | Armor Focus                                              |
 | 4th   | Armed Expertise, Martial Training                        |
@@ -23,7 +23,7 @@ Type: `= this.Type`
 | 6th   | Martial Training                                         |
 | 7th   | Signature Feat                                           |
 | 8th   | Martial Training, Fighter's Flexibility(2)               |
-| 9th   | Stance Expertise                                         |
+| 9th   | -                                                        |
 | 10th  | Greater Stamina, Martial Training                        |
 
 # Class Features
@@ -35,15 +35,12 @@ A fighter is proficient with all simple weapons and armor. If this is the charac
 ## Stamina
 
 At 1st level, a fighter gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus his levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
-## Combat Stance
-
-If this is the character’s first level in a martial class, the fighter gains two bonus stance feats of their choice that they qualify for.
 ## Martial Training
 
-At 1st, 2nd, and at every even level thereafter, a fighter gains a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as Combat Feats or Martial feats.
+At 1st, 2nd, and at every even level thereafter, a fighter gains a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as Combat Feats or Martial feats. The fighter may instead gain a combat talent in place of any of these bonus feats, used to learn a [[Combat Abilities/Combat Abilities|combat ability]] or one of its talents.
 ## Fighter’s Flexibility
 
-At 2nd level, a fighter may spend 1 stamina as a 2 AP action to gain the benefit of a single martial or combat feat he qualifies for but does not possess for 1 minute. Additional uses of this ability replaces the feat with a different choice; while also refreshing the duration of the ability to the full minute again. If a feat has a use limitation, any uses of that combat feat while using this ability count toward that feat’s limit, even if that feat is lost and regained at a later point in the same day.
+At 2nd level, a fighter may spend 1 stamina as a 2 AP action to gain the benefit of a single martial feat, combat feat, combat ability, or talent for a combat ability he qualifies for but does not possess for 1 minute. Additional uses of this ability replaces the feat with a different choice; while also refreshing the duration of the ability to the full minute again. If a feat has a use limitation, any uses of that combat feat while using this ability count toward that feat’s limit, even if that feat is lost and regained at a later point in the same day.
 
 At 8th level, the fighter may use this ability to gain the benefit of multiple feats at the same time instead of one; the fighter may use one of the feats to meet a prerequisite of the second feat. At 12th level the AP cost of this ability is reduced by 1. At 15th level and every 5 levels thereafter the number of feats able to be gained by this feat improves by an additional 1. 
 
@@ -77,10 +74,7 @@ Whenever he attacks with a weapon with this keyword, he gains a +1 bonus to atta
 At 10th level the fighter may select an additional weapon keyword to apply these bonuses to. Bonuses granted from multiple keywords on the same weapon do not stack.
 ## Signature Feat
 
-At 7th level, a fighter may select a single feat he possesses that has an effect dependent on his ranks in Melee or Ranged. He treats those ranks as 5 higher for the purposes of the effects of that feat. This does not increase his Melee or Ranged skill bonus, nor does it help him qualify for other feats. At 10th level the fighter increases this bonus by an additional 5 as well as may select an additional feat. Each time the fighter selects a new feat he may also choose a different feat in place of a feat he’s previously selected.
-## Stance Expertise
-
-At 9th level, the fighter learns to maintain two stances at once; and may enter two stances at once using a single reaction when first entering a stance. If the fighter possesses the Stance Mastery combat feat or later gains it he may treat the number of stances he is attempting to maintain as one lower for the purposes of determining the number of reactions required the maintain the additional stances. 
+At 7th level, a fighter may select a single feat or combat ability he possesses that has an effect dependent on his ranks in Melee or Ranged. He treats those ranks as 5 higher for the purposes of the effects of that feat. This does not increase his Melee or Ranged skill bonus, nor does it help him qualify for other feats. At 10th level the fighter increases this bonus by an additional 5 as well as may select an additional feat. Each time the fighter selects a new feat he may also choose a different feat in place of a feat he’s previously selected.
 ## Greater Stamina
 
 At 10th level, the fighter gains improvements to the <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> abilities available to those with a stamina pool.

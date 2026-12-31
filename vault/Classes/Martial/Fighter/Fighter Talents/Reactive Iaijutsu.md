@@ -1,6 +1,6 @@
 ---
 share: false
-prerequisite: Iaijutsu Strike feat, Reactive Combatant feat.
+prerequisite: Iaijutsu Strike, Reactive Combatant feat.
 tags: ['Fighter-Talents', 'Fighter']
 description: When you successfully make an attack of opportunity as part of drawing your weapon with the Reactive Combatant feat you deal an additional 1d6 precision damage. This damage improves by 1d6 at 10th level and every 5 levels thereafter.
 ---

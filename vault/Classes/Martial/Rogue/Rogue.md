@@ -38,9 +38,6 @@ A rogue is proficient with all simple weapons and armor. If this is the characte
 
 At 1st level, a rogue gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allows her to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus her levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
 
-## Rogue’s Footing (Ex)
-
-If this is the character’s first level in a martial class, the rogue gains Duelist Stance and Precision Stance as a bonus feat, even if she would not meet the prerequisites.
 ## Rogue’s Niche (Ex)
 
 At 1st level the rogue may pick two niches that define type of rogue she wishes to be, gaining various the listed benefits. Each niche has an associated skill, the rogue treats their ranks in the associated skill as 5 higher for the purposes of qualifying for feats, or determining the effects of feats that rely on the ranks of the associated skill; this stacks with other abilities that would allow the rogue to treat their skill as possessing additional ranks, such as the Skill Focus feat.
