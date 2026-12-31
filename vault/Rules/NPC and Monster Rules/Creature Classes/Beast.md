@@ -13,13 +13,13 @@ Type: `= this.Type`
 
 Requirements: Must be the Beast creature type. May only be taken at 1st level.
 
-| Level | Special                                                            |
-| ----- | ------------------------------------------------------------------ |
-| 1st   | Stamina, Beast Archetype, Beast Weapons, Beast Trait               |
-| 2nd   | Beast Hide, Beast Vitality                                         |
-| 3rd   | Home Terrain, Beast Trait                                          |
-| 4th   | Cornered Animal                                                    |
-| 5th   | Apex Beast, Beast Trait                                            |
+| Level | Special                                                            | Combat Talents |
+| ----- | ------------------------------------------------------------------ | -------------- |
+| 1st   | Stamina, Beast Archetype, Beast Weapons, Beast Trait               | 1              |
+| 2nd   | Beast Hide, Beast Vitality                                         | 2              |
+| 3rd   | Home Terrain, Beast Trait                                          | 2              |
+| 4th   | Cornered Animal                                                    | 3              |
+| 5th   | Apex Beast, Beast Trait                                            | 3              |
 
 ## Class Features
 
@@ -32,6 +32,10 @@ A beast is proficient with no weapons or armor.
 ### [[Combat Statistics#Stamina|Stamina]] (Ex)
 
 At 1st level, a beast gains access to a pool of stamina points that allow them to perform feats of strength and agility. This pool contains a number of stamina points equal to their Endurance modifier plus their levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+
+### Combat Talents
+
+A beast gains a combat talent at 1st level and at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the beast qualifies for. The table lists the total gained from beast levels. The combat talent at 1st level is only gained if this is the creature’s first level in a martial or hybrid class.
 
 ### Beast Archetype (Ex)
 

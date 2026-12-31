@@ -33,6 +33,7 @@ Combat abilities and their talents are learned permanently using combat talents.
 | Martial    | One at 1st level, and one at every even level                  |
 | Hybrid     | One at 1st level, and one at 5th level and every 4 levels thereafter |
 | Magic      | None                                                           |
+| Creature   | As Martial if the class grants stamina, otherwise none          |
 
 The combat talent at 1st level is only gained if this is the character's first level in a martial or hybrid class.
 

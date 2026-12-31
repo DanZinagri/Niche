@@ -15,13 +15,13 @@ Type: `= this.Type`
 
 Requirements: Must possess the humanoid or monstrous humanoid creature type. Must have an intelligence above 2.
 
-| Level | Special                         |
-| ----- | ------------------------------- |
-| 1st   | Bonus Feat                      |
-| 2nd   | Bonus Feat, Vocational Training |
-| 3rd   | Bonus Feat, Untapped Potential  |
-| 4th   | Bonus Feat, Vocational Training |
-| 5th   | Bonus Feat, Generalist          |
+| Level | Special                         | Combat Talents |
+| ----- | ------------------------------- | -------------- |
+| 1st   | Bonus Feat                      | 1              |
+| 2nd   | Bonus Feat, Vocational Training | 2              |
+| 3rd   | Bonus Feat, Untapped Potential  | 2              |
+| 4th   | Bonus Feat, Vocational Training | 3              |
+| 5th   | Bonus Feat, Generalist          | 3              |
 
 ## Class Features
 
@@ -34,6 +34,10 @@ A humanoid is proficient with no weapons or armor. If this is the character’s 
 ### [[Combat Statistics#Stamina|Stamina]] (Ex)
 
 At 1st level, a humanoid gains access to a pool of stamina points that allow them to perform feats of strength and agility. This pool contains a number of stamina points equal to their Constitution modifier plus their levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
+
+### Combat Talents
+
+A humanoid gains a combat talent at 1st level and at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the humanoid qualifies for. The table lists the total gained from humanoid levels. The combat talent at 1st level is only gained if this is the creature’s first level in a martial or hybrid class.
 
 ### Bonus Feat
 
