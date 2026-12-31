@@ -11,7 +11,7 @@ target: (See Text)
 duration: Concentration or 1 minute per BCB (see description)
 range: Close
 action: 4 AP
-saving_throw: Willpower (see text)
+saving_throw: Focus (see text)
 spell_resistance: No
 description:
 ---

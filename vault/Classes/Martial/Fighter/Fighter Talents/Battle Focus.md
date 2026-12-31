@@ -2,7 +2,7 @@
 share: false
 prerequisite: 
 tags: ['Fighter-Talents', 'Fighter']
-description: When in battle you can attain a focused state granting you greater capabilities in battle. The first successful attack you make in a round grants you a state of Battle Focus; this state of Battle Focus lasts for one minute, and cannot be attained more than once without taking a short rest. While in Battle Focus you gain an additional +1 dodge bonus to AC, and a +1 bonus to Willpower saves, improving by 1 every 6 levels of fighter you possess. In addition the fighter may spend a reaction whenever he takes damage to reduce the damage by an amount equal to his levels in fighter, but each time the fighter does he reduces the duration of battle focus by 1 round.
+description: When in battle you can attain a focused state granting you greater capabilities in battle. The first successful attack you make in a round grants you a state of Battle Focus; this state of Battle Focus lasts for one minute, and cannot be attained more than once without taking a short rest. While in Battle Focus you gain an additional +1 dodge bonus to AC, and a +1 bonus to Intelligence, Focus, and Psyche saves, improving by 1 every 6 levels of fighter you possess. In addition the fighter may spend a reaction whenever he takes damage to reduce the damage by an amount equal to his levels in fighter, but each time the fighter does he reduces the duration of battle focus by 1 round.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

@@ -12,8 +12,8 @@ As a general rule of thumb the following can be applied to monsters:
 - Reduce any size bonuses/penalties for CMD/CMB to match the niche progression (1/2/3/4 rather than 1/2/4/8)
 - Add the concentration skill to the creature (add ranks as necessary if the creature would need to utilize it)
     - In the case of 3.5 this remains the same.
-- Subtract 1 from any skills that would be class skills for them, and add 2 for any skills the creature has ranks in.
-    - In the case of 3.5 class skills weren't existent, but creatures gained more skill points at first level, as such instead subtract 2 skill ranks from the skill and add +2 to a skill with a rank in it.
+- Subtract 3 from any class skills the creature has ranks in.
+    - In the case of 3.5 class skills weren't existent, but creatures gained more skill points at first level, as such instead subtract 2 skill ranks from the skill.
 - Increase the size of the hit dice used by 1 step (if already d12 simply add 1 more HP each level then).
 - Optional: If you wish to adjust things to be more in-line with Xolyn RPG you can modify their feats to work closer to their Xolyn RPG Variants, but we recognize this can be time-consuming.
 

@@ -67,7 +67,7 @@ Table: Companion
 - **Skill Ranks**: A companion gains 2+Int Modifier skill points per hit die.
 - **Hie Die**: All companions have a d8 hit die. Gaining average hit points plus 5. Hit die progresses at a rate of one hit die per SPB of the caster.
 - **Natural Armor**: Companion's selected form usually determines their natural armor as well as the rate it progresses.
-- **Saves**: A companion has a good save and a bad save, chosen from Willpower and Resilience at creation. It has ranks in its good save equal to its Hit Dice, and ranks in its bad save equal to half its Hit Dice (rounded down, minimum 1).
+- **Saves**: A companion’s saving throws use its ability scores. See [[Saving Throws]].
 - **Languages**: A companion begins understanding and speaking one language that the caster also speaks.
 - **Feats**: A companion begins with one feat, and gains another feat at every odd Hit Dice. A companion may gain any feat for which it qualifies.
 - **Ability Score Increase**: Just like player characters and monsters, a companion gains a permanent +1 inherent bonus to an ability score of the caster’s choice for every Hit Dice possessed plus an additional +1 every even hit dice. A single stat cannot have more than ½ the creature’s hit dice rounded up in inherent bonus for a single stat.
@@ -81,9 +81,6 @@ Table: Companion
 
 Aspects of the companion must first be determined. When you gain a companion either the spell or feature granting the companion will either grant, or allow the selection of a single form talent. This form talent is applied to the creature similar to a creature, but rather than modifying a creature it determines the shape and general form of the creature, along with any other abilities it might possess.
 
-### Saving Throws
-
-Choose which of Willpower and Resilience is the companion’s good save. The other is its bad save. Once this selection is made for the particular companion it cannot be changed.
 ## Ability Scores
 
 Companions gain a stat array of 16, 16, 12, 10, 10, 8 which may be distributed between their ability scores as desired.

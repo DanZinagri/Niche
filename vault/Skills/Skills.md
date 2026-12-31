@@ -19,13 +19,13 @@ Skill ranks are broken up into two types, physical and mental. At each level, yo
 
 [[Melee]], [[Ranged]], and [[Spellcraft]] are combat skills. They gain ranks as other skills do, but determine how well a creature attacks and defends rather than being used to make skill checks.
 
-Combat skill bonus = ranks + three times the ability modifier + 5 if trained + other modifiers
+Combat skill bonus = ranks + three times the ability modifier + other modifiers
 
 | Skill      | Ability                  | Used For                                                                  |
 | ---------- | ------------------------ | ------------------------------------------------------------------------- |
 | Melee      | Strength                 | Parrying, and overcoming the Parry of others                              |
 | Ranged     | Agility                  | Hitting with ranged attacks                                               |
-| Spellcraft | Casting ability modifier | Hitting with spells that make a ranged attack, and overcoming saving throws |
+| Spellcraft | Casting ability modifier | Hitting with spells that make a ranged attack                               |
 
 An ability that allows a creature to use a different ability modifier on attacks with a weapon, such as the Weapon Finesse feat, applies to the combat skill when using that weapon.
 
@@ -49,28 +49,11 @@ Rather than being limited by its total number of Hit Dice, a creature’s maximu
 
 Free ranks count towards this maximum.
 
-### Save Skills
-
-[[Willpower]] and [[Resilience]] are save skills. They determine how well a creature resists effects that call for a saving throw rather than being used to make skill checks. Resilience also covers acts of raw endurance, such as holding your breath. See [[Saving Throws]] for more information.
-
-Save skill bonus = ranks + three times the ability modifier + 5 if trained + other modifiers
-
-| Skill      | Ability   | Used For          |
-| ---------- | --------- | ----------------- |
-| Willpower  | Psyche    | Willpower saves   |
-| Resilience | Endurance | Resilience saves  |
-
-Save skills gain ranks as other skills do, by investing mental skill ranks into Willpower and physical skill ranks into Resilience. As with other skills, a creature can never have more ranks in a save skill than twice its total number of Hit Dice.
-
-A feat that changes the ability modifier of skills of your choice, such as Knowledge of Ages, cannot be used to select a save skill or a combat skill.
-
-### Trained Vs Untrained
-
-Once a rank has been put into a skill it is now considered a trained skill. If you have a rank in a skill you gain a training bonus of +2 to that skill as long as it has at least a single rank invested in it. Some skills require you to be trained to be used, or achieve beyond a basic value of 10 on their result.
+A feat that changes the ability modifier of skills of your choice, such as Knowledge of Ages, cannot be used to select a combat skill.
 
 ### Skill Checks
 
-When a character uses a skill they must roll to determine their success or degree of success. When making a skill check you roll 1d20 plus your skill ranks as well as the associated ability score modifier of that skill to the roll. If you are trained you add your +2 bonus to the skill as well as any other miscellaneous bonuses such as from skill feats.
+When a character uses a skill they must roll to determine their success or degree of success. When making a skill check you roll 1d20 plus your skill ranks as well as the associated ability score modifier of that skill to the roll, as well as any other miscellaneous bonuses such as from skill feats. A character does not need to have ranks in a skill to use it.
 
 Depending on the skill used success is measured in different ways, but as long as your skill check matches or exceeds the DC the skill check is considered a success.
 

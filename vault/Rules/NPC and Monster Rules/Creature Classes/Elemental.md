@@ -95,7 +95,7 @@ At 2nd level, an elemental gains access to magic spells and talents. Spells lear
 
 ### Elemental Trait
 
-At 3rd level, and every 3 levels thereafter, the elemental gains one of the following traits. Unless otherwise specified each of these traits may only be taken once. Talents that call for a saving throw have a save penalty of three times the elemental’s Psyche modifier + half its hit dice.
+At 3rd level, and every 3 levels thereafter, the elemental gains one of the following traits. Unless otherwise specified each of these traits may only be taken once. Talents that call for a saving throw have a save penalty of three times the elemental’s Psyche modifier.
 
 - Deadly Body: Creatures striking the elemental with unarmed strikes or natural weapons take 1d6 elemental damage matching the elemental’s damage type; this damage improves by 1d6 at 5th level and every 5 levels thereafter. This talent may be taken an additional time, allowing this ability to extend to all non-reach melee weapon attacks made against the elemental.
 - Elemental Aura: The crackling energy of the elemental flares and strikes randomly around the elemental granting them a 5 foot aura of damage matching the elemental’s damage type. The elemental aura deals 1d4 damage, improving by one step for every 5 levels of elemental. This talent may be taken an additional time at 9th level, and again at 15th, improving the area of the aura by 5 feet each time, to a maximum of 15 feet.

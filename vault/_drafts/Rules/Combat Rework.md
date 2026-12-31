@@ -68,7 +68,7 @@ Actions and gear:
 
 Saves as skills:
 
-21. **Willpower (first named Mental) and Resilience are now skills**, and Physical is gone. They work like combat skills: ranks + three times the ability modifier + 5 if trained. They gain ranks from normal skill ranks (items 76 and 77).
+21. **Willpower (first named Mental) and Resilience are now skills**, and Physical is gone. They work like combat skills: ranks + three times the ability modifier (the + 5 if trained was dropped later). They gain ranks from normal skill ranks (items 76 and 77).
 22. **Maneuvers are resisted with MSB.** They were the main use of Physical saves, and still roll a d20 while Dodge is a percentage, so Dodge couldn't replace them directly. MSB(Agi) lets a creature use Agility in place of Strength.
 23. **Undead and constructs are immune to more.** They were immune to Resilience(End) but not Resilience(Psy). As there is only one Resilience now, they are immune to all of it.
 24. Analytical Mind (Intelligence for Willpower) is new, and is now a skill feat. Force of Personality and Force of Spirit are gone (item 71).

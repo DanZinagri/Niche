@@ -6,7 +6,7 @@ onset_time: 10 minutes
 onset_effect: New save vs alcohol addiction with +4 alchemical bonus
 duration: 1 hour
 dc: 
-save_type: Resilience
+save_type: Endurance
 price: 1 gp
 tags:
   - Drugs

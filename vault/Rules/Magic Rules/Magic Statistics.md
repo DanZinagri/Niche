@@ -67,7 +67,7 @@ When gaining levels in a class that allows for the choice of casting ability mod
 
 ### Spell Prowess Bonus
 
-Spell Prowess Bonus (SPB) is a representation of one level in casting classes. Similar to Martial Prowess Bonus (MPB) this helps determine a portion of the scaling on spells and abilities between classes. The strength of a spell against a creature’s saves is instead determined by the caster’s Spellcraft (see below).
+Spell Prowess Bonus (SPB) is a representation of one level in casting classes. Similar to Martial Prowess Bonus (MPB) this helps determine a portion of the scaling on spells and abilities between classes. The strength of a spell against a creature’s saves is instead determined by the caster’s casting ability modifier (see below).
 
 ### Resolving Spells
 
@@ -79,7 +79,7 @@ A spell that affects an unwilling creature is usually resolved in one of three w
 
 ### Spell Save Penalty
 
-When a spell calls for a saving throw the caster does not roll. Instead each target rolls the appropriate saving throw, reduced by the save penalty of the spell. The save penalty of a spell is three times the caster’s casting ability modifier + half the caster’s ranks in Spellcraft. See [[Saving Throws]] for more information.
+When a spell calls for a saving throw the caster does not roll. Instead each target rolls the appropriate saving throw, reduced by the save penalty of the spell. The save penalty of a spell is three times the caster’s casting ability modifier. See [[Saving Throws]] for more information.
 
 If a spell lingers for multiple turns, the target attempts a new saving throw each additional round if the spell calls for or allows additional saving throws against its effect, unless specified otherwise.
 

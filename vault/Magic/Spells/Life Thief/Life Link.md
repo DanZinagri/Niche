@@ -7,7 +7,7 @@ target: One creature
 share: 
 duration: 10 minutes per BCB
 range: Close
-saving_throw: Resilience negates
+saving_throw: Endurance negates
 keyword: 
 tags:
   - Spell-Talents

@@ -5,7 +5,7 @@ prerequisite: Sneak Attack
 tags:
   - Rogue-Talent
   - Rogue
-description: When a creature is damaged by the rogue’s sneak attack she may spend 1 stamina to force it to make a Willpower save. On a failure the creature is rendered mute for 1 round, plus an additional round per degree of failure.
+description: When a creature is damaged by the rogue’s sneak attack she may spend 1 stamina to force it to make a Psyche save. On a failure the creature is rendered mute for 1 round, plus an additional round per degree of failure.
 special:
 ---
 ```dataviewjs

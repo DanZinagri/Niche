@@ -12,7 +12,7 @@ Target: One Creature
 Duration: Concentration or 1 minute per BCB(see description) (Dismissible)
 Range: Touch
 Action: 4 AP
-Saving Throw: Resilience
+Saving Throw: Endurance
 Spell Resistance: Yes
 Description: |-
   You can change the form of yourself or a touched willing creature for as long as you concentrate or you can spend a spell point to allow the spell to continue without concentration for 1 minute per BCB; and may dismiss the spell as a 3 AP action.

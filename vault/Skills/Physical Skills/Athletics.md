@@ -72,7 +72,7 @@ The DC to swim is dependent upon the conditions of the water with calm water bei
 |Rough water|15|
 |Stormy water|20|
 
-Each hour that you are swimming, you must make a DC 20 Resilience save or take 1d6 points of nonlethal damage from fatigue.
+Each hour that you are swimming, you must make a DC 20 Endurance save or take 1d6 points of nonlethal damage from fatigue.
 
 #### Swim Speed
 

@@ -78,7 +78,7 @@ At 3rd level, and every 3 levels thereafter, the eldritch knight treats her SPB 
 At 4th level, Once per day, plus an additional time per day for every 2 levels of Eldritch Knight she possesses, the Eldritch Knight may convert one spell point or stamina point into a mystic pool point. The eldritch knight may use this ability as 4 AP action.
 ## Eldritch Parry (Ki)
 
-At 5th level, an eldritch knight once per round may spend a reaction to turn aside a single hostile spell targeting her with her weapon, in place of her defenses or saving throw. Her chance to succeed is 50 + her Melee skill bonus - the save penalty of the spell - 15, to a maximum of 75%. On a success, the spell is treated as if it had missed, or the eldritch knight had made a successful saving throw. If she succeeds by two degrees of success or more the spell is instead completely negated and dispelled.
+At 5th level, an eldritch knight once per round may spend a reaction to turn aside a single hostile spell targeting her with her weapon, in place of her defenses or saving throw. Her chance to succeed is 50 + her Melee skill bonus - the save penalty of the spell - half of the caster’s ranks in Spellcraft - 15, to a maximum of 75%. On a success, the spell is treated as if it had missed, or the eldritch knight had made a successful saving throw. If she succeeds by two degrees of success or more the spell is instead completely negated and dispelled.
 ## Invigorating Magic
 
 At 6th level, when the Eldritch Knight casts a spell with himself as the target, or is one of the creatures affected by the spell, the Eldritch Knight gains a number of temporary hit points equal to his SPB. These temporary hit points do not stack with themselves, but last for 1 minute.

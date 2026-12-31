@@ -84,7 +84,7 @@ Items never raise ability scores. A character's power comes from their own advan
 
 Every skill, including combat and save skills, uses the same formula:
 
-Skill bonus = ability score + 2 for each rank + 5 if trained + other modifiers
+Skill bonus = ability score + 2 for each rank + other modifiers
 
 ## Skill Ranks
 
@@ -126,15 +126,15 @@ A skill check is a percentile check. A skill with an opponent compares the two b
 
 These are the conversions the prototype game already uses. As a set of difficulties:
 
-| Difficulty | Old DC | Chance       | Average and Untrained | 45, Trained at 1st | 60, Every Rank at 10th |
+| Difficulty | Old DC | Chance       | Average, No Ranks     | 45, 1 Rank at 1st  | 60, Every Rank at 10th |
 | ---------- | ------ | ------------ | --------------------- | ------------------ | ---------------------- |
-| Easy       | 10     | 20 + skill   | 50%                   | 72%                | 105%                   |
-| Moderate   | 15     | 10 + skill   | 40%                   | 62%                | 95%                    |
-| Hard       | 20     | Skill        | 30%                   | 52%                | 85%                    |
-| Very Hard  | 30     | Skill - 20   | 10%                   | 32%                | 65%                    |
-| Heroic     | 40     | Skill - 40   | 0%                    | 12%                | 45%                    |
+| Easy       | 10     | 20 + skill   | 50%                   | 67%                | 100%                   |
+| Moderate   | 15     | 10 + skill   | 40%                   | 57%                | 90%                    |
+| Hard       | 20     | Skill        | 30%                   | 47%                | 80%                    |
+| Very Hard  | 30     | Skill - 20   | 10%                   | 27%                | 60%                    |
+| Heroic     | 40     | Skill - 40   | 0%                    | 7%                 | 40%                    |
 
-- **Taking 10** becomes treating the roll as 50, and **taking 20** becomes treating it as 25 **(my numbers)**. An average untrained character still passes DC 10 by taking 10, and DC 20 by taking 20.
+- **Taking 10** becomes treating the roll as 50, and **taking 20** becomes treating it as 25 **(my numbers)**. An average character with no ranks still passes DC 10 by taking 10, and DC 20 by taking 20.
 - **Feint** is 50 + your Bluff - the target's Sense Motive, with -20 against animals (it was -8). It grants an extra attack for every full 10 rolled below the chance, in place of every 5 on the old check. The prototype already plays this way.
 - **Moving past an enemy** with Acrobatics is 40 + your Acrobatics - the enemy's Melee bonus **(my number)**. This takes the place of the roll against MSB + 5.
 - **Skill feats** can then be made stronger, as you suggested. A +2 would be +10 at the usual rate. The prototype uses +5 for now, so +10 is worth trying.
@@ -155,7 +155,7 @@ Chance = 50 + your Melee bonus - the target's Melee bonus
 | Rule                      | Now                                                | Draft                                           |
 | ------------------------- | -------------------------------------------------- | ----------------------------------------------- |
 | Dodge                     | 30 + three times the Agility modifier              | Agility score                                   |
-| Combat and save skills    | Ranks + three times the modifier + 5 if trained    | Score + 2 for each rank + 5 if trained          |
+| Combat and save skills    | Ranks + three times the modifier                   | Score + 2 for each rank                         |
 | Chance to hit, ranged     | 50 + Ranged                                        | 20 + Ranged                                     |
 | Parry                     | 30 + your Melee - the attacker's Melee             | No change                                       |
 | Saving throw              | 50 + save skill - save penalty                     | No change                                       |
@@ -261,7 +261,7 @@ Creature arrays, before racial bonuses:
    | Now   | 45% | 48% | 51%  | 60%  | 66%  | 75%  |
    | Draft | 45% | 55% | 60%  | 70%  | 85%  | 95%  |
 
-   Sense Motive now grows too. With every rank and an average Focus raised a little, it lowers Dodge by about 7 at 1st level, 12 at 10th, 17 at 20th, and 27 at 40th. Untrained it lowers Dodge by 6, so everyone's Dodge is a little lower than the table.
+   Sense Motive now grows too. With every rank and an average Focus raised a little, it lowers Dodge by about 6 at 1st level, 11 at 10th, 16 at 20th, and 26 at 40th. With no ranks it lowers Dodge by 6, so everyone's Dodge is a little lower than the table.
 2. **Ranged attacks hit more often** by the same amounts, which also adds critical hits above 100%.
 3. **Neglected saves get worse.** A caster's highest score against a target with an average score and no ranks:
 

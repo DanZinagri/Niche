@@ -55,7 +55,7 @@ At 5th level and every 5 levels thereafter the barbarian’s bonus to attacks in
 
 At 1st level, a barbarian becomes more sturdy than others treating their Endurance as 2 higher points per level of barbarian he possesses for the purposes of determining when he dies from hit point damage.
 
-In addition the barbarian gains a +1 class bonus to Resilience and Athletics improving by +1 at 4th level and every 4 thereafter.
+In addition the barbarian gains a +1 class bonus to Endurance saves and Athletics improving by +1 at 4th level and every 4 thereafter.
 ## Battle Scars
 
 At 2nd level, the barbarian’s body has hardened from past battles gaining a +1 natural armor bonus (or increases his existing natural armor by an equal amount). In addition the barbarian reduces the damage he takes from bleed by 1 for any ongoing bleed effects on himself. This natural armor and bleed reduction increases by an additional 1 at 5th level and every 5 levels thereafter.
@@ -69,7 +69,7 @@ For a complete listing of barbaric paths see Table: [[Barbarian Talents]].
 At 3rd level a barbarian learns to channel his rage in new and destructive ways. While raging the barbarian gains a pool of fury equal to his 1+Endurance modifier (minimum 2). This pool empties at the end of a rage and fills each time the barbarian enters a new rage. The barbarian may spend 1 stamina as a move action on his turn to refill his Fury pool without requiring him to enter a new rage.
 ## Aggression
 
-At 3rd level and every 3 levels thereafter the barbarian gains an aggression allowing him to tap further into the potential of his rage and fury. Unless otherwise noted aggressions can only be used if the barbarian is raging.  At 10th level the barbarian gains an additional aggression. If an Aggression talent calls for a saving throw its save penalty is three times the barbarian’s Endurance modifier + half his class level unless specified otherwise. They may add the enhancement bonus of a wielded weapon to this save penalty.
+At 3rd level and every 3 levels thereafter the barbarian gains an aggression allowing him to tap further into the potential of his rage and fury. Unless otherwise noted aggressions can only be used if the barbarian is raging.  At 10th level the barbarian gains an additional aggression. If an Aggression talent calls for a saving throw its save penalty is three times the barbarian’s Endurance modifier unless specified otherwise. They may add the enhancement bonus of a wielded weapon to this save penalty.
 
 For a complete listing of aggressions see Table: [[Aggressions]].
 ## Barbaric Bond

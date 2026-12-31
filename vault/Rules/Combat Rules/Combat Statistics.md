@@ -109,7 +109,7 @@ A creature that is Flat-Footed cannot Dodge, but may still Parry and Block. A cr
 
 The enhancement bonus of a weapon counts as both Dodge Reduction and Parry Reduction, as does the enhancement bonus of an implement when making an attack with a spell. Some weapons are harder to avoid and list an additional amount, which is added to this.
 
-Half of the attacker’s [[Sense Motive]] skill bonus (rounded down, minimum 0) also counts as Dodge Reduction on any attack it makes, including attacks with a spell. This does not apply to area effects.
+Three times the attacker’s Focus modifier (minimum 0) also counts as Dodge Reduction on any attack it makes, including attacks with a spell. This does not apply to area effects.
 
 ### Dodge
 
@@ -241,9 +241,9 @@ The condition of a corpse is largely up to the GM as to how brutal a death may h
 
 ### Stabilizing
 
-When a creature is a -1 or lower but not yet dead they are considered dying until they are stabilized. At the start of their turn they must make a DC 15 Resilience save to stabilize. The DC increases by the number of negative hit points they are currently at. A creature that is stable is no longer dying, and as such will not lose additional hit points each round, and does not need to make further Resilience saves to stabilize. If the creature fails this save they remain dying and lose 1 hit point as usual.
+When a creature is a -1 or lower but not yet dead they are considered dying until they are stabilized. At the start of their turn they must make a DC 15 Endurance save to stabilize. The DC increases by the number of negative hit points they are currently at. A creature that is stable is no longer dying, and as such will not lose additional hit points each round, and does not need to make further Endurance saves to stabilize. If the creature fails this save they remain dying and lose 1 hit point as usual.
 
-If a stable creature at negative hit points takes damage, they are no longer stable and begin dying again, requiring Resilience saves to become stable again on their turn.
+If a stable creature at negative hit points takes damage, they are no longer stable and begin dying again, requiring Endurance saves to become stable again on their turn.
 
 Other creatures may attempt to assist the dying character and stabilize them with a DC 15 Medic Check.
 

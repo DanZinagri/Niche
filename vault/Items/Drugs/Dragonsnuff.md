@@ -6,7 +6,7 @@ onset_time: []
 onset_effect: None
 duration: 1 minute per HD
 dc: 13 + ½ HD
-save_type: Resilience
+save_type: Endurance
 price: 20 gp per HD^2
 tags:
   - Drugs

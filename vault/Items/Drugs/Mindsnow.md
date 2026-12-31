@@ -6,7 +6,7 @@ onset_time:
 onset_effect: 1 temp SP
 duration: 2 hours
 dc: 14
-save_type: Resilience
+save_type: Endurance
 price: 50 gp
 tags:
   - Drugs

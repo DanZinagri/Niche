@@ -7,7 +7,7 @@ target: One creature per BCB, no two of which can be more than 30 feet apart.
 share: 
 duration: Concentration or 1 minute per BCB
 range: Close
-saving_throw: Resilience negates
+saving_throw: Endurance negates
 keyword: 
 tags:
   - Spell-Talents

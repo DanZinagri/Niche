@@ -8,7 +8,7 @@ Onset_Time: "1d4 days"
 Onset_Effect: "-4 penalty to all Agility-based skill checks."
 Cure: "Incurable(see note)"
 Frequency: "4/day"
-Save_Type: "Resilience"
+Save_Type: "Endurance"
 Effect: "The creature becomes staggered for 1 round, and gains the effects of the entangled condition for 1 minute thereafter. **Note**: Tremor is incurable and requires a form of magical treatment to remove."
 ---
 ```dataviewjs

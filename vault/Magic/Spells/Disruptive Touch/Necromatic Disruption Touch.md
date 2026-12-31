@@ -5,7 +5,7 @@ fileClass:
 prerequisite: Disruptive Touch
 share: 
 target: Creature Touched (see text)
-saving_throw: Resilience negates (see text)
+saving_throw: Endurance negates (see text)
 tags:
   - Spell-Talents
   - General-Disruptive-Touch

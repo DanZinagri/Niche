@@ -27,10 +27,6 @@ You can attempt to determine if a creature’s behavior is unnatural and being c
 
 See the “Pass Secret Message” ability of the bluff skill.
 
-### Attacking
-
-You can read how a creature is about to move. When you make an attack, half of your Sense Motive skill bonus (rounded down, minimum 0) is added to its Dodge Reduction. Bonuses that only apply to certain Sense Motive checks do not count. See [[Combat Statistics]] for more information.
-
 ## Action/Retry
 
 Gaining information with Sense motive takes 1 minute, though does not take an action when used against a Bluff check such as a Bluff check made to feint.

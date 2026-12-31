@@ -67,7 +67,7 @@ A sorcerer gains a magic talent according to their talents column (gaining ¾ of
 
 ## Bloodline (Su)
 
-At 1st level, a sorcerer unlocks the power of his bloodline, a representation of innate magic gained through ritual or familial lineage that the sorcerer has learned to tap into. The sorcerer selects a single bloodline, the bloodline determines much about the sorcerer’s capabilities and progression going as far as changing his BCB, free ranks in Melee and Ranged, and even Hit dice. These are each listed on the selected bloodline, and apply immediately to the sorcerer upon acquisition. If a bloodline power calls for a saving throw its save penalty is three times his CAM + half his SPB; the sorcerer may add any enhancement bonuses from his implement to this save penalty.
+At 1st level, a sorcerer unlocks the power of his bloodline, a representation of innate magic gained through ritual or familial lineage that the sorcerer has learned to tap into. The sorcerer selects a single bloodline, the bloodline determines much about the sorcerer’s capabilities and progression going as far as changing his BCB, free ranks in Melee and Ranged, and even Hit dice. These are each listed on the selected bloodline, and apply immediately to the sorcerer upon acquisition. If a bloodline power calls for a saving throw its save penalty is three times his CAM; the sorcerer may add any enhancement bonuses from his implement to this save penalty.
 
 For a complete listing of sorcerer bloodlines, see [[Sorcerer Bloodlines]]
 
@@ -80,7 +80,7 @@ At 1st level, a sorcerer gains his bloodline’s bloodline trait. A bloodline tr
 
 ## Bloodline Boon (Su)
 
-At 2nd level and every 2 levels thereafter, the sorcerer may select a bloodline boon. These boons are selected from either from the table of general sorcerer bloodline boons, or boons granted by their specific bloodline. If a bloodline boon calls for a saving throw its save penalty is three times his Psyche modifier + half his SPB; the sorcerer may add any enhancement bonuses from his implement to this save penalty.
+At 2nd level and every 2 levels thereafter, the sorcerer may select a bloodline boon. These boons are selected from either from the table of general sorcerer bloodline boons, or boons granted by their specific bloodline. If a bloodline boon calls for a saving throw its save penalty is three times his Psyche modifier; the sorcerer may add any enhancement bonuses from his implement to this save penalty.
 
 For a complete listing of general bloodline boons, see [[List of General Sorcerer Bloodline Boons]]
 

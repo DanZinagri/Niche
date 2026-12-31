@@ -124,7 +124,7 @@ Once you’ve selected your class you will need to note down any class features 
 
 ## Allocate Skill Ranks:
 
-At each level you gain two types of skill ranks. You gain physical skill ranks equal to 1 + the highest of your Strength, Endurance, or Agility modifier, and mental skill ranks equal to 1 + the highest of your Intelligence, Focus, or Psyche modifier. You always gain at least 2 of each. Physical ranks can only be spent on physical skills, and mental ranks on mental skills. A single skill cannot have more skill ranks in it than twice your character’s level, as such even if a character had 5 physical skill ranks to allocate, they would need to allocate those ranks among at least 3 skills at level 1 as each cannot go above 2. See the [[Skills]] page for more information. Once a skill has a rank in it, it is considered a trained skill, granting the character a +2 bonus to the related skill. In addition note your class’s features as some classes may grant additional skill ranks in a specific skill, usually this skill is thematic or vital to the operation of the class.
+At each level you gain two types of skill ranks. You gain physical skill ranks equal to 1 + the highest of your Strength, Endurance, or Agility modifier, and mental skill ranks equal to 1 + the highest of your Intelligence, Focus, or Psyche modifier. You always gain at least 2 of each. Physical ranks can only be spent on physical skills, and mental ranks on mental skills. A single skill cannot have more skill ranks in it than twice your character’s level, as such even if a character had 5 physical skill ranks to allocate, they would need to allocate those ranks among at least 3 skills at level 1 as each cannot go above 2. See the [[Skills]] page for more information. In addition note your class’s features as some classes may grant additional skill ranks in a specific skill, usually this skill is thematic or vital to the operation of the class.
 
 ## Choose Feats:
 
@@ -134,7 +134,7 @@ At each level you gain two types of skill ranks. You gain physical skill ranks e
 
 - **Skill Feat**: A skill feat is a category of feat that grants a character additional prowess and versatility in a skill. At first level a character must select a single skill feat, and usually this choice would be in a skill that is important to your character’s function; such as for example stealth for a rogue, or concentration for a caster. Many skill feats also grant additional bonuses based on how many ranks a character has in a skill, granting additional bonuses as they level.
 - **Racial Feat**: A racial feat is a feat that only your race or lineage may take. These usually represent a focus on a physical trait or cultural training you may have that would be beneficial to your progression. Additionally a character may choose mixed heritage or mixed blood race feats; these feats must be selected at first level, and cost a feat, but grant a character access to additional options in their feats as they level, and allow for unique combinations such as a Human-Elf hybrid, or simply a hybrid between Wood elf and High Elf.
-- **Two Any Feats**: These slots may be taken up by any feat of the character’s choice that they qualify for, general, martial, combat, race, skill, and so on. These are usually important feat slots as they can help a character progress in many different ways and grant a lot of flexibility. This is a good place to choose a feat that lets a character use a different ability score than normal. For example, Weapon Finesse allows a character to use Agility in place of Strength for the Melee skill with certain weapons, and Analytical Mind uses Intelligence in place of Psyche for Willpower saves.
+- **Two Any Feats**: These slots may be taken up by any feat of the character’s choice that they qualify for, general, martial, combat, race, skill, and so on. These are usually important feat slots as they can help a character progress in many different ways and grant a lot of flexibility. This is a good place to choose a feat that lets a character use a different ability score than normal. For example, Weapon Finesse allows a character to use Agility in place of Strength for the Melee skill with certain weapons, and Analytical Mind uses Intelligence in place of Psyche for Psyche saves.
 
 **Drawbacks (Optional)**: A character may also take a [[Drawbacks/Drawbacks|drawback]], which has both a downside and a benefit. This doesn’t cost a feat.
 
@@ -156,9 +156,7 @@ All character start with 100 gp and, each character begins play with a single ba
 
 ## Determining Saving Throws:
 
-Saving throws are determined by two skills. [[Willpower]] uses Psyche and [[Resilience]] uses Endurance, though certain feats allow a different ability score to be used.
-
-Mental skill ranks may be spent on Willpower, and physical skill ranks on Resilience. This is up to personal choice and a character’s confidence in their saving throws based on their stats. See [[Saving Throws]] for how a save is made.
+Saving throws use your ability scores. Each effect lists the ability score used to resist it, and your chance to succeed is based on three times its modifier. Every ability score except Agility has a save, so spreading out your ability scores leaves you with fewer weaknesses. See [[Saving Throws]] for how a save is made.
 
 ## Determine Initiative, Defenses, and Combat Skills:
 

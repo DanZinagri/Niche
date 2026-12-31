@@ -6,12 +6,12 @@ onset_time: 1 minute
 onset_effect: -1 on Agility-based skills, 1 lethal damage converted to nonlethal on next 10 hits
 duration: 4 hours
 dc: 12
-save_type: Resilience
+save_type: Endurance
 price: 15 gp
 tags:
   - Drugs
 effect: +2 alchemical bonus vs pain
-side_effects: -2 Resilience saves
+side_effects: -2 Endurance saves
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

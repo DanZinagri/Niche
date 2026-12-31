@@ -3,10 +3,10 @@ name: Courage Balm
 share: true
 type: Contact
 onset_time: 1 minute
-onset_effect: -2 Willpower saves vs. illusion
+onset_effect: -2 Focus saves vs. illusion
 duration: 1 hour, or 2d4 minutes
 dc: 13
-save_type: Resilience
+save_type: Endurance
 price: 12 gp
 tags: ['Drugs']
 effect: Suppress Shaken, reduce Frightened to Shaken

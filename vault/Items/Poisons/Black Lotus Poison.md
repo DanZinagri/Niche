@@ -6,7 +6,7 @@ onset_effect: 2d6 nature damage
 Frequency: 1/minute for 6 minutes
 Effect: 1d6 End damage
 Cure: 2 saves
-save_type: Resilience
+save_type: Endurance
 Price: 2,600 gp
 tags:
   - Poison

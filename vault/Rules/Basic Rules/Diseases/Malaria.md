@@ -8,7 +8,7 @@ Onset_Time: "1d6 days"
 Onset_Effect: "1d4+1 nonlethal damage and the subject becomes fatigued."
 Cure: "2 consecutive saves"
 Frequency: "1/day"
-Save_Type: "Resilience"
+Save_Type: "Endurance"
 Effect: "The creature takes 1d2+1 Str and 1d4 End damage and is exhausted for 1 hour."
 ---
 ```dataviewjs

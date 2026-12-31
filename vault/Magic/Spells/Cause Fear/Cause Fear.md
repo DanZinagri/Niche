@@ -11,7 +11,7 @@ Target: One Living Creature.
 Duration: 1d4 rounds or 1 round.
 Range: Close
 Action: 4 AP
-Saving Throw: Willpower negates
+Saving Throw: Psyche negates
 Spell Resistance: Yes
 Description: You may spend a spell point to cause a creature to become frightened for 1d4 rounds. A creature that succeeds at its save by less than one degree instead becomes shaken for 1 round. Failing the save by one degree or more causes the effect to last 1d4+1 increasing by an additional +1 per additional degree of failure.
 ---

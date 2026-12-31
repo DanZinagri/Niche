@@ -62,7 +62,7 @@ At 3rd level and every 3 levels thereafter the Steel Savage gains access to addi
 See [[Steel Savage Aggressions]] for a listing of Aggression available to the Steel Savage.
 ## Steel Body
 
-At 3rd level, the Steel Savage learns to further enhance his durability, adding his levels in Steel Savage to his maximum hit points. In addition while in a Steel Rage the Steel Savage gains a +1 Bonus to Physical and Reliance Saves, improving by an additional +1 for every 5 levels in Steel Savage you possess.
+At 3rd level, the Steel Savage learns to further enhance his durability, adding his levels in Steel Savage to his maximum hit points. In addition while in a Steel Rage the Steel Savage gains a +1 Bonus to Strength and Endurance saves, improving by an additional +1 for every 5 levels in Steel Savage you possess.
 ## Steel Fury
 
 At 4th level, while in a Steel Rage, anytime the steel savage uses an ability that would reduce the duration of battle focus, and by extension the Steel Rage,  the Steel Savage may instead use his Fury pool to pay for the ability, spending 1 fury per round the ability would cost.
@@ -79,7 +79,7 @@ At 6th level, the Steel Savage gains one of the following benefits based on the 
 - Unarmored Focus: The Steel Savage gains the Second Skin fighter talent even if he would not meet the prerequisites.
 ## Steel Mind
 
-At 8th level, the Steel Savage may also apply his bonus to Physical and Resilience saves from Steel Body to his Willpower saves. In addition, whenever the Steel Savage succeeds at a Willpower save he gains a number of temporary hit points equal to his Steel Savage level until the start of his next turn.
+At 8th level, the Steel Savage may also apply his bonus to Strength and Endurance saves from Steel Body to his Intelligence, Focus, and Psyche saves. In addition, whenever the Steel Savage succeeds at an Intelligence, Focus, or Psyche save he gains a number of temporary hit points equal to his Steel Savage level until the start of his next turn.
 ## Cold Steel Vengeance (Ki)
 
 At 9th level, once per Steel Rage when a creature successfully strikes the Steel Savage during a steel rage the Steel Savage may choose to spend 1 fury as a reaction to mark the target as his target of vengeance causing them to take cold damage equal to his Endurance modifier (minimum 1). Once a creature has been marked as his target of vengeance the Steel Savage deals additional cold damage equal to his Endurance modifier (minimum 1) on all attacks made with weapons against the target for the duration of his Steel Rage; this additional damage is not multiplied on a critical hit. The mark ends when the Steel Rage ends or the target is reduced to 0 or fewer hit points.

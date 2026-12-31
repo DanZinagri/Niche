@@ -1,31 +1,42 @@
 ---
 share: true
 ---
-Many abilities or magical attacks target a creature’s other statistics rather than their defenses, and instead attack them more directly. A character resists these with a Willpower or Resilience saving throw, each of which is a skill. When a spell or ability calls for a saving throw, the target makes a percentile check to resist it. The creature using the spell or ability does not roll.
+Many abilities or magical attacks target a creature’s other statistics rather than their defenses, and instead attack them more directly. A creature resists these with a saving throw, made with one of its ability scores. When a spell or ability calls for a saving throw, the target makes a percentile check to resist it. The creature using the spell or ability does not roll.
 
 Effects that a creature would avoid by moving out of the way use Dodge instead of a saving throw (see [[Combat Statistics]]). Maneuvers are resisted with a creature’s MSB (see [[Maneuvers]]).
 
 ### Saving Throw Types
 
-#### Willpower
+An effect lists the ability score used to resist it, such as an Endurance save.
 
-These saves measure your ability to bypass trickery, or resist effects that attempt to attack the mind and change perception of the world. Willpower saves use the [[Willpower]] skill, which is based on Psyche.
+| Save         | Resists                                                              |
+| ------------ | -------------------------------------------------------------------- |
+| Strength     | Being held, lifted, crushed, slowed, or knocked down                 |
+| Endurance    | Poison, disease, drugs, decay, fatigue, bodily change, and exertion  |
+| Intelligence | Confusion, and having your thoughts read or muddled                  |
+| Focus        | Illusions, sleep, and being blinded or thrown off balance            |
+| Psyche       | Fear, control, and anything that acts on the will or the soul        |
 
-#### Resilience
-
-These represent your ability to shrug off and push through effects that both attack your vital lifeforce but also your sense of sense or sanity. Resilience is effectively one's Physical or Mental fortitude and ability to persist. Resilience saves use the [[Resilience]] skill, which is based on Endurance.
+There is no Agility save, as Agility is used to Dodge. Magic that affects an unwilling creature and fits none of these uses Psyche.
 
 ### Determining Saving Throw Value
 
 A creature’s chance to succeed at a saving throw is:
 
-50 + the bonus of the matching save skill - the save penalty of the effect
+50 + three times the ability modifier of the save - the save penalty of the effect + other modifiers
 
-A creature’s chance to succeed at a saving throw can never be higher than 75%.
+A chance of 100% or more always succeeds, and a chance of 0% or less always fails.
 
-The bonus of a save skill is its ranks + three times the ability modifier + 5 if trained + other modifiers. See the [[Skills]] page for how a creature gains ranks in its save skills.
+Some feats allow a creature to use a different ability modifier for a saving throw, such as Analytical Mind.
 
-Some feats allow a creature to use a different ability modifier for a save skill, such as Analytical Mind.
+### Exertion
+
+Endurance saves are also used for acts of raw endurance:
+
+- Running for a long time. See [[Actions In Combat]].
+- Going without food or water, holding your breath, and extreme weather. See [[Environment Rules]].
+- Swimming for hours. See [[Athletics]].
+- Stabilizing yourself when dying. See [[Combat Statistics]].
 
 ### Save Penalty
 
@@ -33,9 +44,9 @@ The strength of a spell or ability is represented by its save penalty, which is 
 
 | Source                              | Save Penalty                                                                             |
 | ----------------------------------- | ---------------------------------------------------------------------------------------- |
-| Spells                              | Three times the caster’s casting ability modifier + half the caster’s Spellcraft ranks   |
-| Special ability of a class          | Three times the ability modifier used by the ability + half your class level             |
-| Special ability of a creature       | Three times the ability modifier used by the ability (usually Endurance) + half its hit dice |
+| Spells                              | Three times the caster’s casting ability modifier                                        |
+| Special ability of a class          | Three times the ability modifier used by the ability                                     |
+| Special ability of a creature       | Three times the ability modifier used by the ability (usually Endurance)                 |
 | An effect that lists a DC           | Twice the amount the DC exceeds 10                                                       |
 
 Other modifiers may exist to boost a saving throw or save penalty.

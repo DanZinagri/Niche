@@ -8,7 +8,7 @@ Onset_Time: "1d4-1 days (minimum 1)"
 Onset_Effect: "1d4 End damage damage and the subject gains the sciekend condition."
 Cure: "4 saves"
 Frequency: "2/day"
-Save_Type: "Resilience"
+Save_Type: "Endurance"
 Effect: "1d4 End damage, nauseated condition for 1 minute, and the creature will require an additional ½ gallon of water to avoid dehydration."
 ---
 ```dataviewjs

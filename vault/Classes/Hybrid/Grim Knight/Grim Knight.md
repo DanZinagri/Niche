@@ -83,7 +83,7 @@ At 2nd level, the grim knight may spend 2 points of his ki pool as a 3 AP action
 This ability may be treated as a spell to be used with spellstrike or any ability that would allow the Grim Knight to cast the Disruptive Touch spell.
 ## Dark Gift (Ex/Su)
 
-At 2nd level and every 2 levels thereafter the Grim Knight gains a dark gift that he qualifies for. If a dark gift calls for a saving throw its save penalty is three times his casting ability modifier + half his SPB, adding any enhancement bonuses from his implement. Abilities that call for ki may be instead utilized by spending 1 point from his mystic pool if he does not yet possess a ki pool. Additional Darf Gifts can be taken using the Extra Talent feat.
+At 2nd level and every 2 levels thereafter the Grim Knight gains a dark gift that he qualifies for. If a dark gift calls for a saving throw its save penalty is three times his casting ability modifier, adding any enhancement bonuses from his implement. Abilities that call for ki may be instead utilized by spending 1 point from his mystic pool if he does not yet possess a ki pool. Additional Darf Gifts can be taken using the Extra Talent feat.
 
 For a complete listing of dark gifts, see [[List of Dark Gifts]]
 ## Ki Pool (Su)
@@ -130,13 +130,13 @@ In addition the grim knight gains access to the following list of special traits
 - **Undead Will:** The grim knight gains immunity to fear effects, unless those fear effects would bypass the immunities of undead.
 - **Undead Vitality**: You gain fast healing 1.
 - **Shadow Veil**: You emit an area of darkness around you reducing the light level by 1 step within 30 feet.
-- **Fear Aura**: You may activate a fear aura as a reaction, causing creatures within 30 feet to make a Willpower save (save penalty of three times your casting ability modifier + half your SPB), adding any implement enhancement bonuses you possess to the save penalty. Creatures that fail become shaken while within the fear aura and an additional 1d4+1 rounds after leaving it. For each degree of failure the fear effect is increased by 1 step. You may end the fear aura as a reaction.
+- **Fear Aura**: You may activate a fear aura as a reaction, causing creatures within 30 feet to make a Psyche save (save penalty of three times your casting ability modifier), adding any implement enhancement bonuses you possess to the save penalty. Creatures that fail become shaken while within the fear aura and an additional 1d4+1 rounds after leaving it. For each degree of failure the fear effect is increased by 1 step. You may end the fear aura as a reaction.
 - **Blood Drain (requires Vampire specialization)**: You gain the Blood Drain universal ability.
 - **Grim Ray (requires Litch specialization)**: You may use your Grim Touch ability on creatures up to 30 feet away as a ranged touch attack.
 - **Undead Mutations (requires Necromancer specialization)**: You may grant a single trait to each of your undead from animate dead for the duration of the Unlife Transformation.
 ## Greater Misfortune Aura (Su)
 
-At 15th level, the grim knight’s aura of misfortune becomes more powerful. Any living foe that enters the area of the grim knight’s aura of misfortune must succeed at a Resilience save (save penalty of three times his casting ability modifier + half his SPB), adding any enhancement bonuses from his implement to the save penalty. On a failure the creature has for the next minute a 20% chance upon rolling a 96 or higher on an attack, saving throw, or defense to suffer a dreadful mishap causing one of the following events to occur, randomly chosen:
+At 15th level, the grim knight’s aura of misfortune becomes more powerful. Any living foe that enters the area of the grim knight’s aura of misfortune must succeed at a Psyche save (save penalty of three times his casting ability modifier), adding any enhancement bonuses from his implement to the save penalty. On a failure the creature has for the next minute a 20% chance upon rolling a 96 or higher on an attack, saving throw, or defense to suffer a dreadful mishap causing one of the following events to occur, randomly chosen:
 - The creature slips and falls prone.
 - The creature hurts themself attempting their task, taking 1d4+1 nonlethal damage, bypassing any DR they might possess.
 - The creature becomes sickened for 1 round.

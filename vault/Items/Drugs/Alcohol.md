@@ -6,7 +6,7 @@ onset_time: 1 minute
 onset_effect: 1 Focus damage, -5 to Dodge
 duration: 1 hour
 dc: 10
-save_type: Resilience
+save_type: Endurance
 price: Varies
 tags:
   - Drugs

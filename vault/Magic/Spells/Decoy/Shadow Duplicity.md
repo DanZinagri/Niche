@@ -5,10 +5,10 @@ fileClass:
 prerequisite: Decoy, Mislead, BCB 8th
 share: 
 keyword: 
-saving_throw: Willpower negates
+saving_throw: Focus negates
 tags:
   - Spell-Talents
   - General-Decoy
-benefit: "You may spend a spell point to cause your decoys to become quasi-real. Once per round when you attack the target must make a Willpower save in addition to its defenses; a failed save causes any decoys capable of mimicing the attack (such as being within range to hit the creature with a melee attack) to attack the target. For each additional decoy within range to micmic your attack the attack deals an additonal 1 point of untyped nonlethal damage in additon to the normal damage of the attack. Further attacks made by you until the start of your next turn against the same target gain the benefit. In addition to this effect the creature is unable to discern the real attack from the duplicates and thus does not automatically determine the real body from these attacks.\r\rA successful save allows the creature to ignore the attacks from the fake copies, and determine the original body as normal."
+benefit: "You may spend a spell point to cause your decoys to become quasi-real. Once per round when you attack the target must make a Focus save in addition to its defenses; a failed save causes any decoys capable of mimicing the attack (such as being within range to hit the creature with a melee attack) to attack the target. For each additional decoy within range to micmic your attack the attack deals an additonal 1 point of untyped nonlethal damage in additon to the normal damage of the attack. Further attacks made by you until the start of your next turn against the same target gain the benefit. In addition to this effect the creature is unable to discern the real attack from the duplicates and thus does not automatically determine the real body from these attacks.\r\rA successful save allows the creature to ignore the attacks from the fake copies, and determine the original body as normal."
 special:
 ---

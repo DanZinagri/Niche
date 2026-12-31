@@ -60,15 +60,15 @@ In this section we’ll define the hardness and hit points for various objects. 
 
 If a character goes without food or water for too long they begin to risk their health, eventually leading to death. A character needs at least one gallon of water to avoid dehydration and one pound of food each day to avoid starvation. For each size category below medium reduce the value by 50% and each size category above medium increase by 50%. In Tier 2 Heat a character will need an additional 50% water plus an additional 50% for each category above Tier 2 to avoid dehydration.
 
-A character can go without water for 2 days plus a number of hours equal to their Endurance score, after which the character must begin to make Resilience saves (DC 12, +1 for each previous save) each hour to avoid taking 1d6 points of nonlethal damage.
+A character can go without water for 2 days plus a number of hours equal to their Endurance score, after which the character must begin to make Endurance saves (DC 12, +1 for each previous save) each hour to avoid taking 1d6 points of nonlethal damage.
 
-A character can go without food for 5 days, after which they must make a Resilience save (DC 12, +1 for each previous save) or take 1d6 points of nonlethal damage.
+A character can go without food for 5 days, after which they must make an Endurance save (DC 12, +1 for each previous save) or take 1d6 points of nonlethal damage.
 
 A character who has taken nonlethal damage from Starvation or Dehydration is fatigued and cannot recover this nonlethal damage until they get adequate food and water; this in addition to potential fatigue caused by nonlethal damage. This nonlethal damage bypasses any resistances or immunities and temporary hit points a character may possess.
 
 # Suffocation
 
-A creature unable to breathe can hold their breath for a number of rounds equal to their Endurance score. If the character has ranks in Resilience they may add their ranks in Resilience to the number of rounds they can hold their breath. If a creature spends more than 2 AP each round the amount of time they can hold their breath is reduced by 1 round. Once a creature has run out of rounds of breath they must make a Resilience save (DC 12, +1 for each previous save) or take 2d10 points of nonlethal damage.
+A creature unable to breathe can hold their breath for a number of rounds equal to their Endurance score. If a creature spends more than 2 AP each round the amount of time they can hold their breath is reduced by 1 round. Once a creature has run out of rounds of breath they must make an Endurance save (DC 12, +1 for each previous save) or take 2d10 points of nonlethal damage.
 
 A creature who has taken nonlethal damage from Suffocation is fatigued and cannot recover this nonlethal damage until they are able to breathe again; this in addition to potential fatigue caused by nonlethal damage. This nonlethal damage bypasses any resistances or immunities and temporary hit points a creature may possess.
 
@@ -196,17 +196,17 @@ Temperature is the sliding scale of heat and cold of an area. Temperatures are l
 | Temperature Tier   | Temperatures             | Adverse Effects                                                                                                              |
 | ------------------ | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
 | Tier 1 Temperature | Between 0° and 110°      | N/A                                                                                                                          |
-| Tier 2 Temperature | Above 110° or Below 0°   | Resilience Save each hour (DC 14, +1 per previous check) or take 1d4 +1 points of nonlethal damage and become fatigued. |
+| Tier 2 Temperature | Above 110° or Below 0°   | Endurance Save each hour (DC 14, +1 per previous check) or take 1d4 +1 points of nonlethal damage and become fatigued. |
 | Tier 3 Temperature | Above 140° or Below -20° | Same as the previous tier, but frequency increases to every 10 minutes.                                                      |
 | Tier 4 Temperature | Above 180° or Below -40° | Same as the previous tier, but frequency increases to every minute and damage increases to 1d6+1 lethal damage.              |
 | Tier 5 Temperature | Above 220° or Below -80° | Same as the previous tier, but the creature takes 3d6 damage on a failed save, and 1d6 on a successful save.                 |
 
 The Tier of temperature is a show of the severity of the effect in either direction of extreme heat and extreme colds, with Tier 1 being considered normal temperature ranges that while may range into discomfort do not present immediate risk to a creature’s life. As the tiers increase a creature becomes more at-risk for adverse effects in the extreme heat or cold. The effects of both tiers are similar though some creatures or items may only have resistance to certain Heat Tiers or Cold Tiers, but not always both.
 
-The longer a creature spends in extreme heat or cold the more Resilience saves they will need to make, each time they make a save the DC increases by 1 as they are slowly worn down. The DC resets to base value and the creature may recover from fatigue brought on by the extreme temperature once the creature has found relief from the extreme condition (such as through finding shelter, or through magical means) for at least 1 hour.
+The longer a creature spends in extreme heat or cold the more Endurance saves they will need to make, each time they make a save the DC increases by 1 as they are slowly worn down. The DC resets to base value and the creature may recover from fatigue brought on by the extreme temperature once the creature has found relief from the extreme condition (such as through finding shelter, or through magical means) for at least 1 hour.
 
 Damage from temperatures is untyped and cannot be reduced in any way, instead creature’s resistance allows them to treat the weather severity as reduced based on their level of resistance.
 
 For every 2 points of Resist a creature has to Fire or Cold they treat the weather severity as 1 step lower to a minimum of Tier 1. For example a creature with Resist 2 Fire would treat Tier 3 Heat as Tier 2 heat; and a creature with Resist 4 Cold would treat Tier 5 Cold as Tier 3.
 
-Creatures with vulnerability to fire or cold. receive a -1 penalty per tier of severity they experience. For example a creature with vulnerability to Cold would receive a -5 penalty to Resilience saves in Tier 5 cold.
+Creatures with vulnerability to fire or cold. receive a -1 penalty per tier of severity they experience. For example a creature with vulnerability to Cold would receive a -5 penalty to Endurance saves in Tier 5 cold.
