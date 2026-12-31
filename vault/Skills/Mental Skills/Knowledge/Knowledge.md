@@ -29,9 +29,9 @@ Unless otherwise specified knowledge checks are a non-action and are representat
 
 You may use the appropriate knowledge skill to identify a monster’s abilities and weaknesses.
 
-The check varies on how common the monster is Starting at 5+CR for common monsters (like a goblin) and rising by 5 as they become more and more rare. Usually meeting the CR will let you identify the creature and usually how many hit dice it possesses, from there for each degree of success you have in your check you can recall an additional piece of information (such as weaknesses, immnuities, attacks, abilities, etc..)
+The difficulty of the check uses the CR of the monster and how common it is: Easy for common monsters (like a goblin), Normal for uncommon monsters, Hard for rare monsters, and Extreme for those that are almost unknown (see [[Skills]]). Usually succeeding will let you identify the creature and usually how many hit dice it possesses, from there for each degree of success you have in your check you can recall an additional piece of information (such as weaknesses, immnuities, attacks, abilities, etc..)
 
-If attempting to simply identify what a creature is, but no information about it, the DC becomes 10, rising by increments of 5 based on obscurity of the creature. As such it is generally simple to identify a human, but identifying a planesborn might cause confusion due to their rarity. Identifying the specific heritage of a creature raises the DC by an additional 5; though the GM may decide to raise it by 10 if the heritage itself is particularly rare.
+If attempting to simply identify what a creature is, but no information about it, the difficulty becomes +0, with a -10 penalty for each step of obscurity of the creature. As such it is generally simple to identify a human, but identifying a planesborn might cause confusion due to their rarity. Identifying the specific heritage of a creature imposes an additional -10 penalty; though the GM may decide to make it -20 if the heritage itself is particularly rare.
 
 |Creature Type|Field of Study|
 |---|---|

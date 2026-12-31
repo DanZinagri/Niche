@@ -6,8 +6,8 @@ size: Medium
 base_speed: 30 Feet
 starting_languages: Common or Hobgoblin
 special_vision_types: Dimvision 30
-trait: Hobgoblins gain a +4 racial bonus to Profession(Soldier) checks and a +1 racial bonus to saves against maneuvers.
-mixed_blood_trait: Mixed Blood Secondary Hobgoblins gain a +2 racial bonus to Profession(Soldier) checks.
+trait: Hobgoblins gain a +20 racial bonus to Profession(Soldier) checks and a +5 racial bonus to saves against maneuvers.
+mixed_blood_trait: Mixed Blood Secondary Hobgoblins gain a +10 racial bonus to Profession(Soldier) checks.
 tags:
   - Races
   - Heritages

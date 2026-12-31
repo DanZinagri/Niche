@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Skirmisher Stance, 6 ranks in Melee or Ranged
+prerequisite: Skirmisher Stance, 2 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

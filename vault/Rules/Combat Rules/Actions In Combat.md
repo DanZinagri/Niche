@@ -69,9 +69,9 @@ Feats, features, and other abilities may modify the effect of the Focused Attack
 
 A creature can provide assistance to an ally for 1 AP.
 
-Assistance with an attack or defense can be provided against a target within the creature’s threatened area. The creature grants the ally a +10 bonus on their next attack against the target, a +2 bonus on their next maneuver check against the target, or a +10 bonus to all defenses against the target’s next attack made against the ally; this bonus lasts for 1 round. The same ally can be aided by multiple creatures and the bonus from multiple creatures may stack with itself.
+Assistance with an attack or defense can be provided against a target within the creature’s threatened area. The creature grants the ally a +10 bonus on their next attack against the target, a +10 bonus on their next maneuver check against the target, or a +10 bonus to all defenses against the target’s next attack made against the ally; this bonus lasts for 1 round. The same ally can be aided by multiple creatures and the bonus from multiple creatures may stack with itself.
 
-Aid may also be used to assist with skill checks, so long as the creature is within appropriate range to assist the ally with the effort (example: assisting an Athletics check to climb may require the assisting creature to be adjacent to the ally, but assisting on a Knowledge check would only require that the creatures be able to communicate with each other). The creature makes a skill check with the relevant skill and, if the result is greater than 10, successfully grants a +2 bonus to the ally’s skill check; this bonus lasts for 1 round. Some activities, such as picking a lock, may have limitations to how many creatures can assist at the same time.
+Aid may also be used to assist with skill checks, so long as the creature is within appropriate range to assist the ally with the effort (example: assisting an Athletics check to climb may require the assisting creature to be adjacent to the ally, but assisting on a Knowledge check would only require that the creatures be able to communicate with each other). The creature makes a skill check with the relevant skill (difficulty +0) and, if it succeeds, grants a +10 bonus to the ally’s skill check; this bonus lasts for 1 round. Some activities, such as picking a lock, may have limitations to how many creatures can assist at the same time.
 
 ### Use a Skill
 
@@ -115,7 +115,7 @@ A creature may spend 2 AP to make a single attack with a weapon wielded in its o
 
 ### Feint
 
-A creature may make a Bluff skill check to Feint as a 2 AP action. This check is opposed by the target’s Sense Motive skill check. If successful, the target’s chance to Dodge is halved (rounded down) after all other modifiers, against the next melee attack made by the feinting creature before the end of the feinting creature’s next turn. For each degree of success, this lasts for one additional attack (but still ends at the end of the feinting creature’s next turn). Feinting against a creature who is not a humanoid or monstrous humanoid creature imparts a -4 penalty to the Bluff check, while a Feint against a target with an intelligence of 1 or 2 imparts a -8 penalty to the Bluff check.
+A creature may make a Bluff skill check to Feint as a 2 AP action. This check is made against the target’s Sense Motive skill, for a chance of 50 + your Bluff skill bonus - their Sense Motive skill bonus. If successful, the target’s chance to Dodge is halved (rounded down) after all other modifiers, against the next melee attack made by the feinting creature before the end of the feinting creature’s next turn. For each degree of success, this lasts for one additional attack (but still ends at the end of the feinting creature’s next turn). Feinting against a creature who is not a humanoid or monstrous humanoid creature imparts a -8 penalty to the Bluff check, while a Feint against a target with an intelligence of 1 or 2 imparts a -16 penalty to the Bluff check.
 
 ### Dash
 
@@ -233,4 +233,4 @@ If an effect would end at the beginning or end of the creature’s turn and the 
 
 Before a creature has made any attacks on its turn, it may choose to Fight Defensively. A creature that chooses to Fight Defensively and makes attacks on its turn takes a -20 penalty on all attacks made and gains a +15 bonus to all defenses until the start of its next turn.
 
-If the creature has 16 ranks in Melee it may choose to take an additional -5 penalty on its attacks to gain an additional +5 bonus to its defenses; this penalty and bonus can be increased by 5 for every 16 ranks thereafter.
+If the creature has 4 ranks in Melee it may choose to take an additional -5 penalty on its attacks to gain an additional +5 bonus to its defenses; this penalty and bonus can be increased by 5 for every 3 ranks thereafter.

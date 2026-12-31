@@ -41,7 +41,7 @@ If a creature is completely obscured and the attacker has no line of effect to t
 
 ### Improved Cover
 
-When attacking a target hiding behind an arrowslit or any other type of cover that would obscure 75% of more of a creature they are treated as having improved cover, giving the attack a -40 penalty, or granting a +20 bonus to Dodge against an area effect. In addition full cover provides a +10 bonus on stealth checks made to hide.
+When attacking a target hiding behind an arrowslit or any other type of cover that would obscure 75% of more of a creature they are treated as having improved cover, giving the attack a -40 penalty, or granting a +20 bonus to Dodge against an area effect. In addition full cover provides a +20 bonus on stealth checks made to hide.
 
 When a creature has improved cover against an area effect it only takes half damage on a failed Dodge, and no damage on a successful Dodge.
 

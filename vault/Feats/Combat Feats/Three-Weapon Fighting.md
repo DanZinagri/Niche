@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Double Slice, 16 ranks in Melee or Ranged; Unusual Grip or more than two hands.
+prerequisite: Double Slice, 4 ranks in Melee or Ranged; Unusual Grip or more than two hands.
 share: 
 tags:
   - Feat

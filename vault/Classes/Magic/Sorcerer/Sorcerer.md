@@ -16,7 +16,7 @@ Type: `= this.Type`
 
 | Level | Special                                                                                           | Talents       | Base Casting Bonus |
 | ----- | ------------------------------------------------------------------------------------------------- | ------------- | ------------------ |
-| 1st   | Casting, Caster’s Concentration, Spell Pool, Implements, Bloodline, Innate Power, Bloodline Trait | 0             | +0(+1)             |
+| 1st   | Casting, Caster’s Training, Spell Pool, Implements, Bloodline, Innate Power, Bloodline Trait | 0             | +0(+1)             |
 | 2nd   | Bloodline Boon                                                                                    | 1             | +1                 |
 | 3rd   | Improved Bloodline Trait                                                                          | 2             | +1                 |
 | 4th   | Bloodline Boon                                                                                    | 3             | +2                 |
@@ -49,9 +49,9 @@ Sorcerers are proficient with all simple weapons and simple light armor.
 
 A sorcerer may combine spells and talents to create magical effects, and uses his choice of Intelligence or Psyche as his Casting Ability Modifier. In addition if this is the sorcerer ’s first level in a casting class he gains a single discipline feat he qualifies for, and may choose his <a href="/Rules/Magic%20Rules/Casting%20Type/">Casting Type</a>. (See Casting Type on the Magic page)
 
-## Caster’s Concentration
+## Caster’s Training
 
-As a spellcaster, a sorcerer gains ranks in the Concentration skill equal to his class level.
+If this is the character’s first level in a class, a sorcerer gains 1 rank in Spellcraft and 1 rank in Concentration. He gains 1 more rank in Spellcraft whenever a sorcerer level brings his total levels in casting classes to 3, 6, 9, and so on, and 1 more rank in Concentration whenever it brings them to 6, 12, 18, and so on. If the skill is already at its maximum, that rank goes into another mental skill instead.
 
 ## Spell Pool
 
@@ -76,7 +76,7 @@ For a complete listing of sorcerer bloodlines, see [[Sorcerer Bloodlines]]
 At 1st level, a sorcerer gains the Innate Power ability of his bloodline.
 
 ## Bloodline Trait (Su)
-At 1st level, a sorcerer gains his bloodline’s bloodline trait. A bloodline trait is a manifestation of the sorcerer’s bloodline granting others insight into his nature usually in the form of physical traits that can range from eye color to more drastic changes such as growing claws or a tail. Unless disguised a creature may easily spot these with a DC 12 perception check, and may make a DC 30 knowledge arcane check to identify the sorcerer’s bloodline; as he gains additional traits this knowledge check DC is reduced as the sorcerer’s bloodline becomes more prominent and manifest.
+At 1st level, a sorcerer gains his bloodline’s bloodline trait. A bloodline trait is a manifestation of the sorcerer’s bloodline granting others insight into his nature usually in the form of physical traits that can range from eye color to more drastic changes such as growing claws or a tail. Unless disguised a creature may easily spot these with a perception check (difficulty -4), and may make a knowledge arcane check (difficulty -40) to identify the sorcerer’s bloodline; as he gains additional traits this knowledge check becomes easier as the sorcerer’s bloodline becomes more prominent and manifest.
 
 ## Bloodline Boon (Su)
 
@@ -86,7 +86,7 @@ For a complete listing of general bloodline boons, see [[List of General Sorcere
 
 ## Improved Bloodline Trait (Su)
 
-At 3rd level, the sorcerer gains his bloodline’s improved bloodline trait. In addition this additional trait reduces the knowledge DC to identify the sorcerer’s bloodline by an additional 5. In addition the sorcerer’s traits become so prominent they are visible even when a magical effect would change his appearance such as polymorph spells; requiring additional mundane effects such as a disguise kit to help hide these elements.
+At 3rd level, the sorcerer gains his bloodline’s improved bloodline trait. In addition this additional trait grants a cumulative +10 bonus on the knowledge check to identify the sorcerer’s bloodline. In addition the sorcerer’s traits become so prominent they are visible even when a magical effect would change his appearance such as polymorph spells; requiring additional mundane effects such as a disguise kit to help hide these elements.
 
 ## Emerging Power (Su)
 
@@ -94,7 +94,7 @@ At 5th level, a sorcerer gains the Emerging Power ability of his bloodline.
 
 ## Bloodline Senses (Su)
 
-At 7th level, a sorcerer gains the bloodline senses of his bloodline. In addition the sorcerer becomes familiar with his own kind, gaining a +10 bonus knowledge checks made to identify the bloodline of another sorcerer who shares the same bloodline as himself.
+At 7th level, a sorcerer gains the bloodline senses of his bloodline. In addition the sorcerer becomes familiar with his own kind, gaining a +30 bonus on knowledge checks made to identify the bloodline of another sorcerer who shares the same bloodline as himself.
 
 ## Bloodline Suppression (Su)
 
@@ -102,7 +102,7 @@ At 7th level, the sorcerer learns to temporarily suppress the power of his blood
 
 ## Greater Bloodline Trait (Su)
 
-At 9th level, the sorcerer gains his bloodline’s greater bloodline trait. In addition this additional trait reduces the knowledge DC to identify the sorcerer’s bloodline by an additional 5.
+At 9th level, the sorcerer gains his bloodline’s greater bloodline trait. In addition this additional trait grants a cumulative +10 bonus on the knowledge check to identify the sorcerer’s bloodline.
 
 ## Bloodline Intensity (Su)
 
@@ -114,7 +114,7 @@ At 11th level, a sorcerer gains the Actualized Power of his bloodline.
 
 ## Spell Devouring (Su)
 
-At 13th level, the sorcerer learns to use his innate connection to break the structure of magic around him and absorb it into himself. When a creature within 60 feet of the sorcerer attempts to cast a spell, he may expend a spell point as a reaction to attempt to absorb the magic. The sorcerer makes a dispel attempt (1d20 + your SPB) against the caster (1d20 + the caster’s SPB). If their check is higher the effect is dispelled and the spell fails. If the sorcerer succeeds he gains a number of temporary hit points equal to twice the BCB of the spell for 1 hour.
+At 13th level, the sorcerer learns to use his innate connection to break the structure of magic around him and absorb it into himself. When a creature within 60 feet of the sorcerer attempts to cast a spell, he may expend a spell point as a reaction to attempt to absorb the magic. The sorcerer makes a dispel attempt with a SPB check against the caster. On a success the effect is dispelled and the spell fails. If the sorcerer succeeds he gains a number of temporary hit points equal to twice the BCB of the spell for 1 hour.
 
 ## Bloodline Aspect (Su)
 
@@ -126,7 +126,7 @@ At 17th level, even the most hostile of magic seems to empower the sorcerer, lea
 
 ## Bloodline Paragon (Su)
 
-At 19th level, the sorcerer learns to become more than the sum of his parts, becoming a paragon of both himself and his bloodline. The sorcerer gains the Bloodline paragon ability of his bloodline. In addition this reduces the knowledge DC to identify the sorcerer’s bloodline by an additional 5.
+At 19th level, the sorcerer learns to become more than the sum of his parts, becoming a paragon of both himself and his bloodline. The sorcerer gains the Bloodline paragon ability of his bloodline. In addition this grants a cumulative +10 bonus on the knowledge check to identify the sorcerer’s bloodline.
 
 ### Bloodline Manifestation (Su)
 

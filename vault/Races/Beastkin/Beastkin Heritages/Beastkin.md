@@ -7,7 +7,7 @@ base_speed: 30 Feet
 starting_languages: Common or Human
 special_vision_types: 
 trait: Being similar to humans, beastkin may select one extra feat at 1st level.
-mixed_blood_trait: Mixed Blood Secondary Beastkin gain 1 additional skill point per level.
+mixed_blood_trait: Mixed Blood Secondary Beastkin gain 1 additional skill rank at 1st and 5th level, and every 5 levels thereafter.
 tags:
   - Races
   - Heritages

@@ -124,7 +124,7 @@ Once you’ve selected your class you will need to note down any class features 
 
 ## Allocate Skill Ranks:
 
-At each level you gain two types of skill ranks. You gain physical skill ranks equal to 1 + the highest of your Strength, Endurance, or Agility modifier, and mental skill ranks equal to 1 + the highest of your Intelligence, Focus, or Psyche modifier. You always gain at least 2 of each. Physical ranks can only be spent on physical skills, and mental ranks on mental skills. A single skill cannot have more skill ranks in it than twice your character’s level, as such even if a character had 5 physical skill ranks to allocate, they would need to allocate those ranks among at least 3 skills at level 1 as each cannot go above 2. See the [[Skills]] page for more information. In addition note your class’s features as some classes may grant additional skill ranks in a specific skill, usually this skill is thematic or vital to the operation of the class.
+At each level you gain two types of skill ranks. You gain 1 physical skill rank and 2 mental skill ranks, plus 1 extra physical skill rank at 1st level. Each rank adds +5 to the skill. Physical ranks can only be spent on physical skills, and mental ranks on mental skills. A single skill can have 1 rank, plus 1 for every 3 character levels, so at 1st level each rank goes into a different skill. See the [[Skills]] page for more information. In addition note your class’s features as many classes grant additional skill ranks, either to spend freely or in specific skills such as Melee and Ranged.
 
 ## Choose Feats:
 

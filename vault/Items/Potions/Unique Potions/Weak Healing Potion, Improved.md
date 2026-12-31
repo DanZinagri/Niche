@@ -2,7 +2,7 @@
 name: Weak Healing Potion, Improved
 share: false
 cost: 30 gp
-craft_dc: 15
+craft_difficulty: "-10"
 rank: 1
 rarity: Common
 tags: ['Potions']

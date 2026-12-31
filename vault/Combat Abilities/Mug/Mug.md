@@ -7,8 +7,8 @@ tags:
   - Combat-Ability
 cost: "2 AP"
 uses: "Main-hand attack"
-prerequisite: "8 ranks in Melee"
-description: "Make a single melee attack. If successful, you may then attempt a Dirty Trick or Disarm maneuver as a Reaction. If the attack would have been a critical hit, you may forgo the critical hit to instead grant yourself a +4 bonus to your MSB for that maneuver."
+prerequisite: "2 ranks in Melee"
+description: "Make a single melee attack. If successful, you may then attempt a Dirty Trick or Disarm maneuver as a Reaction. If the attack would have been a critical hit, you may forgo the critical hit to instead grant yourself a +20 bonus to your MSB for that maneuver."
 special: "You may spend 1 stamina to reduce the AP cost of this ability by 1."
 ---
 

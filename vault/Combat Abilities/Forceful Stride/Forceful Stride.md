@@ -8,7 +8,7 @@ tags:
 cost: "2 AP"
 uses: "Main-hand attack"
 prerequisite: "Improved Unarmed Strike"
-description: "You may move up to half your speed and make an attack with an unarmed strike. If successful, instead of the normal damage, you deal damage equal to a quarter of your ranks in Melee plus your Strength modifier."
+description: "You may move up to half your speed and make an attack with an unarmed strike. If successful, instead of the normal damage, you deal damage equal to a quarter of your rank bonus in Melee plus your Strength modifier."
 special: "If you have the Stamina feature, you may spend 1 stamina to move up to your speed rather than half your speed as part of this ability."
 ---
 

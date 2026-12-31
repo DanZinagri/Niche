@@ -5,7 +5,7 @@ prerequisite: Animal Companion, Ranger 8th
 tags:
   - Ranger
   - Ranger-Animal-Foci
-description: The ranger's  animal companion removes the penalty to intelligence from the Animal type. The animal companion does not gain the ability to speak any languages but automatically understands all languages the ranger can speak. Adjust the companion's skill points as normal for this adjustment in intelligence.
+description: The ranger's  animal companion removes the penalty to intelligence from the Animal type. The animal companion does not gain the ability to speak any languages but automatically understands all languages the ranger can speak. The companion also gains 1 additional mental skill rank.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

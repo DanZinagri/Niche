@@ -48,6 +48,10 @@ The following are class features of an elemental.
 
 An elemental gains no additional weapon or armor proficiencies.
 
+### Skill Ranks
+
+If this is the creature’s first level in a class, an elemental gains 1 rank in Melee and 1 rank in Ranged. It gains 1 more rank in each whenever an elemental level brings its total levels in creature classes to 6, 12, 18, and so on. If either skill is already at its maximum, that rank goes into another physical skill instead.
+
 ### Elemental Attunement
 
 When an elemental gains their first level, they must select a single type of elemental from the list. This grants Immunity and Resist 3 for their selected element, as well as listed vulnerability. In addition the elemental gains an associated affinity talent appropriate to their type.
@@ -101,7 +105,7 @@ At 3rd level, and every 3 levels thereafter, the elemental gains one of the foll
 - Elemental Aura: The crackling energy of the elemental flares and strikes randomly around the elemental granting them a 5 foot aura of damage matching the elemental’s damage type. The elemental aura deals 1d4 damage, improving by one step for every 5 levels of elemental. This talent may be taken an additional time at 9th level, and again at 15th, improving the area of the aura by 5 feet each time, to a maximum of 15 feet.
 - Greater Strikes: The elemental’s natural weapons deal additional elemental damage, matching the elemental’s damage type, equal to the elemental’s charisma modifier. The elemental must be at least 9th level before selecting this elemental trait.
 - Stone Strikes(Earth Elemental): The earth elemental transforms their natural weapons into solid stone. Natural weapons possessed by the earth elemental deal damage appropriate for their natural weapon type (bludgeoning, piercing, or slashing), rather than matching their elemental type.
-- Slow And Steady(Earth, Entropic, or Nature Elemental): The Elemental takes a -10 penalty to their movement speed, but may add their levels in elemental as a class bonus to their CMB and CMD for Reposition and Trip combat maneuvers.
+- Slow And Steady(Earth, Entropic, or Nature Elemental): The Elemental takes a -10 penalty to their movement speed, but may add twice their levels in elemental as a class bonus (maximum +30) to their MSB for Reposition and Trip combat maneuvers.
 
 ### Elemental Force
 
@@ -126,7 +130,7 @@ At 9th level, the elemental gains a bonus to all damage rolls with damaging elem
 
 ### Magic Control
 
-At 11th level, the elemental gains dispel magic with the counterspell, and greater counterspell talents as a natural spell, spending mystic pool points in place of spell points. If the elemental already had this spell or any of the talents already as a natural spell it gains a +2 to their dispel check. The elemental may only use this ability to counter or dispel spells matching their associated elemental affinity. At 13th level the elemental no longer needs to spend an additional point to use the greater counterspell talent.
+At 11th level, the elemental gains dispel magic with the counterspell, and greater counterspell talents as a natural spell, spending mystic pool points in place of spell points. If the elemental already had this spell or any of the talents already as a natural spell it gains a +10 to their dispel check. The elemental may only use this ability to counter or dispel spells matching their associated elemental affinity. At 13th level the elemental no longer needs to spend an additional point to use the greater counterspell talent.
 
 At 17th level, the elemental gains the area dispel talent as a natural spell usable with their dispel magic natural spell. If the elemental already possessed this talent they improved the radius by an additional 10 feet.
 

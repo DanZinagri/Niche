@@ -2,7 +2,7 @@
 name: Dash Juice, Greater
 share: false
 cost: 3,240 gp
-craft_dc: 70
+craft_difficulty: "-120"
 rank: 5
 rarity: Legendary
 tags: ['Potions']

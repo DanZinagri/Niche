@@ -3,7 +3,7 @@ name: Steel Mind (Su)
 share: false
 prerequisite: Wizard 4th
 tags: ['Wizard-Studies', 'Wizard']
-description: The wizard gains a +2 bonus on Intelligence, Focus, and Psyche saving throws and may add half his wizard level to concentration checks against damaging effects.
+description: The wizard gains a +2 bonus on Intelligence, Focus, and Psyche saving throws and may add twice his wizard level (maximum +30) to concentration checks against damaging effects.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

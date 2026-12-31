@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Duelist Stance, Guarding Gauntlet, 22 ranks in Melee or Ranged
+prerequisite: Duelist Stance, Guarding Gauntlet, 5 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

@@ -2,7 +2,7 @@
 share: false
 tags: ['Battlemage','Elemental-Stances']
 affinity: Earth (Water-Anima) Affinity
-description: At 3rd level while in unmoving boulder stance the battlemage may add his casting ability modifier to MSB(Str) when resisting maneuvers while in this stance.<br><br>At 8th level while in unmoving boulder stance the battlemage is not denied his dodge bonus to AC from fighting defensively or total defense if flat footed or if a creature successfully feints him; though other dodge bonuses or agility modifier is still lost.
+description: At 3rd level while in unmoving boulder stance the battlemage may add five times his casting ability modifier (maximum +30) to MSB(Str) when resisting maneuvers while in this stance.<br><br>At 8th level while in unmoving boulder stance the battlemage is not denied his dodge bonus to AC from fighting defensively or total defense if flat footed or if a creature successfully feints him; though other dodge bonuses or agility modifier is still lost.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

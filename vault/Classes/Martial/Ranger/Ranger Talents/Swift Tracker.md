@@ -4,7 +4,7 @@ prerequisite: Ranger 5th
 tags:
   - Ranger-Hunter-Training
   - Ranger
-description: A ranger can move at his normal speed while using Survival to follow tracks without taking the normal –5 penalty. He takes only a –10 penalty (instead of the normal –20) when moving at up to twice normal speed while tracking.
+description: A ranger can move at his normal speed while using Survival to follow tracks without taking the normal –10 penalty. He takes only a –20 penalty (instead of the normal –40) when moving at up to twice normal speed while tracking.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

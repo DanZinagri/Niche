@@ -3,7 +3,7 @@ name: Lasting Creations
 share: false
 prerequisite: Creation
 tags: ['School-Specialization', 'Wizard']
-description: Objects created by the wizard’s conjuration spells gain an additional 2 hit points per wizard level. If the object or effect created does not have hit points it instead gains a +4 bonus against any attempts to dispel it.
+description: Objects created by the wizard’s conjuration spells gain an additional 2 hit points per wizard level. If the object or effect created does not have hit points it instead gains a +20 bonus against any attempts to dispel it.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

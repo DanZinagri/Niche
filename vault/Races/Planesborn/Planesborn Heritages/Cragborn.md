@@ -5,7 +5,7 @@ size: Medium
 base_speed: (Slow and Steady) 20 feet, their speed cannot be reduced by armor or encumbrance.
 starting_languages: Common or Human
 special_vision_types: Tremorsense 10
-trait: Cragborn have DR 5/Slashing or Piercing, a +2 racial bonus to Saves against Reposition maneuvers, and a +1 racial bonus to natural armor.
+trait: Cragborn have DR 5/Slashing or Piercing, a +10 racial bonus to Saves against Reposition maneuvers, and a +1 racial bonus to natural armor.
 mixed_blood_trait: Mixed Blood Secondary Cragborn gain a +1 racial bonus to natural armor.
 tags:
   - Races

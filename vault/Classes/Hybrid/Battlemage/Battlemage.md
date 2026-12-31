@@ -45,6 +45,9 @@ The following are class features of the Battlemage.
 Battlemages are proficient with all simple weapons and simple armor.
 
 If this is the character’s first level in a class he gains proficiency in all martial weapons and martial armor.
+## Skill Ranks
+
+If this is the character’s first level in a class, a battlemage gains 1 rank in Melee, Ranged, or Spellcraft. He gains 1 more rank in one of these whenever a battlemage level brings his total levels in hybrid classes to 3, 6, 9, and so on. If the skill is already at its maximum, he picks another of the three, or a physical skill if all three are at their maximum.
 ## Casting
 
 A battlemage may combine spells and talents to create magical effects, and uses Intelligence as his Casting Ability Modifier.

@@ -4,7 +4,7 @@ prerequisite: Mount companion talent.
 tags:
   - Ranger-Hunter-Training
   - Ranger
-description: You gain the Mounted Archery (Martial) feat as a bonus feat. In addition you may treat your ranks in Ride as 10 higher for the purposes of benefits from this feat.
+description: You gain the Mounted Archery (Martial) feat as a bonus feat. In addition you may treat your ranks in Ride as 2 higher for the purposes of benefits from this feat.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

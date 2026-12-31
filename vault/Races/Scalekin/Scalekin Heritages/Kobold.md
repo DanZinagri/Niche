@@ -6,8 +6,8 @@ size: Small
 base_speed: 30 Feet
 starting_languages: Common or Draconic
 special_vision_types: Darkvision 30
-trait: " Kobolds gain the Light Blindness universal ability, a +4 racial bonus on Survival checks when underground, and reduce the penalty by half when using Stealth to attempt to hide behind another creature or when sniping."
-mixed_blood_trait: Mixed Blood Secondary Kobolds gain a +2 racial bonus to Survival checks.
+trait: " Kobolds gain the Light Blindness universal ability, a +20 racial bonus on Survival checks when underground, and reduce the penalty by half when using Stealth to attempt to hide behind another creature or when sniping."
+mixed_blood_trait: Mixed Blood Secondary Kobolds gain a +10 racial bonus to Survival checks.
 tags:
   - Races
   - Heritages

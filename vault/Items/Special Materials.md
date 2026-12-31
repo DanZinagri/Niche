@@ -39,7 +39,7 @@ Mithral is a special type of metal with the ability to be as effective as steel 
 
 ### Armor
 
-Armor made of mithral has its weight reduced by half and gains the nimble special armor feature. Armor that already has the nimble property may treat its wearer as having 20 more ranks in Melee or Ranged for the purposes of how much of its Armor Rating may be applied against touch attacks.
+Armor made of mithral has its weight reduced by half and gains the nimble special armor feature. Armor that already has the nimble property may treat its wearer as having 4 more ranks in Melee or Ranged for the purposes of how much of its Armor Rating may be applied against touch attacks.
 
 |Armor Type|Hardness|Additional Cost.|
 |---|---|---|

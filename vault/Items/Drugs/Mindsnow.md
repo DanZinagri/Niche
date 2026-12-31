@@ -10,7 +10,7 @@ save_type: Endurance
 price: 50 gp
 tags:
   - Drugs
-effect: -4 to concentration
+effect: -20 to concentration
 side_effects: Recover only half SP on next long rest
 ---
 ```dataviewjs

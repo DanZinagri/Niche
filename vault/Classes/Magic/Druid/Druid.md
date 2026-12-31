@@ -16,7 +16,7 @@ Type: `= this.Type`
 
 | Level | Special                                                                          | Talents       | Base Casting Bonus |
 | ----- | -------------------------------------------------------------------------------- | ------------- | ------------------ |
-| 1st   | Casting, Caster’s Concentration, Spell Pool, Implements, Druidic Realm, Ironwood | 1             | +0(+1)             |
+| 1st   | Casting, Caster’s Training, Spell Pool, Implements, Druidic Realm, Ironwood | 1             | +0(+1)             |
 | 2nd   | Whispers of Nature,Druidic Focus                                                 | 2             | +1                 |
 | 3rd   | Root Power                                                                       | 3             | +2                 |
 | 4th   | Druidic Focus                                                                    | 4(+1 spell)   | +3                 |
@@ -55,9 +55,9 @@ Druids are prohibited from using metal equipment such as armor, weapons, and shi
 
 If this is the character’s first level in a casting class she gains a single discipline feat she qualifies for, may choose her<a href="/Rules/Magic%20Rules/Casting%20Type/">Casting Type</a> (See Casting Types on the Magic page), and may increase the casting time of a spell by 2 steps to ignore the spell failure caused by casting in light armor; if the druid possesses the armored caster feat she may instead use this ability to ignore the spell failure caused by casting in heavy armor.
 
-## Caster’s Concentration
+## Caster’s Training
 
-As a spellcaster, a Druid gains ranks in the Concentration skill equal to her class level.
+If this is the character’s first level in a class, a druid gains 1 rank in Spellcraft and 1 rank in Concentration. She gains 1 more rank in Spellcraft whenever a druid level brings her total levels in casting classes to 3, 6, 9, and so on, and 1 more rank in Concentration whenever it brings them to 6, 12, 18, and so on. If the skill is already at its maximum, that rank goes into another mental skill instead. In addition, a druid gains 1 more mental skill rank at each druid level.
 
 ## Spell Pool
 
@@ -100,7 +100,7 @@ At 5th level and every 4 levels thereafter the druid may create their equipment 
 
 ## Whispers of Nature (Ex)
 
-At 2nd level, a druid can improve the attitude of an animal. The druid may use a Diplomacy check at a -4 penalty to improve the attitude of the animal similar to using Diplomacy to improve the attitude of a person. Typical domestic animals have a starting attitude of indifferent, while wild animals are usually unfriendly.
+At 2nd level, a druid can improve the attitude of an animal. The druid may use a Diplomacy check at a -20 penalty to improve the attitude of the animal similar to using Diplomacy to improve the attitude of a person. Typical domestic animals have a starting attitude of indifferent, while wild animals are usually unfriendly.
 
 To use this ability, the druid and the animal must be able to study each other, which means that they must be within 30 feet of one another under normal conditions. Generally, influencing an animal in this way takes 1 minute but, as with influencing people, it might take more or less time. When starting wild empathy, if the check would successfully stop a creature from being hostile the creature may cease its attack, though the full minute of time must still be spent studying and communicating with the animal, and interruption may return the creature to a hostile state. A druid can also use this ability to influence a magical beast with an Intelligence score of 1 or 2, but she takes a –6 penalty on the check.
 

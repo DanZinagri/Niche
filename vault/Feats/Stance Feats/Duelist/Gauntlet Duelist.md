@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Duelist Stance, Bluff 5 ranks
+prerequisite: Duelist Stance, Bluff 1 rank
 share: 
 tags:
   - Feat

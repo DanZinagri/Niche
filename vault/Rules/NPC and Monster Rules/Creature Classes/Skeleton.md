@@ -32,6 +32,10 @@ The following are class features of a Skeleton.
 
 A skeleton gains no additional weapon or armor proficiencies.
 
+### Skill Ranks
+
+If this is the creature’s first level in a class, a skeleton gains 1 rank in Melee and 1 rank in Ranged. It gains 1 more rank in each whenever a skeleton level brings its total levels in creature classes to 6, 12, 18, and so on. If either skill is already at its maximum, that rank goes into another physical skill instead.
+
 ### Undeath
 
 When a living creature gains levels in an undead class they gain the undead type in addition to their previous creature type. Any features of the undead that conflict with the creature’s base type (such as being alive, requiring to eat/sleep/ect..) are overwritten by the undead type, but the creature retains their base type for the purposes of continuing to meet qualifications for their creature type (as long as those qualifications do not conflict with the undead type such as needing to be alive).
@@ -46,9 +50,9 @@ Unlike normal classes, creature classes do not count as either Martial or Castin
 
 ### Mindless Undead
 
-This type of undead class is a mindless undead, gaining immunity to all mind-affecting and illusion keyword spells. This creature has no intelligence modifier, gaining minimum skill ranks per level. Skill ranks gained from this class while they remain mindless must be used in physical-based skills (strength, dex, constitution), except for concentration. In addition the creature cannot take levels in other classes until the creature gains an intelligence score; the creature retains all classes, feats, and class features from its time alive. Feats the undead would no longer qualify for due to lacking an intelligence score cease to function (as well as any feats using that feat as a prerequisite) until the undead regains the prerequisite intelligence again.
+This type of undead class is a mindless undead, gaining immunity to all mind-affecting and illusion keyword spells. This creature has no intelligence modifier, gaining only 1 physical skill rank and no mental skill ranks per level while they remain mindless. These physical skill ranks may also be used for Concentration. In addition the creature cannot take levels in other classes until the creature gains an intelligence score; the creature retains all classes, feats, and class features from its time alive. Feats the undead would no longer qualify for due to lacking an intelligence score cease to function (as well as any feats using that feat as a prerequisite) until the undead regains the prerequisite intelligence again.
 
-A mindless undead must retrain all skill ranks they possess if this adjustment in intelligence would cause them to no longer have enough skill ranks for the skills they already possess.
+A mindless undead must retrain all skill ranks they possess if becoming mindless would cause them to no longer have enough skill ranks for the skills they already possess.
 
 Due to this the undead recall none of their past life and function through a combination of instinct and whatever force returned them as an undead. A GM may declare an undead to remain intelligent rather than requiring a different ability to later regain it.
 
@@ -58,7 +62,7 @@ At 1st level, the skeleton’s form grants them bonuses and resistances in addit
 
 If the skeletal creature possessed a fly speed through wings, it loses the ability to fly due to their now skeletal form; in addition the skeleton automatically fails all Athletics checks to swim and immediately begins to sink to the bottom of any body of water they enter. This does not affect fly or swim speeds granted by magical or supernatural forces.
 
-Finally, the creature’s weight becomes 1/10th of their original weight and it is treated as one size category smaller for determining their CMB and CMD.
+Finally, the creature’s weight becomes 1/10th of their original weight and it is treated as one size category smaller for determining their MSB.
 
 ### Skeletal Trait
 
@@ -67,7 +71,7 @@ At 1st level, and every 2 levels thereafter, the skeleton gains one of the follo
 - **Reinforced Bones(Requires Dense Bones)**: The skeleton gains toughness as a bonus feat, if the skeleton already possesses this feat or later gains it, they instead gain an additional 2 hit points per level of skeleton. The skeleton may select this trait more than once.
 - **Bone Spikes**: The skeleton’s body forms jagged and spiky protrusions. Creatures grappling the skeleton take 1d4 points of piercing damage each time the skeleton succeeds at, or a creature grappling the skeleton succeeds at, a grapple combat maneuver to start or maintain a grapple.
 - **Bone Claws**: The skeleton’s hands begin to sharpen to a point granting the skeleton two claws that deal 1d4 damage each. This cannot be selected if the skeleton’s base creature already possessed claws.
-- **Dense Bones**: The skeleton's bones increase in density, removing their penalty to CMB and CMD from skeletal body, and improving their DR from the skeleton body feature by an additional 1.
+- **Dense Bones**: The skeleton's bones increase in density, removing their penalty to MSB from skeletal body, and improving their DR from the skeleton body feature by an additional 1.
 
 ### Skeletal Swiftness
 
@@ -81,7 +85,7 @@ At 2nd level, the undead creature gains a +1 bonus to their natural armor. Your 
 
 ### Reassembly
 
-At 3rd level, the magic sustaining the skeleton’s structure can extend itself further to quickly reattach lost parts. The undead becomes immune to dismemberment as long as the effect would not completely destroy the affected limb. If a bone would be fractured or splintered the skeleton is fully capable of fusing the pieces back together (provided it is at least above half its maximum health), doing so does not restore HP but ensures the skeleton’s overall shape and structural integrity is not compromised. In addition, the skeleton can disassemble itself into a pile of bones as a free action, rather than retaining its original shape; doing so grants the skeleton a +20 bonus on disguise checks made to look like an unassuming pile of bones. Reassembling itself from a pile of bones requires a full-round action.
+At 3rd level, the magic sustaining the skeleton’s structure can extend itself further to quickly reattach lost parts. The undead becomes immune to dismemberment as long as the effect would not completely destroy the affected limb. If a bone would be fractured or splintered the skeleton is fully capable of fusing the pieces back together (provided it is at least above half its maximum health), doing so does not restore HP but ensures the skeleton’s overall shape and structural integrity is not compromised. In addition, the skeleton can disassemble itself into a pile of bones as a free action, rather than retaining its original shape; doing so grants the skeleton a +30 bonus on disguise checks made to look like an unassuming pile of bones. Reassembling itself from a pile of bones requires a full-round action.
 
 At 4th level , once per day when a skeleton would be reduced to 0 points, it may make an Endurance save to not be immediately destroyed. The DC of this Endurance save is 15 + the amount of damage beyond the amount required to bring the skeleton to 0 hit points the attack dealt. If the skeleton succeeds this Endurance save it instead retains a single hit point and immediately goes into a disassembled state, allowing for an immediate disguise check to fool nearby creatures that it has been slain.
 

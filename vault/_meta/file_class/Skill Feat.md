@@ -29,22 +29,22 @@ fields:
     type: Input
     path: ""
   - id: JvQDPa
-    name: 5_Ranks
+    name: 1_Rank
     options: {}
     type: Input
     path: ""
   - id: vWmQ6Y
-    name: 10_Ranks
+    name: 2_Ranks
     options: {}
     type: Input
     path: ""
   - id: vHhIP5
-    name: 15_Ranks
+    name: 3_Ranks
     options: {}
     type: Input
     path: ""
   - id: SKwQMf
-    name: 20_Ranks
+    name: 4_Ranks
     options: {}
     type: Input
     path: ""
@@ -61,8 +61,8 @@ share:: {"type":"Input","options":{}}
 tags:: {"type":"Input","options":{}}
 feat_type:: {"type":"Input","options":{}}
 benefit:: {"type":"Input","options":{}}
-5_Ranks:: {"type":"Input","options":{}}
-10_Ranks:: {"type":"Input","options":{}}
-15_Ranks:: {"type":"Input","options":{}}
-20_Ranks:: {"type":"Input","options":{}}
+1_Rank:: {"type":"Input","options":{}}
+2_Ranks:: {"type":"Input","options":{}}
+3_Ranks:: {"type":"Input","options":{}}
+4_Ranks:: {"type":"Input","options":{}}
 special:: {"type":"Input","options":{}}

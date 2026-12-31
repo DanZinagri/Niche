@@ -1,6 +1,6 @@
 ---
 share: false
-prerequisite: Perception 5 ranks, Fighter 5th
+prerequisite: Perception 1 rank, Fighter 5th
 tags: ['Fighter-Talents', 'Fighter']
 description: You reduce your miss chance against opponents by 5% per 5 levels of fighter you possess (minimum 0%).
 ---

@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Blind Warrior Stance, Blind Blade, Perception 10 ranks
+prerequisite: Blind Warrior Stance, Blind Blade, Perception 2 ranks
 share: 
 tags:
   - Feat

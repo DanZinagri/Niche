@@ -5,7 +5,7 @@ prerequisite: Sneak Attack, Rogue 10th
 tags:
   - Rogue-Talent
   - Rogue
-description: A creature affected by the rogue’s sneak attack may have one of their spells dispelled. The rogue may spend 1 stamina when making a sneak attack against a target to make a dispel attempt (1d20+ your MPB) against the lowest level ongoing spell on the creature (against the caster 1d20+ the caster’s SPB). If your check is higher the effect is dispelled and immediately ends.
+description: A creature affected by the rogue’s sneak attack may have one of their spells dispelled. The rogue may spend 1 stamina when making a sneak attack against a target to make a dispel attempt against the lowest level ongoing spell on the creature, with a chance of 50 + twice your MPB - twice the caster’s SPB. On a success the effect is dispelled and immediately ends.
 special:
 ---
 ```dataviewjs

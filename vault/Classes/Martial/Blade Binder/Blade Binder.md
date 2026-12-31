@@ -42,6 +42,9 @@ The following are class features of the blade binder.
 
 A blade binder is proficient with all simple weapons and armor. If this is the character’s first level in a class he gains proficiency in all martial weapons and armor.
 
+## Skill Ranks
+
+If this is the character’s first level in a class, a blade binder gains 1 rank in Melee and 1 rank in Ranged. He gains 1 more rank in each whenever a blade binder level brings his total levels in martial classes to 3, 6, 9, and so on. If either skill is already at its maximum, that rank goes into another physical skill instead.
 ## Stamina (Ex)
 
 At 1st level, a blade binder gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a>points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus his levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
@@ -82,7 +85,7 @@ In addition at 3rd level a blade binder expands his repertoire of his Ki Pool al
 
 - Ki Reflexes: Spend a ki point in place of a reaction.
 - Ki Dodge: Once per round, spend a ki point as a reaction to gain a +4 dodge bonus to AC for 1 round.
-- Ki Leap: Once per round, spend a ki point as a reaction to gain a +20 enhancement bonus to athletics checks made to jump for 1 round, and to be considered as having a running start when making such a check.
+- Ki Leap: Once per round, spend a ki point as a reaction to gain a +40 enhancement bonus to athletics checks made to jump for 1 round, and to be considered as having a running start when making such a check.
 
 If a blade binder gains a ki pool from another source, he does not combine the pools for the purposes of determining capacity, nor does he gain an additional ki pool, but may spend points from his ki pool to pay for abilities from either source that require ki points. If each pool requires different ability scores (such as Psyche and Focus) the blade binder may use the higher of the two ability scores when determining the capacity of his ki pool. The blade binder may add together his levels in all classes that grant a ki pool to determine the abilities of his ki pool class feature.
 
@@ -106,13 +109,13 @@ For a complete listing of binder specializations, see [[Binder Specializations]]
 
 ## Stable Binding  (Su)
 
-At 5th level, the blade binder may choose when summoning a weapon to make it a stable weapon capable of existing away from him longer than normal. Weapons summoned by the blade binder now last 1 minute per blade binder level after leaving his possession. Creatures can still detect the conjured, impermanent nature of the weaponry with a DC 10 Appraise or Profession(Blacksmith) check. The blade binder may spend an additional ki point when summoning this equipment to summon it directly within another creature’s possession within 15 feet + 5 feet per 4 blade binder levels.
+At 5th level, the blade binder may choose when summoning a weapon to make it a stable weapon capable of existing away from him longer than normal. Weapons summoned by the blade binder now last 1 minute per blade binder level after leaving his possession. Creatures can still detect the conjured, impermanent nature of the weaponry with an Appraise or Profession(Blacksmith) check (difficulty +0). The blade binder may spend an additional ki point when summoning this equipment to summon it directly within another creature’s possession within 15 feet + 5 feet per 4 blade binder levels.
 
 The blade binder may choose to spend an additional ki point when summoning a weapon to allow the weapon to persist for 1 hour per blade binder level, but when summoned in this way the weapon cannot have any blade improvements applied to it. At 11th weapons summoned in this way may apply a single blade improvement to these weapons. For every 6 levels thereafter the weapon may have one additional blade improvement up to the maximum the blade binder is normally allowed to apply to a single weapon.
 
 ## Binder’s Resilience (Ex)
 
-At 9th level, the blade binder becomes more attuned to his summoned equipment, making it difficult to harm them or separate him from them. The binder gains a +3 competence bonus against sunder attempts against his summoned weapons and armor, as well as a +3 competence bonus against disarm attempts against his summoned weapons. At 13th level and every 4 levels thereafter the blade binder improves these competence bonuses by 1.
+At 9th level, the blade binder becomes more attuned to his summoned equipment, making it difficult to harm them or separate him from them. The binder gains a +15 competence bonus against sunder attempts against his summoned weapons and armor, as well as a +15 competence bonus against disarm attempts against his summoned weapons. At 13th level and every 4 levels thereafter the blade binder improves these competence bonuses by 5 (maximum +30).
 
 ## Binder’s Mark
 

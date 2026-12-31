@@ -5,7 +5,7 @@ share: true
 min_rank: 1
 max_rank: 9
 rarity: Uncommon
-complexity: Simplistic(-5)
+complexity: Simplistic(+10)
 weight: 2 lb
 tags: ['Alchemical-Items']
 effect: An alchemical bomb is a splash weapon with a splash radius of 5 feet. This bomb deals 2d6 elemental damage, plus an additional 1d6 per rank after 1st, on a direct hit, and minimum damage to all creatures in the splash radius. The type of elemental damage is chosen when the bomb is created.

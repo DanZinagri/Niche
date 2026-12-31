@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Stamina or Mystic Pool, 20 ranks in Melee or Ranged
+prerequisite: Stamina or Mystic Pool, 4 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

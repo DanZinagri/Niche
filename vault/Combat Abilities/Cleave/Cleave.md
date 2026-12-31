@@ -7,7 +7,7 @@ tags:
   - Combat-Ability
 cost: "2 AP"
 uses: "Main-hand attack"
-prerequisite: "Strength 13, 2 ranks in Melee"
+prerequisite: "Strength 13, 1 rank in Melee"
 description: "Make a single melee attack against a foe within reach. If you hit, you deal damage normally and can make a bonus attack against another foe within reach. The bonus attack must be made with the same weapon as the first, and cannot be against the same target. If you have at least 3 MP remaining, you may Shift between the two attacks to bring a second target within reach.<br><br>You take a -10 penalty to all defenses until the start of your next turn."
 special: 
 ---

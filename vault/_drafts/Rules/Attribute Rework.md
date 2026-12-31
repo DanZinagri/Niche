@@ -88,6 +88,8 @@ Skill bonus = ability score + 2 for each rank + other modifiers
 
 ## Skill Ranks
 
+**Replaced:** the live rules now make a rank worth +5 (see [[Skill Ranks]]), with 1 physical and 2 mental ranks each level plus extra from classes. The +2 ranks and tables below are what the prototype uses.
+
 A skill can't have more ranks than your total Hit Dice, so it gains at most 1 each level. A rank is now worth +2 **(my number)**. A skill with every rank ends up exactly as high as it does with 2 ranks of +1 each level.
 
 Ranks each level come from the class and no longer from ability scores **(my numbers)**:

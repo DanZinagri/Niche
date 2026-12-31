@@ -6,8 +6,8 @@ size: Medium
 base_speed: (Slow and Steady) 20 feet, their speed cannot be reduced by armor or encumbrance.
 starting_languages: Common, Dwarven
 special_vision_types: Darkvision 30
-trait: Mountain Dwarves gain a +2 racial bonus to any Profession skill of their choice as well as a +2 racial bonus on all saving throws against poison, diseases, and spells.
-mixed_blood_trait: Mixed Blood Secondary Mountain Dwarves +2 racial bonus to any Profession skill of their choice.
+trait: Mountain Dwarves gain a +10 racial bonus to any Profession skill of their choice as well as a +2 racial bonus on all saving throws against poison, diseases, and spells.
+mixed_blood_trait: Mixed Blood Secondary Mountain Dwarves +10 racial bonus to any Profession skill of their choice.
 tags:
   - Races
   - Heritages

@@ -5,7 +5,7 @@ prerequisite:
 tags:
   - Rogue-Talent
   - Rogue
-description: When making jump checks, the rogue is always considered to have a running start. Also, when the rogue deliberately falls, a DC 15 Acrobatics check allows her to ignore the first 20 feet fallen, instead of the first 10 feet.
+description: When making jump checks, the rogue is always considered to have a running start. Also, when the rogue deliberately falls, an Acrobatics check (difficulty -10) allows her to ignore the first 20 feet fallen, instead of the first 10 feet.
 special:
 ---
 ```dataviewjs

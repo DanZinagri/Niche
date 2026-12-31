@@ -3,7 +3,7 @@ name: Painkiller
 share: true
 type: Ingested
 onset_time: 1 minute
-onset_effect: -1 on Agility-based skills, 1 lethal damage converted to nonlethal on next 10 hits
+onset_effect: -5 on Agility-based skills, 1 lethal damage converted to nonlethal on next 10 hits
 duration: 4 hours
 dc: 12
 save_type: Endurance

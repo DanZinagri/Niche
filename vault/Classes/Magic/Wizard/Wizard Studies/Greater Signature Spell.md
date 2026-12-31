@@ -3,7 +3,7 @@ name: Greater Signature Spell
 share: false
 prerequisite: Wizard 10th
 tags: ['Wizard-Studies', 'Wizard']
-description: The wizard gains a +2 bonus to concentration checks when casting his signature spell, and a +2 bonus on opposed checks to prevent his spell from being countered or dispelled.
+description: The wizard gains a +10 bonus to concentration checks when casting his signature spell, and a +10 bonus on SPB checks to prevent his spell from being countered or dispelled.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

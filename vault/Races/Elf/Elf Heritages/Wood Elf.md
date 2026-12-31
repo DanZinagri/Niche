@@ -6,8 +6,8 @@ size: Medium
 base_speed: 30 Feet
 starting_languages: Common, Elven
 special_vision_types: Dimvision 30
-trait: Wood Elves gain a +4 racial bonus on Survival, and treat their Strength as 2 higher for the purposes of meeting the strength requirement for bow Keyword weapons.
-mixed_blood_trait: Mixed Blood Secondary Wood Elves gain a +2 racial bonus on Survival skill checks.
+trait: Wood Elves gain a +20 racial bonus on Survival, and treat their Strength as 2 higher for the purposes of meeting the strength requirement for bow Keyword weapons.
+mixed_blood_trait: Mixed Blood Secondary Wood Elves gain a +10 racial bonus on Survival skill checks.
 tags:
   - Races
   - Heritages

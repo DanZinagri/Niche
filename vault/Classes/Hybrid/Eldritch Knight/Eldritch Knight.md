@@ -7,7 +7,7 @@ HitDie: d10
 Type: Hybrid
 share: true
 title: Eldritch Knight
-Prerequisites: BCB +3, 6 ranks in Melee or Ranged, Stamina Class Feature
+Prerequisites: BCB +3, 2 ranks in Melee or Ranged, Stamina Class Feature
 ---
 # Class Details
 Hit Die:  `= this.HitDie`
@@ -32,6 +32,9 @@ The following are class features of the Eldritch Knight.
 ## Weapon and Armor Proficiency
 
 Eldritch Knights gain no additional proficiencies with any weapon or armor.
+## Skill Ranks
+
+Whenever an Eldritch Knight level brings her total levels in hybrid classes to a multiple of 3, she gains 1 rank in Melee, Ranged, or Spellcraft. If the skill is already at its maximum, she picks another of the three, or a physical skill if all three are at their maximum.
 ## Implements
 
 An Eldritch knight gains no new implements, and utilizes any implements from existing casting classes.
@@ -40,7 +43,7 @@ An Eldritch knight gains no new implements, and utilizes any implements from exi
 An eldritch knight may combine spells and talents to create magical effects, and uses her choice of Intelligence, Focus, or Psyche as her Casting Ability Modifier.
 ## Caster’s Concentration
 
-As a spellcaster you gain a bonus rank in the concentration skill for every level of Eldritch Knight you possess.
+As a spellcaster, an Eldritch Knight gains 1 rank in the Concentration skill at 5th and 10th level. If the skill is already at its maximum, that rank goes into another mental skill instead.
 ## Mystic Pool
 
 An eldritch knight learns to push their natural energies to create both the magical and extraordinary. This pool contains a number of points equal to her levels in eldritch knight. A mystic pool may be used as a stamina or a spell point pool, though it does not stack with either when determining the size of either pool. Similar to a stamina and spell point pool, a mystic pool restores itself after a long rest.
@@ -78,7 +81,7 @@ At 3rd level, and every 3 levels thereafter, the eldritch knight treats her SPB 
 At 4th level, Once per day, plus an additional time per day for every 2 levels of Eldritch Knight she possesses, the Eldritch Knight may convert one spell point or stamina point into a mystic pool point. The eldritch knight may use this ability as 4 AP action.
 ## Eldritch Parry (Ki)
 
-At 5th level, an eldritch knight once per round may spend a reaction to turn aside a single hostile spell targeting her with her weapon, in place of her defenses or saving throw. Her chance to succeed is 50 + her Melee skill bonus - the save penalty of the spell - half of the caster’s ranks in Spellcraft - 15, to a maximum of 75%. On a success, the spell is treated as if it had missed, or the eldritch knight had made a successful saving throw. If she succeeds by two degrees of success or more the spell is instead completely negated and dispelled.
+At 5th level, an eldritch knight once per round may spend a reaction to turn aside a single hostile spell targeting her with her weapon, in place of her defenses or saving throw. Her chance to succeed is 50 + her Melee skill bonus - the save penalty of the spell - half of the caster’s rank bonus in Spellcraft - 15, to a maximum of 75%. On a success, the spell is treated as if it had missed, or the eldritch knight had made a successful saving throw. If she succeeds by two degrees of success or more the spell is instead completely negated and dispelled.
 ## Invigorating Magic
 
 At 6th level, when the Eldritch Knight casts a spell with himself as the target, or is one of the creatures affected by the spell, the Eldritch Knight gains a number of temporary hit points equal to his SPB. These temporary hit points do not stack with themselves, but last for 1 minute.
@@ -95,4 +98,4 @@ At 9th level, whenever an eldritch knight casts a spell she may add one and a ha
 This ability only functions while the eldritch knight has 1 or more points in her mystic pool, spell pool, and stamina pool.
 ## Eldritch Might
 
-At 10th level, the eldritch knight learns to pour her martial power into her magic and let her magic push her might to further limits. A number of times per day equal to her levels in eldritch knight plus her casting ability modifier, when casting a spell she may use half her ranks in Melee in place of her BCB for the purposes of determining the power of the spell she is attempting to cast, or may use her Spellcraft skill bonus in place of her Melee or Ranged skill bonus for an attack (if it would be beneficial). If neither would be beneficial she may instead use this ability to grant herself a +2 bonus to BCB for the spell or a +10 bonus to the attack.
+At 10th level, the eldritch knight learns to pour her martial power into her magic and let her magic push her might to further limits. A number of times per day equal to her levels in eldritch knight plus her casting ability modifier, when casting a spell she may use half her rank bonus in Melee in place of her BCB for the purposes of determining the power of the spell she is attempting to cast, or may use her Spellcraft skill bonus in place of her Melee or Ranged skill bonus for an attack (if it would be beneficial). If neither would be beneficial she may instead use this ability to grant herself a +2 bonus to BCB for the spell or a +10 bonus to the attack.

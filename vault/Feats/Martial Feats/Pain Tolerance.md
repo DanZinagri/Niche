@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: 8 ranks in Melee or Ranged
+prerequisite: 2 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

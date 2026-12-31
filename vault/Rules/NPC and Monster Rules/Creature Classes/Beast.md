@@ -29,6 +29,10 @@ The following are class features of a Beast.
 
 A beast is proficient with no weapons or armor.
 
+### Skill Ranks
+
+If this is the creature’s first level in a class, a beast gains 1 rank in Melee and 1 rank in Ranged. It gains 1 more rank in each whenever a beast level brings its total levels in creature classes to 6, 12, 18, and so on. If either skill is already at its maximum, that rank goes into another physical skill instead.
+
 ### [[Combat Statistics#Stamina|Stamina]] (Ex)
 
 At 1st level, a beast gains access to a pool of stamina points that allow them to perform feats of strength and agility. This pool contains a number of stamina points equal to their Endurance modifier plus their levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
@@ -88,9 +92,9 @@ At 1st level, and every 2 levels thereafter the beast gains one of the following
 - Tough: The beast gains a +2 class bonus to Endurance.
 - Burly: The beast’s bonus to natural armor improves by 1 point. This ability may only be taken up to 3 times.
 - Powerful Jaws(requires Bite): The beast’s natural weapon damage for their bite improves by 1 step. In addition their bite natural weapon gains the Grab feat as a bonus feat, even if they would not meet the prerequisites.
-- Bear Hug(requires Claws): The beast’s natural weapon damage for their claws improves by 1 step. In addition their claw natural weapons gain the Grab feat as a bonus feat, even if they would not meet the prerequisites. In addition the creature may choose to use both of their claws in a grapple gaining a +2 bonus to CMB/CMD to maintain a grapple.
+- Bear Hug(requires Claws): The beast’s natural weapon damage for their claws improves by 1 step. In addition their claw natural weapons gain the Grab feat as a bonus feat, even if they would not meet the prerequisites. In addition the creature may choose to use both of their claws in a grapple gaining a +10 bonus to MSB to maintain a grapple.
 - Animalistic Maneuvers: The beast gains the Reckless Maneuvers feat as a bonus feat.
-- True Bull Rush: The beast gains Forceful Bull rush as a bonus feat. In addition the creature may treat their ranks in Melee as equal to twice their Hit Dice for determining the bonuses from this feat.
+- True Bull Rush: The beast gains Forceful Bull rush as a bonus feat. In addition the creature may treat their ranks in Melee as equal to 1 + 1 for every 3 Hit Dice for determining the bonuses from this feat.
 - Tracker: The beast gains the scent ability.
 - Giant(Requires Beast 3): If taken by a creature below medium size, this adjusts their size to medium. If taken by a creature at medium or above, their size is increased by one step. This may be taken twice to a maximum of Large.
 
@@ -104,7 +108,7 @@ At 2nd level, the beast gains an additional 2 hit points per level of beast. In 
 
 ### Home Terrain (Ex)
 
-At 3rd level, the beast selects a single type of terrain that they naturally occur and/or live in (such as Forest, Plains, Desert, ect..) . While within this terrain the creature gains a +5 class bonus to survival checks, improving by 1 for each level after 3rd to a maximum of +10.
+At 3rd level, the beast selects a single type of terrain that they naturally occur and/or live in (such as Forest, Plains, Desert, ect..) . While within this terrain the creature gains a +15 class bonus to survival checks, improving by 3 for each level after 3rd to a maximum of +30.
 
 ### Cornered Animal (Ex)
 

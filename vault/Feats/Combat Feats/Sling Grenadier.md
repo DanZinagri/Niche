@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Rapid Reload, 8 ranks in Melee or Ranged
+prerequisite: Rapid Reload, 2 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

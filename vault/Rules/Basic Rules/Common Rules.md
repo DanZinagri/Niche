@@ -7,7 +7,7 @@ This page details a number of common rules a player may run into. This is simila
 
 ## Always Round Down
 
-Unless otherwise specified this system assumes a creature will always round down to the nearest whole number when dealing with anything that would result in a fraction or decimal. For example, a character with 7 ranks in Melee who adds a quarter of those ranks to a damage roll would add 1.
+Unless otherwise specified this system assumes a creature will always round down to the nearest whole number when dealing with anything that would result in a fraction or decimal. For example, a character with a rank bonus of 15 in Melee who adds a quarter of that bonus to a damage roll would add 3.
 
 ## Specific Overrides General
 

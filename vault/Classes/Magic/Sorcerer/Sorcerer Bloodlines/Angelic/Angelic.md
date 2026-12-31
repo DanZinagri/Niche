@@ -4,7 +4,7 @@ tags:
   - Sorcerer-Bloodline
   - Sorcerer
 HitDie: d8
-MeleeRanks: 'Every 2 levels'
+MeleeRanks: 'Every 10 levels'
 BCB: 1
 title: Angelic
 ---
@@ -13,7 +13,7 @@ Your lineage is that of angels. Similar to Nephilim your heritage is that of hea
 ## Ability Adjustments
 The Angelic Bloodline adjusts the following sorcerer progressions:
  - **Hit Dice:** d8
- - **Free Ranks in Melee and Ranged:** 1 rank in each every 2 levels
+ - **Free Ranks in Melee and Ranged:** 1 rank in each every 10 levels
  - **Base Caster Bonus:** High (1)
 
 ## Bloodline Implement
@@ -29,7 +29,7 @@ The sorcerer’s skin begins to take on a more fair complexion as well as gainin
 The sorcerer’s skin begins to harden against outside harm.  The sorcerer gains DR 1/- improving by 1 for every 2 levels of sorcerer he possesses.
 
 ## Emerging Power - Angelic Blessing
-You gain the ability to bless your allies adjusting their fates to become more favorable. As a 3 AP action may select one ally within 30 feet granting them a +1 luck bonus to a number of d20 rolls equal to your CAM, for up to 1 minute. The creature cannot choose which d20 roll these apply to. For every 6 levels of sorcerer you possess you can select an additional creature per use of this ability. At 10th level and every 10 levels thereafter this bonus improves by an additional 1.
+You gain the ability to bless your allies adjusting their fates to become more favorable. As a 3 AP action may select one ally within 30 feet granting them a +1 luck bonus to d20 rolls, or a +5 luck bonus to percentile checks, on a number of rolls equal to your CAM, for up to 1 minute. The creature cannot choose which rolls these apply to. For every 6 levels of sorcerer you possess you can select an additional creature per use of this ability. At 10th level and every 10 levels thereafter this bonus improves by an additional 1 (5 for percentile checks).
 
 ## Bloodline Senses - Angelic Senses
 You attain the senses of an Angel, in addition becoming attuned to the suffering of creatures. You gain lifesense 30 feet; any creature you can detect with lifesight you can also determine if they are above or below half their hit points. At 10th level this lifesense improves to 60 feet.

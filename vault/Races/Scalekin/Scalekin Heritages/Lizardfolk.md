@@ -7,7 +7,7 @@ base_speed: 30 Feet
 starting_languages: Common, Draconic
 special_vision_types: Dimvision 30
 trait: Lizardfolk may select one extra feat at 1st level.
-mixed_blood_trait: Mixed Blood Secondary Lizardfolk gain 1 additional skill point per level.
+mixed_blood_trait: Mixed Blood Secondary Lizardfolk gain 1 additional skill rank at 1st and 5th level, and every 5 levels thereafter.
 tags:
   - Races
   - Heritages

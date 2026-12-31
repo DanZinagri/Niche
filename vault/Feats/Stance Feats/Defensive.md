@@ -1,13 +1,13 @@
 ---
 fileClass:
   - Feat
-prerequisite: 2 ranks in Melee or Ranged
+prerequisite: 1 rank in Melee or Ranged
 share: true
 tags:
   - Feat
   - Stance-Feat
 feat_type: Stance
-benefit: When in Defensive Stance, you reduce the penalty for fighting defensively by 5 and increase the bonus by 5. At 8 ranks in Melee and every 16 ranks thereafter, you may take an additional -5 penalty to attacks to gain an additional +5 bonus to all defenses on top of the bonus normally provided by fighting defensively. At 20 ranks in Melee, you reduce the penalty from fighting defensively by an additional 5. In addition, a character in Defensive Stance increases the bonus to defenses provided by the Total Defense action by 5 + 5 per 10 ranks in Melee.
+benefit: When in Defensive Stance, you reduce the penalty for fighting defensively by 5 and increase the bonus by 5. At 2 ranks in Melee and every 3 ranks thereafter, you may take an additional -5 penalty to attacks to gain an additional +5 bonus to all defenses on top of the bonus normally provided by fighting defensively. At 4 ranks in Melee, you reduce the penalty from fighting defensively by an additional 5. In addition, a character in Defensive Stance increases the bonus to defenses provided by the Total Defense action by 5 + 5 per 2 ranks in Melee.
 special: 
 title: Defensive
 ---

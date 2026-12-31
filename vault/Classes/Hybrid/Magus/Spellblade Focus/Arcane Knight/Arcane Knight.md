@@ -9,7 +9,7 @@ title: Arcane Knight
 
 - **Bonus Affinity**: `= this.affinity`
 ## Basic Training
-The magus gains Armored Caster a second time as a bonus feat. If the magus already possesses this feat or gains it later he may add half his armor bonus, up to maximum equal to his magus level, to his touch AC and CMD; this ability stacks with similar abilities such as the nimble property of armor; this bonus only applies while the magus is fighting defensively.
+The magus gains Armored Caster a second time as a bonus feat. If the magus already possesses this feat or gains it later he may add half his armor bonus, up to maximum equal to his magus level, to his touch AC, and five times that amount (maximum +30) to his MSB when resisting maneuvers; this ability stacks with similar abilities such as the nimble property of armor; this bonus only applies while the magus is fighting defensively.
 ## Improved Training
 The magus may use his mystic combat ability as part of taking a total defense action without increasing the AP cost. At 8th level the magus gains two additional uses of mystic combat per day.
 ## Advanced Training

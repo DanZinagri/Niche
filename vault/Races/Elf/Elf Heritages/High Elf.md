@@ -6,8 +6,8 @@ size: Medium
 base_speed: 30 Feet
 starting_languages: Common or Elven
 special_vision_types: Dimvision 30
-trait: High elves gain a +4 racial bonus on perception and concentration skill checks.
-mixed_blood_trait: Mixed Blood Secondary High Elves gain a +2 racial bonus on concentration skill checks.
+trait: High elves gain a +20 racial bonus on perception and concentration skill checks.
+mixed_blood_trait: Mixed Blood Secondary High Elves gain a +10 racial bonus on concentration skill checks.
 tags:
   - Races
   - Heritages

@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Agi 15, Rapid Reload, Trigger Mastery, 12 ranks in Melee or Ranged
+prerequisite: Agi 15, Rapid Reload, Trigger Mastery, 3 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

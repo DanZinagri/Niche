@@ -6,8 +6,8 @@ size: Large
 base_speed: 25 Feet
 starting_languages: Common, Draconic
 special_vision_types: Dimvision 30
-trait: Serpentfolk gain the Undersized Weapons(short) universal ability, a +4 racial bonus to Saves against Reposition attempts, and ignore any penalties from being prone (including provoking attacks of opportunity for standing). In addition Serpentfolk have their type changed to Monstrous Humanoids instead of humanoids.
-mixed_blood_trait: Mixed Blood Secondary Serpentfolk gain a +2 racial bonus to Saves against Reposition attempts.
+trait: Serpentfolk gain the Undersized Weapons(short) universal ability, a +20 racial bonus to Saves against Reposition attempts, and ignore any penalties from being prone (including provoking attacks of opportunity for standing). In addition Serpentfolk have their type changed to Monstrous Humanoids instead of humanoids.
+mixed_blood_trait: Mixed Blood Secondary Serpentfolk gain a +10 racial bonus to Saves against Reposition attempts.
 tags:
   - Races
   - Heritages

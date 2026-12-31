@@ -64,7 +64,7 @@ Table: Companion
 
 - **Base Size**: Medium. You may choose to make a companion Small-sized instead of Medium-sized. In this case, the companion gains the usual changes for being Small.
 - **Spell Prowess Bonus**: This is an indicator of the SPB of the summoner that summoned the companion. This helps indicate what hit dice and other features the companion possesses.
-- **Skill Ranks**: A companion gains 2+Int Modifier skill points per hit die.
+- **Skill Ranks**: A companion gains 1 skill rank per hit die, which may be used for a physical or mental skill.
 - **Hie Die**: All companions have a d8 hit die. Gaining average hit points plus 5. Hit die progresses at a rate of one hit die per SPB of the caster.
 - **Natural Armor**: Companion's selected form usually determines their natural armor as well as the rate it progresses.
 - **Saves**: A companion’s saving throws use its ability scores. See [[Saving Throws]].
@@ -73,7 +73,7 @@ Table: Companion
 - **Ability Score Increase**: Just like player characters and monsters, a companion gains a permanent +1 inherent bonus to an ability score of the caster’s choice for every Hit Dice possessed plus an additional +1 every even hit dice. A single stat cannot have more than ½ the creature’s hit dice rounded up in inherent bonus for a single stat.
 - **Devotion**: At 6 Hit Dice, a companion gains a +4 morale bonus on saves against mind-affecting keyword spells and effects.
 - **Maximum Traits**: Similar to creatures under the effects of the Transformation or Alter Self spells a companion gains traits. These traits are drawn from a list of traits available to their form, or others based on other form or alter talents the caster may have access to, similar to the transformation and alter self spells. A companion gains access to a single trait gaining an additional trait for every 5 hit dice it possesses.
-- **Combat Skill Ranks:** A companion gains 1 rank in Melee and 1 rank in Ranged per hit die it possesses.
+- **Combat Skill Ranks:** A companion gains 1 rank in Melee and 1 rank in Ranged at 1 hit die, at 6 hit dice, and every 6 hit dice thereafter.
 
 ## Creating a Companion
 

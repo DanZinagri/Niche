@@ -34,6 +34,9 @@ The following are class features of the rogue.
 
 A rogue is proficient with all simple weapons and armor. If this is the character’s first level in a class he gains proficiency in all light martial armor and any martial weapon with the light keyword.
 
+## Skill Ranks
+
+If this is the character’s first level in a class, a rogue gains 1 rank in Melee and 1 rank in Ranged. She gains 1 more rank in each whenever a rogue level brings her total levels in martial classes to 3, 6, 9, and so on. If either skill is already at its maximum, that rank goes into another physical skill instead. In addition, a rogue gains 1 more physical skill rank and 1 more mental skill rank at each rogue level.
 ## Stamina (Ex)
 
 At 1st level, a rogue gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allows her to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus her levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
@@ -44,7 +47,7 @@ A rogue gains a combat talent at 1st level and at every even level, each combat 
 
 ## Rogue’s Niche (Ex)
 
-At 1st level the rogue may pick two niches that define type of rogue she wishes to be, gaining various the listed benefits. Each niche has an associated skill, the rogue treats their ranks in the associated skill as 5 higher for the purposes of qualifying for feats, or determining the effects of feats that rely on the ranks of the associated skill; this stacks with other abilities that would allow the rogue to treat their skill as possessing additional ranks, such as the Skill Focus feat.
+At 1st level the rogue may pick two niches that define type of rogue she wishes to be, gaining various the listed benefits. Each niche has an associated skill, the rogue treats their ranks in the associated skill as 1 higher for the purposes of qualifying for feats, or determining the effects of feats that rely on the ranks of the associated skill; this stacks with other abilities that would allow the rogue to treat their skill as possessing additional ranks, such as the Skill Focus feat.
 
 For a complete listing of Rogue Niches see [[List of Rogue Niches]]
 ## Rogue’s Insight (Ex)
@@ -80,7 +83,7 @@ At 5th and 7th level, the Rogue gains access to a more powerful specialization k
 For a complete listing of Improved Niches see [[List of Improved Niches]]
 ## Skill Mastery
 
-At 6th level, the rogue becomes so confident in the use of certain skills that she can use them reliably even under adverse conditions. Upon gaining this ability, she selects a number of skills equal to her Intelligence modifier (minimum 1). When making a skill check with one of these skills, she may take 10 even if normally unable to do so.
+At 6th level, the rogue becomes so confident in the use of certain skills that she can use them reliably even under adverse conditions. Upon gaining this ability, she selects a number of skills equal to her Intelligence modifier (minimum 1). When making a skill check with one of these skills, she may make a routine check even if normally unable to do so.
 ## Light Steps
 
 At 7th level, by spending 1 stamina as a 4 AP action the rogue may move up to twice her speed, ignoring difficult terrain. While using this ability she may run across any surface; allowing the rogue to move across water, lava, or even the thinnest tree branches. The rogue must end her move on a surface that can support her normally or immediately fall. She cannot move across air in this way, nor can she walk up walls or other vertical surfaces, unless she has some other ability that would allow her to do so. When moving in this way, she does not take damage from surfaces or hazards that react to being touched, such as lava, caltrops, or traps with pressure plates; nor does she need to make Acrobatics checks to avoid falling on slippery or rough surfaces.

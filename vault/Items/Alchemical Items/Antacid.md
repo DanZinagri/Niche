@@ -5,7 +5,7 @@ share: true
 min_rank: 1
 max_rank: 10
 rarity: Uncommon
-complexity: Effortless(-10)
+complexity: Effortless(+20)
 weight: ½ lb
 tags: ['Alchemical-Items']
 effect: The antacid suppresses the effects of the sickened condition for 10 minutes per rank. If the creature is nauseated it instead reduces the effect to sickness for the duration of the alchemical item.

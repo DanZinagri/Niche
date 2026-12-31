@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Lightning Reflexes, 16 ranks in Melee or Ranged
+prerequisite: Lightning Reflexes, 4 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

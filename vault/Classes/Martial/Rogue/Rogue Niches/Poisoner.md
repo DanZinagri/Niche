@@ -5,7 +5,7 @@ tags:
   - Rogue-Niche
   - Rogue
 associated_Skill: Profession(Toxicologist)
-description: The rogue is adept at the use and creation of poison willing to use any tactic to achieve their goal. The poisoner gains the Poison Use skill feat as a bonus feat, if the rogue already possesses this feat or gains it later they instead gain a +2 untyped bonus on Profession(Toxicologist) checks.
+description: The rogue is adept at the use and creation of poison willing to use any tactic to achieve their goal. The poisoner gains the Poison Use skill feat as a bonus feat, if the rogue already possesses this feat or gains it later they instead gain a +10 untyped bonus on Profession(Toxicologist) checks.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

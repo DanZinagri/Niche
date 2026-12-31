@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Duelist Stance, Stamina, 12 ranks in Melee or Ranged
+prerequisite: Duelist Stance, Stamina, 3 ranks in Melee or Ranged
 share: 
 tags: 
 feat_type: Martial

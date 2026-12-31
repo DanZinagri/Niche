@@ -11,7 +11,7 @@ Because the rider is moved with the mount, the rider’s movement while mounted 
 
 ## Combat While Mounted
 
-When guiding a mount of animal intelligence, the rider must make a DC 5 ride check as a 1 AP action to direct it, usually requiring the rider to hold onto the mount’s reins or for the mount itself to assist in directing it. If the rider wishes to guide the mount without the use of reigns so that its hands are free to perform other actions, it is instead a DC 8 ride check. If this check is failed, the mount does not follow the rider’s direction on that turn and the rider may attempt the check again so long as the rider has the required AP to do so.
+When guiding a mount of animal intelligence, the rider must make a ride check (difficulty +10) as a 1 AP action to direct it, usually requiring the rider to hold onto the mount’s reins or for the mount itself to assist in directing it. If the rider wishes to guide the mount without the use of reigns so that its hands are free to perform other actions, the difficulty is instead +4. If this check is failed, the mount does not follow the rider’s direction on that turn and the rider may attempt the check again so long as the rider has the required AP to do so.
 
 A mount that is not trained for combat will attempt to flee on its turn unless the rider succeeds on a check to direct its movement. A mount that is trained for combat will remain in place on its turn unless directed to move; if the mount had been directed to attack a target on the previous turn, it may take the Focused Attack action at that target, or the Shift action to keep the target within its range, without direction by the rider and may make attacks of opportunity if they arise.
 
@@ -39,11 +39,11 @@ The rider and mount still act on the same initiative, but the mount may choose t
 
 ## Casting Spells While Mounted
 
-The rider may cast spells normally while mounted as long as the mount did not move on its last turn and any casting is performed before the mount begins moving on the current turn. If the mount performs any movement on its turn other than taking the Shift action, the rider may still cast a spell at any point before, during, or after this movement, but doing so requires a Concentration skill check due to the motion (DC 5 + ½ the BCB of the spell) if the mount has moved less than its base speed during the turn. If the mount moves more than its base speed during the turn, this is treated as vigorous motion (DC 10 + ½ the BCB of the spell), and if the mount takes the Run action this is treated as violent motion (DC 15 + ½ BCB of the spell).
+The rider may cast spells normally while mounted as long as the mount did not move on its last turn and any casting is performed before the mount begins moving on the current turn. If the mount performs any movement on its turn other than taking the Shift action, the rider may still cast a spell at any point before, during, or after this movement, but doing so requires a Concentration skill check due to the motion (difficulty +10, and -1 for each point of the spell’s BCB) if the mount has moved less than its base speed during the turn. If the mount moves more than its base speed during the turn, this is treated as vigorous motion (difficulty -1 for each point of the spell’s BCB), and if the mount takes the Run action this is treated as violent motion (difficulty -10, and -1 for each point of the spell’s BCB).
 
 ## The Mount Falls
 
-If the mount falls prone (including falling unconscious or dying), the rider is unseated and must succeed on a DC 15 Ride check to soften the fall; failing this check causes the rider to take 1d6 points of falling damage.
+If the mount falls prone (including falling unconscious or dying), the rider is unseated and must succeed on a Ride check (difficulty -10) to soften the fall; failing this check causes the rider to take 1d6 points of falling damage.
 
 ## Unconscious Rider
 

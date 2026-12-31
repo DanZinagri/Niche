@@ -6,8 +6,8 @@ size: Medium
 base_speed: (Slow and Steady) 20 feet, their speed cannot be reduced by armor or encumbrance.
 starting_languages: Common, Dwarven
 special_vision_types: Darkvision 30
-trait: Runetouched Dwarves gain a +4 racial bonus to Use Magic Device. In addition Runetouched dwarves gain Magic Craftsman as a bonus feat.
-mixed_blood_trait: Mixed Blood Secondary Runtouched Dwarves +2 racial bonus to Use Magic Device checks.
+trait: Runetouched Dwarves gain a +20 racial bonus to Use Magic Device. In addition Runetouched dwarves gain Magic Craftsman as a bonus feat.
+mixed_blood_trait: Mixed Blood Secondary Runtouched Dwarves +10 racial bonus to Use Magic Device checks.
 tags:
   - Races
   - Heritages

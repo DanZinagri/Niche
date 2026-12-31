@@ -5,7 +5,7 @@ tags:
   - Rogue-Niche
   - Rogue
 associated_Skill: Bluff
-description: When wielding a weapon with the Dueling keyword the rogue gains a +1 bonus to bluff   checks made to feint a creature and a +1 to sense motive checks made against Feints made against the rogue. This bonus increases by 1 for every 10 ranks of Bluff she possesses (minimum 0). This bonus is not increased for wielding multiple weapons with the Dueling keyword.
+description: When wielding a weapon with the Dueling keyword the rogue gains a +5 bonus to bluff   checks made to feint a creature and a +5 to sense motive checks made against Feints made against the rogue. This bonus increases by 5 for every 2 ranks of Bluff she possesses (maximum +30). This bonus is not increased for wielding multiple weapons with the Dueling keyword.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

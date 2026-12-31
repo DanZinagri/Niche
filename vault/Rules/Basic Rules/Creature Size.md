@@ -27,24 +27,24 @@ A creature can move through a square occupied by a creature at least two size ca
 
 ### Attacking Larger or Smaller Creatures
 
-Creatures larger or smaller than medium gain a bonus/penalty to Dodge, attacks, MSB, and saves against maneuvers based on their size category, as seen on the creature size chart. This bonus/penalty applies when attacking and defending from other creatures, but does not apply when doing aid another checks or when attacking an object (such as when attacking a specific square).
+Creatures larger or smaller than medium gain a bonus/penalty to Dodge, attacks, and MSB based on their size category, as seen on the creature size chart. This bonus/penalty applies when attacking and defending from other creatures, but does not apply when doing aid another checks or when attacking an object (such as when attacking a specific square).
 
 ### Creature Size chart
 
-All creatures above or below medium receive the following bonuses and penalties based on their size. Bonuses/Penalties to Dodge and attacks do not apply to MSB or Saves against maneuvers and rather have their own separate bonus/penalty to be applied instead.
+All creatures above or below medium receive the following bonuses and penalties based on their size. Bonuses/Penalties to Dodge and attacks do not apply to MSB, which has its own separate bonus/penalty instead.
 
-|Creature Size|Size Modifier to Attacks and Dodge|Size Modifier to MSB and Saves vs Maneuvers|Size Modifier to Stealth and Flying|Space|Natural Reach|
+|Creature Size|Size Modifier to Attacks and Dodge|Size Modifier to MSB|Size Modifier to Stealth and Flying|Space|Natural Reach|
 |---|---|---|---|---|---|
-|Fine|+4|-4|+16|1/2 ft.|0|
-|Diminutive|+3|-3|+12|1 ft.|0|
-|Tiny|+2|-2|+8|2-1/2 ft.|0|
-|Small|+1|-1|+4|5 ft.|5 ft.|
+|Fine|+4|-20|+32|1/2 ft.|0|
+|Diminutive|+3|-15|+24|1 ft.|0|
+|Tiny|+2|-10|+16|2-1/2 ft.|0|
+|Small|+1|-5|+8|5 ft.|5 ft.|
 |Medium|+0|+0|+0|5 ft.|5 ft.|
-|Large (tall)|-1|+1|-4|10 ft.|10 ft.|
-|Large (long)|-1|+1|-4|10 ft.|5 ft.|
-|Huge (tall)|-2|+2|-8|15 ft.|15 ft.|
-|Huge (long)|-2|+2|-8|15 ft.|10 ft.|
-|Gargantuan (tall)|-3|+3|-12|20 ft.|20 ft.|
-|Gargantuan (long)|-3|+3|-12|20 ft.|15 ft.|
-|Colossal (tall)|-4|+4|-16|30 ft.|30 ft.|
-|Colossal (long)|-4|+4|-16|30 ft.|20 ft.|
+|Large (tall)|-1|+5|-8|10 ft.|10 ft.|
+|Large (long)|-1|+5|-8|10 ft.|5 ft.|
+|Huge (tall)|-2|+10|-16|15 ft.|15 ft.|
+|Huge (long)|-2|+10|-16|15 ft.|10 ft.|
+|Gargantuan (tall)|-3|+15|-24|20 ft.|20 ft.|
+|Gargantuan (long)|-3|+15|-24|20 ft.|15 ft.|
+|Colossal (tall)|-4|+20|-32|30 ft.|30 ft.|
+|Colossal (long)|-4|+20|-32|30 ft.|20 ft.|

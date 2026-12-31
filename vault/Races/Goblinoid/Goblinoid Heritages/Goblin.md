@@ -6,7 +6,7 @@ size: Small
 base_speed: 30 Feet
 starting_languages: Common or Goblin
 special_vision_types: Darkvision 30
-trait: Goblins gain a +4 racial bonus to Stealth and Sleight of Hand checks.
+trait: Goblins gain a +20 racial bonus to Stealth and Sleight of Hand checks.
 mixed_blood_trait: Mixed Blood Secondary Goblins gain Dimvision 30; or improve their existing Dimvision by 15 feet.
 tags:
   - Races

@@ -20,24 +20,24 @@ Each of the nine categories of the Perform skill includes a variety of methods, 
 - Wind instruments (flute, pan pipes, recorder, trumpet)
 - Sing (ballad, chant, melody)
 
-|Perform DC|Performance|
+|Degrees of Success|Performance|
 |---|---|
-|10|Routine performance. Trying to earn money by playing in public is akin to begging. You can earn 1d10 gp/day.|
-|20|Enjoyable performance. In a prosperous city, you can earn 2d6 gp/day.|
-|30|Great performance. In a prosperous city, you can earn 3d10 gp/day. In time, you may be invited to join a professional troupe and may develop a regional reputation.|
-|40|Memorable performance. In a prosperous city, you can earn 6d6 gp/day. In time, you may come to the attention of noble patrons and develop a national reputation.|
-|50|Extraordinary performance. In a prosperous city, you can earn 10d10 gp/day. In time, you may draw attention from distant patrons, or even from extraplanar beings.|
+|0|Routine performance. Trying to earn money by playing in public is akin to begging. You can earn 1d10 gp/day.|
+|2|Enjoyable performance. In a prosperous city, you can earn 2d6 gp/day.|
+|4|Great performance. In a prosperous city, you can earn 3d10 gp/day. In time, you may be invited to join a professional troupe and may develop a regional reputation.|
+|6|Memorable performance. In a prosperous city, you can earn 6d6 gp/day. In time, you may come to the attention of noble patrons and develop a national reputation.|
+|8|Extraordinary performance. In a prosperous city, you can earn 10d10 gp/day. In time, you may draw attention from distant patrons, or even from extraplanar beings.|
 
 ## Common Uses
 
-You can impress audiences with your talent and skill in your chosen performance type.
+You can impress audiences with your talent and skill in your chosen performance type. Make a Perform check with a difficulty of +0, with your degrees of success determining the quality of the performance on the table above. On a failure you earn nothing.
 
 ## Action/Retry
 
 Trying to earn money by playing in public requires anywhere from an evening’s work to a full day’s performance.
 
-You may retry a failed Perform check, but a new check does not negate previous failures, and an audience that has been unimpressed in the past is likely to be prejudiced against future performances, Increasing the DC by 2 for each previous failure.
+You may retry a failed Perform check, but a new check does not negate previous failures, and an audience that has been unimpressed in the past is likely to be prejudiced against future performances, imposing a cumulative -4 penalty for each previous failure.
 
 ## Modifiers
 
-Equipment A masterwork musical instrument gives you a +2 circumstance bonus on all Perform checks that involve its use.
+Equipment A masterwork musical instrument gives you a +10 circumstance bonus on all Perform checks that involve its use.

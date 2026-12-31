@@ -11,7 +11,7 @@ title: Arcane Brutality
 ## Basic Training
 When wielding a two-handed weapon the magus may add half his magus level (minimum 1) to the damage of any spell cast using spellstrike even if the spell would not normally deal damage.
 ## Improved Training
-When attempting a combat maneuver with a two handed weapon, the magus may spend 1 point from his ki pool as part of the combat maneuver to treat his ranks in Melee as equal to twice his magus level, if higher, for the purposes of determining his MSB for that combat maneuver.
+When attempting a combat maneuver with a two handed weapon, the magus may spend 1 point from his ki pool as part of the combat maneuver to treat his ranks in Melee as equal to 1 + 1 for every 3 magus levels, if higher, for the purposes of determining his MSB for that combat maneuver.
 ## Advanced Training
 When wielding a two handed weapon the magus ignores a number of points of elemental damage reduction from elemental resist equal to half his magus level.
 ## Master Training

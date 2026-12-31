@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Riposte, 22 ranks in Melee or Ranged
+prerequisite: Riposte, 5 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

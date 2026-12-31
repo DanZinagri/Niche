@@ -2,7 +2,7 @@
 name: Mega Healing Potion, Improved
 share: false
 cost: 2,430 gp
-craft_dc: 55
+craft_difficulty: "-90"
 rank: 1
 rarity: Legendary
 tags: ['Potions']

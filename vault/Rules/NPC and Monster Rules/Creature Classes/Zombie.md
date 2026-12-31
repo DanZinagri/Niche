@@ -31,6 +31,10 @@ The following are class features of a zombie.
 
 A zombie gains no additional weapon or armor proficiencies.
 
+### Skill Ranks
+
+If this is the creature’s first level in a class, a zombie gains 1 rank in Melee and 1 rank in Ranged. It gains 1 more rank in each whenever a zombie level brings its total levels in creature classes to 6, 12, 18, and so on. If either skill is already at its maximum, that rank goes into another physical skill instead.
+
 ### Undeath
 
 When a living creature gains levels in an undead class they gain the undead type in addition to their previous creature type. Any features of the undead that conflict with the creature’s base type (such as being alive, requiring to eat/sleep/ect..) are overwritten by the undead type, but the creature retains their base type for the purposes of continuing to meet qualifications for their creature type (as long as those qualifications do not conflict with the undead type such as needing to be alive).
@@ -45,9 +49,9 @@ Unlike normal classes, creature classes do not count as either Martial or Castin
 
 ### Mindless Undead
 
-This type of undead class is a mindless undead, gaining immunity to all mind-affecting and illusion type spells. This creature has no intelligence modifier, gaining minimum skill ranks per level. Skill ranks gained from this class while they remain mindless must be used in physical-based skills (strength, dex, constitution), except for concentration. In addition the creature cannot take levels in other classes until the creature gains an intelligence score; the creature retains all classes, feats, and class features from its time alive. Feats the undead would no longer qualify for due to lacking an intelligence score cease to function (as well as any feats using that feat as a prerequisite) until the undead regains the prerequisite intelligence again.
+This type of undead class is a mindless undead, gaining immunity to all mind-affecting and illusion type spells. This creature has no intelligence modifier, gaining only 1 physical skill rank and no mental skill ranks per level while they remain mindless. These physical skill ranks may also be used for Concentration. In addition the creature cannot take levels in other classes until the creature gains an intelligence score; the creature retains all classes, feats, and class features from its time alive. Feats the undead would no longer qualify for due to lacking an intelligence score cease to function (as well as any feats using that feat as a prerequisite) until the undead regains the prerequisite intelligence again.
 
-A mindless undead must retrain all skill ranks they possess if this adjustment in intelligence would cause them to no longer have enough skill ranks for the skills they already possess.
+A mindless undead must retrain all skill ranks they possess if becoming mindless would cause them to no longer have enough skill ranks for the skills they already possess.
 
 Due to this the undead recall none of their past life and function through a combination of instinct and whatever force returned them as an undead. A GM may declare an undead to remain intelligent rather than requiring a different ability to later regain it.
 

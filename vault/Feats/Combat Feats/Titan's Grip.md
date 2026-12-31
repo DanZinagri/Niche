@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Str 18, Giant’s Grip, 32 ranks in Melee or Ranged
+prerequisite: Str 18, Giant’s Grip, 7 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

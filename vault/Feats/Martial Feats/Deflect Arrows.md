@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Parry, 8 ranks in Melee or Ranged
+prerequisite: Parry, 2 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

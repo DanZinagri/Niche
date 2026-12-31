@@ -38,7 +38,7 @@ The sorcerer attains greater senses of the deep, in addition becoming attuned to
 The sorcerer’s body becomes more like a shoggoth sprouting various dark eyes with white pupils all across his body granting him the all-around vision universal ability. In addition his body becomes chaotic and difficult to understand granting a 5% chance per sorcerer level to negate a critical hit or precision damage.
 
 ## Actualized Power - Engulf
-The sorcerer gains the engulf universal ability, dealing 1d6 void damage per 5 sorcerer levels as long as the target remains engulfed. For the purposes of maintaining grapples initiated through his engulf ability the sorcerer treats his ranks in Melee as equal to twice his class level.
+The sorcerer gains the engulf universal ability, dealing 1d6 void damage per 5 sorcerer levels as long as the target remains engulfed. For the purposes of maintaining grapples initiated through his engulf ability the sorcerer treats his ranks in Melee as equal to 1 + 1 for every 3 class levels.
 
 ## Bloodline Aspect - Gibbering Maws
 The sorcerer may spend 1 spell point as a 2 AP action to create sounds and words that tear at the sanity of creatures near them. All creatures within 60 feet that can hear the sorcerer must succeed at an Intelligence save or become confused for 1d6 rounds, +1 round for each degree of failure. In addition for each round they suffer from this confusion effect the creature takes 1d4 points of Focus damage. The sorcerer may not attempt to use this ability again on a single creature more than once per 24 hours. This is a mind-affecting effect.

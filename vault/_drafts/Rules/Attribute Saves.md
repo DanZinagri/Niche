@@ -54,6 +54,8 @@ The enhancement bonus of an implement or weapon is still added where an ability 
 
 Three times the attacker's Focus modifier (minimum 0) counts as Dodge Reduction on any attack it makes, including attacks with a spell. This does not apply to area effects. **(the amount is mine)**
 
+Melee attacks also add one and a half times the attacker's Agility modifier (rounded down, minimum 0), decided after this went live. Melee has to get past Parry and Block as well.
+
 This mirrors Dodge, which adds three times the Agility modifier. Sense Motive goes back to detecting lies, hunches, and resisting Feint.
 
 # The Numbers
@@ -92,7 +94,7 @@ Dodge gets a little better at high levels, unless the attacker invests heavily i
 If scores move to an average of 30, percentile rolls use the whole score, so nothing needs to be multiplied:
 
 - Save = 50 + your score - the attacker's score
-- Dodge Reduction = the attacker's Focus score - 30 (minimum 0). That draft currently uses a fifth of the Sense Motive bonus.
+- Dodge Reduction = the attacker's Focus score - 30 (minimum 0), and on melee attacks also half of their Agility score above 30. That draft currently uses a fifth of the Sense Motive bonus.
 
 An effect that lists a DC would use the penalty from that draft, 30 + twice the amount above 10.
 

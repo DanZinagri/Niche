@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Cleave, 2 ranks in Melee or Ranged, Goblinoid(Orc)
+prerequisite: Cleave, 1 rank in Melee or Ranged, Goblinoid(Orc)
 share: 
 tags:
   - Feat

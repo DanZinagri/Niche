@@ -2,7 +2,7 @@
 name: Healing Potion
 share: false
 cost: 180 gp
-craft_dc: 30
+craft_difficulty: "-40"
 rank: 1
 rarity: Rare
 tags: ['Potions']

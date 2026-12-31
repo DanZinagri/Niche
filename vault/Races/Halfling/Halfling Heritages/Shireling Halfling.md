@@ -6,7 +6,7 @@ size: Small
 base_speed: 20 Feet
 starting_languages: Common, Halfling
 special_vision_types: 
-trait: Shireling Halflings gain a +2 racial bonus on all Profession(Farmer) or Profession(Chef) checks, your choice. In addition Shirelings are automatically proficient in all Sling keyword weapons, in addition any Sling keyword weapon they gain proficiency with from another source (such as a feat or class feature), they may instead wield slings of that type sized one size category larger than them (usually medium) without needing to increase the number of hands require to wield it, nor do they take a penalty (for example a hafling could still wield a medium sling in one hand without penalty).
+trait: Shireling Halflings gain a +10 racial bonus on all Profession(Farmer) or Profession(Chef) checks, your choice. In addition Shirelings are automatically proficient in all Sling keyword weapons, in addition any Sling keyword weapon they gain proficiency with from another source (such as a feat or class feature), they may instead wield slings of that type sized one size category larger than them (usually medium) without needing to increase the number of hands require to wield it, nor do they take a penalty (for example a hafling could still wield a medium sling in one hand without penalty).
 mixed_blood_trait: Mixed Blood Secondary Shirelings gain a +5 racial bonus to attacks with Sling keyword weapons.
 tags:
   - Races

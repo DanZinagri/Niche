@@ -16,7 +16,7 @@ special: Free Action; Lightweight, Concealed, Attached
 keywords: Crossbow,  Projectile, Trigger, Wood
 shield_bonus: 
 shield_rating: 
-additona_effects: A wrist launcher allows a sleight of hand check to be concealed after a shot with an additional +2 bonus, and counts as a hand crossbow. A wrist launcher takes no penalty firing with one hand. A wrist launcher uses darts rather than normal crossbow bolts as ammunition.
+additona_effects: A wrist launcher allows a sleight of hand check to be concealed after a shot with an additional +10 bonus, and counts as a hand crossbow. A wrist launcher takes no penalty firing with one hand. A wrist launcher uses darts rather than normal crossbow bolts as ammunition.
 description: 
 ---
 ```dataviewjs

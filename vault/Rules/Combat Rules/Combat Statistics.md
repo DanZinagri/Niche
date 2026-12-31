@@ -5,7 +5,7 @@ This section details the dice rolls and statistics that determine success in com
 
 ## Percentile Checks
 
-Attacks, defenses, and most saving throws are made as a percentile check. A percentile check has a chance of success, written as a percentage. Roll a d100; if the result is equal to or lower than the chance, the check succeeds. A result of 00 is read as 100.
+Attacks, defenses, saving throws, and skill checks are made as a percentile check. A percentile check has a chance of success, written as a percentage. Roll a d100; if the result is equal to or lower than the chance, the check succeeds. A result of 00 is read as 100.
 
 A creature with a chance of 100% or higher succeeds without rolling. A creature with a chance of 0% or lower fails without rolling.
 
@@ -86,7 +86,7 @@ Temporary adjustments to an ability score, such as through bonuses or penalties,
 
 Creatures with a Stamina or Mystic Pool may use the following abilities: 
 - **Second Wind**: As a 2 AP action you may spend one stamina to grant yourself temporary hit points equal to your Endurance modifier multiplied by your MPB plus an additional 8; and these temporary hit points last for 1 minute. This ability may only be used if you’re injured and cannot raise your current hit points plus these temporary hit points to be higher than your total hit points. You must take a short rest before you use this ability again.
-- **Extra Effort**:As a reaction you may spend one stamina to add an additional 1d6 to a single Strength, Agility, or Endurance based skill check (such as swim or acrobatics). At 5 MPB may instead add 1d6 + a quarter of your ranks in Melee to these rolls. This bonus may be added after the skill check has been made, but before the result of the roll has been revealed.
+- **Extra Effort**:As a reaction you may spend one stamina to add an additional 1d6 to a single Strength, Agility, or Endurance based skill check (such as swim or acrobatics). At 5 MPB may instead add 1d6 + a quarter of your rank bonus in Melee to these rolls. This bonus may be added after the skill check has been made, but before the result of the roll has been revealed.
 - **Marching Stamina**: You may spend 1 stamina each time you fail a check to avoid becoming fatigued while performing a forced march to avoid the fatigued condition.
 - **Roll With It**: You may spend 1 stamina once per round as reaction to reroll a failed Dodge, though you must keep the new result even if its worse. If the new roll fails by one degree or less you may convert all the damage from the attack into nonlethal damage, failure by more than one degree converts half of the damage to nonlethal.<br>You may only use this ability while unarmored, unencumbered, and not carrying a shield.
 - **Unarmored Duelist**: On your turn, as long as you have at least 1 stamina, as reaction you may designate a single foe; once designated you may roll twice and take the better result on Dodge and Parry rolls against attacks originating from the designated target. This lasts until you designate a new target as a reaction.<br>You may only use this ability while unarmored, unencumbered, and not carrying a shield.
@@ -109,7 +109,7 @@ A creature that is Flat-Footed cannot Dodge, but may still Parry and Block. A cr
 
 The enhancement bonus of a weapon counts as both Dodge Reduction and Parry Reduction, as does the enhancement bonus of an implement when making an attack with a spell. Some weapons are harder to avoid and list an additional amount, which is added to this.
 
-Three times the attacker’s Focus modifier (minimum 0) also counts as Dodge Reduction on any attack it makes, including attacks with a spell. This does not apply to area effects.
+Three times the attacker’s Focus modifier (minimum 0) also counts as Dodge Reduction on any attack it makes, including attacks with a spell. On melee attacks, one and a half times the attacker's Agility modifier (rounded down, minimum 0) is added as well. Neither applies to area effects.
 
 ### Dodge
 
@@ -245,7 +245,7 @@ When a creature is a -1 or lower but not yet dead they are considered dying unti
 
 If a stable creature at negative hit points takes damage, they are no longer stable and begin dying again, requiring Endurance saves to become stable again on their turn.
 
-Other creatures may attempt to assist the dying character and stabilize them with a DC 15 Medic Check.
+Other creatures may attempt to assist the dying character and stabilize them with a Medic check (difficulty -10).
 
 ### Healing
 

@@ -59,7 +59,7 @@ If a character wishes to preserve harvested poison for a longer period, they mus
 
 ## Crafting Poison
 
-You can make poison with the Profession(Toxicologist) skill. The DC to make a poison is equal to its save DC. Rolling a natural 1 on a Profession skill check while making a poison exposes you to the poison. This does not consume the poison. If you have the poison use feat, you do not risk accidentally poisoning yourself when applying poison.
+You can make poison with the Profession(Toxicologist) skill. The DC to make a poison is equal to its save DC, and like any skill check against a DC has a difficulty of -2 for each point the DC exceeds 10. Rolling a 96 or higher on a Profession skill check while making a poison exposes you to the poison. This does not consume the poison. If you have the poison use feat, you do not risk accidentally poisoning yourself when applying poison.
 
 A poison’s DC may be raised from its default amount by making a more concentrated version, this raises the craft DC by an equal amount, but also raises the cost of the poison by 10% per DC increase. The DC of a poison may only be raised to a maximum of 50% higher than the base DC (for example a DC 20 could at maximum become a DC 30).
 

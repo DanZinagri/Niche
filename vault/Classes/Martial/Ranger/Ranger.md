@@ -31,6 +31,9 @@ The following are class features of the ranger.
 ## Weapon and Armor Proficiency
 
 A ranger is proficient with all simple weapons and armor. If this is the character’s first level in a class he gains proficiency in all light martial armor. In addition the ranger may gain proficiency in their choice of a single martial bow keyword weapon, martial or exotic trigger keyword weapon, or thrown keyword weapons.
+## Skill Ranks
+
+If this is the character’s first level in a class, a ranger gains 1 rank in Melee and 1 rank in Ranged. He gains 1 more rank in each whenever a ranger level brings his total levels in martial classes to 3, 6, 9, and so on. If either skill is already at its maximum, that rank goes into another physical skill instead. In addition, a ranger gains 1 more physical skill rank at each ranger level.
 ## Stamina
 
 At 1st level, a ranger gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allows her to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus his levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
@@ -39,7 +42,7 @@ At 1st level, a ranger gains access to a pool of <a href="/Rules/Combat%20Rules/
 A ranger gains a combat talent at 1st level and at every even level, each combat talent may be used to learn a new [[Combat Abilities/Combat Abilities|combat ability]] or a new talent for one the ranger qualifies for. The table lists the total gained from ranger levels. The combat talent at 1st level is only gained if this is the character’s first level in a martial or hybrid class.
 ## Tracker’s Training
 
-At 1st level, the ranger may select any two of the following: perception, ride, survival, stealth, or a knowledge skill; the ranger gains a +1 class bonus in the selected skills improving by an additional 1 at 4th level and levels thereafter.
+At 1st level, the ranger may select any two of the following: perception, ride, survival, stealth, or a knowledge skill; the ranger gains a +5 class bonus in the selected skills improving by an additional 5 at 4th level and every 4 levels thereafter (maximum +30).
 ## Aim
 
 At 1st level, the Ranger learns to focus their senses as a 1 AP action gaining a +5 insight bonus to attacks and +1 insight bonus to damage rolls against a single target he can see, and treats their crit range of their weapon as 1 higher (20 becomes 19-20, 19-20 becomes 18-20, etc...). These bonuses only apply on ranged weapon attacks against this target, and last until the start of their next turn. The ranger may spend 1 stamina to reduce the AP cost of this action by 1 (minimum 0 AP).
@@ -66,7 +69,7 @@ At 2nd level and every 2 levels thereafter the ranger may chose a single animal 
 For a complete list of Foci see [[List of Animal Foci]]
 ## Ranger's Mark (Ki)
 
-At 3rd level, the Ranger learns to supernaturally mark his foes making it more difficult for them to escape. Once per day, when hitting a target with an attack that the Ranger has successfully used Aim on the Ranger may spend 1 stamina as a reaction to mark the target. Once marked the foe is treated as being the target of the ranger's aim ability for the duration of the mark, and the ranger gains a +5 bonus on survival checks to track the target. This mark lasts for 1 hour per Ranger level. At 9th level the ranger may use this ability an additional time per day. Additional applications of this ability on a new target immediately ends the mark on the previous target.
+At 3rd level, the Ranger learns to supernaturally mark his foes making it more difficult for them to escape. Once per day, when hitting a target with an attack that the Ranger has successfully used Aim on the Ranger may spend 1 stamina as a reaction to mark the target. Once marked the foe is treated as being the target of the ranger's aim ability for the duration of the mark, and the ranger gains a +25 bonus on survival checks to track the target. This mark lasts for 1 hour per Ranger level. At 9th level the ranger may use this ability an additional time per day. Additional applications of this ability on a new target immediately ends the mark on the previous target.
 
 In addition, the Ranger gains Rapid Reload (Martial) as a bonus feat. If he already possesses this feat he may instead select a different martial feat of his choice that he would qualify for.
 ## Hunter’s Command
@@ -89,7 +92,7 @@ At 9th level, the Ranger learns to further their prowess with ranged weapons inc
 
 At 10th level, a Ranger learns to take careful aim for a single deadly shot.
 
-The ranger gains Vital Strike as a bonus combat ability even if he would not meet the prerequisites; if the ranger already possesses this ability or later gains it the ranger may instead treat their ranks in Melee and Ranged as higher by half their levels in ranger for the purposes of determining the benefits of this ability, though this does not affect the attack made with it.
+The ranger gains Vital Strike as a bonus combat ability even if he would not meet the prerequisites; if the ranger already possesses this ability or later gains it the ranger may instead treat their ranks in Melee and Ranged as 1 higher for every 10 levels in ranger for the purposes of determining the benefits of this ability, though this does not affect the attack made with it.
 
 When using Vital Strike to make an attack the ranger automatically gains the benefit of their Aim ability against the target for no additional action. 
 

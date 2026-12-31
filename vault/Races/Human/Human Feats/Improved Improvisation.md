@@ -7,6 +7,6 @@ tags:
   - Feat
   - Human-Human
 feat_type: Race
-benefit: You gain a +2 bonus on any skill checks made for a skill you have no ranks in.
+benefit: You gain a +10 bonus on any skill checks made for a skill you have no ranks in.
 special:
 ---

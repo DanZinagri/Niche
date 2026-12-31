@@ -2,7 +2,7 @@
 share: false
 prerequisite: Weapon Training
 tags: ['Fighter-Talents', 'Fighter']
-description: When the fighter is wielding weapons with the selected weapon keyword, his weapon training bonus applies to his saves against all combat maneuvers attempted against him, instead of just against disarm and sunder combat maneuvers.
+description: When the fighter is wielding weapons with the selected weapon keyword, his bonus to MSB from Weapon Training applies to his saves against all combat maneuvers attempted against him, instead of just against disarm and sunder combat maneuvers.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

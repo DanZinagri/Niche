@@ -20,6 +20,7 @@ Agility represents a character reflexes and finesse, usually manifesting in thei
 - Bonus to the Ranged skill, used to hit with ranged attacks.
 - Damage rolls on ranged weapons, including thrown weapons.
 - Bonus to Dodge
+- Dodge Reduction on melee attacks.
 
 ### Endurance (End)
 

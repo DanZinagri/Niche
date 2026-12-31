@@ -2,7 +2,7 @@
 share: true
 tags: ['Sorcerer-Bloodline', 'Sorcerer']
 HitDie: 'd10'
-MeleeRanks: 'Every 2 levels'
+MeleeRanks: 'Every 10 levels'
 BCB: .75
 title: Draconic
 ---
@@ -11,7 +11,7 @@ Your blood has the power of dragons flowing within it, granting you both the mig
 ## Ability Adjustments
 The Angelic Bloodline adjusts the following sorcerer progressions:
  - **Hit Dice:** d10
- - **Free Ranks in Melee and Ranged:** 1 rank in each every 2 levels
+ - **Free Ranks in Melee and Ranged:** 1 rank in each every 10 levels
  - **Base Caster Bonus:** Mid (0.75)
 
 ## Bloodline Implement

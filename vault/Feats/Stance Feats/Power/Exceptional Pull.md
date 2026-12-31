@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Power Stance, 6 ranks in Melee or Ranged
+prerequisite: Power Stance, 2 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

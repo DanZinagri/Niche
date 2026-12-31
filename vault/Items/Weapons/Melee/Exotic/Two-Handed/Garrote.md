@@ -14,7 +14,7 @@ keywords: "-"
 shield_bonus: 
 strength_rating: 
 additonal_effects: 
-description: A garrote may only be used as part of a grapple. Casting gains a +10 to the DC of a concentration check to cast while grappled with a garrote. If used on an unaware foe they begin to choke and must hold their breath to avoid suffocation.<br><br>You may not use a garrote if you are not proficient.
+description: A garrote may only be used as part of a grapple. A concentration check to cast while grappled with a garrote takes a -20 penalty. If used on an unaware foe they begin to choke and must hold their breath to avoid suffocation.<br><br>You may not use a garrote if you are not proficient.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

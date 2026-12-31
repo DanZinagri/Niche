@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Defensive Stance, 20 ranks in Melee or Ranged
+prerequisite: Defensive Stance, 4 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

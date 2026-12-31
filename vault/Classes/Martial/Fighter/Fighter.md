@@ -32,6 +32,9 @@ The following are class features of the fighter.
 ## Weapon and Armor Proficiency
 
 A fighter is proficient with all simple weapons and armor. If this is the character’s first level in a class he gains proficiency in all martial weapons and armor.
+## Skill Ranks
+
+If this is the character’s first level in a class, a fighter gains 1 rank in Melee and 1 rank in Ranged. He gains 1 more rank in each whenever a fighter level brings his total levels in martial classes to 3, 6, 9, and so on. If either skill is already at its maximum, that rank goes into another physical skill instead.
 ## Stamina
 
 At 1st level, a fighter gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus his levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
@@ -65,19 +68,19 @@ SORT file.name ASC
 ```
 ## Armed Expertise
 
-At 4th level, the fighter may treat his ranks in Melee and Ranged as 2 higher for the purposes of feats he may qualify for. This bonus increases by 2 at 5th level and every 5 levels thereafter.
+At 4th level, the fighter may treat his ranks in Melee and Ranged as 1 higher for the purposes of feats he may qualify for. This bonus increases by 1 at 14th level and every 10 levels thereafter.
 
 In addition the Fighter gains Quick Draw (Martial) as a bonus feat if he did not already possess it. If the Fighter already would have Quick Draw he instead gains a different martial feat of he choice he would qualify for.
 ## Weapon Training
 
 Starting at 5th level, a fighter selects one of the following keywords: Blade, Dueling, Hammer, Spear, Axe, Bow, Flail, Throwing, Trigger, Polearm, Monastic, Shield, or Sling.
 
-Whenever he attacks with a weapon with this keyword, he gains a +1 bonus to attacks and damage rolls. Every four levels after 5th these bonuses increase by +1 each. This bonus also applies to MSB for maneuvers made with the weapon, as well as the fighter’s saves when defending against disarm and sunder attempts made against his weapons with this keyword.
+Whenever he attacks with a weapon with this keyword, he gains a +1 bonus to attacks and damage rolls. Every four levels after 5th these bonuses increase by +1 each. Five times this bonus (maximum +30) also applies to MSB for maneuvers made with the weapon, as well as the fighter’s saves when defending against disarm and sunder attempts made against his weapons with this keyword.
 
 At 10th level the fighter may select an additional weapon keyword to apply these bonuses to. Bonuses granted from multiple keywords on the same weapon do not stack.
 ## Signature Feat
 
-At 7th level, a fighter may select a single feat or combat ability he possesses that has an effect dependent on his ranks in Melee or Ranged. He treats those ranks as 5 higher for the purposes of the effects of that feat. This does not increase his Melee or Ranged skill bonus, nor does it help him qualify for other feats. At 10th level the fighter increases this bonus by an additional 5 as well as may select an additional feat. Each time the fighter selects a new feat he may also choose a different feat in place of a feat he’s previously selected.
+At 7th level, a fighter may select a single feat or combat ability he possesses that has an effect dependent on his ranks in Melee or Ranged. He treats those ranks as 1 higher for the purposes of the effects of that feat. This does not increase his Melee or Ranged skill bonus, nor does it help him qualify for other feats. At 10th level the fighter increases this bonus by an additional 1 as well as may select an additional feat. Each time the fighter selects a new feat he may also choose a different feat in place of a feat he’s previously selected.
 ## Greater Stamina
 
 At 10th level, the fighter gains improvements to the <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> abilities available to those with a stamina pool.

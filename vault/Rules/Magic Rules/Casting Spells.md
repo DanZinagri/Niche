@@ -137,4 +137,4 @@ Spells with opposite effects apply normally, with all bonuses, penalties, or cha
 
 ## Verbal Components
 
-All spells have a verbal component unless otherwise specified requiring a caster to be able to speak to cast a spell. Certain abilities such as silent spell may allow a caster to cast without speaking the incantation for the spell. A caster may attempt to cast a spell without a verbal component by making a DC 20+the spell’s BCB concentration check.
+All spells have a verbal component unless otherwise specified requiring a caster to be able to speak to cast a spell. Certain abilities such as silent spell may allow a caster to cast without speaking the incantation for the spell. A caster may attempt to cast a spell without a verbal component by making a concentration check with a difficulty of -20, and -2 for each point of the spell’s BCB.

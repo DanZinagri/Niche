@@ -7,7 +7,7 @@ tags:
   - Feat
   - Stance-Feat
 feat_type: Stance
-benefit: When in Reckless Stance, you take a -10 penalty to all defenses and a -2 penalty on saves against maneuvers, but gain a +10 bonus to attacks.<br><br>At 10 ranks in the combat skill used for the attack, and every 10 ranks thereafter, the penalty to defenses and bonus to attacks both increase by 5, and the penalty on saves against maneuvers increases by 1. You may choose to take all, some, or none of this additional penalty, though this choice must be made before you make an attack (for example, a character with 40 ranks may choose to take a -15 penalty to gain a +15 bonus, rather than the full -30 penalty for a +30 bonus).
+benefit: When in Reckless Stance, you take a -10 penalty to all defenses and a -10 penalty on saves against maneuvers, but gain a +10 bonus to attacks.<br><br>At 2 ranks in the combat skill used for the attack, and every 2 ranks thereafter, the penalty to defenses and bonus to attacks both increase by 5, and the penalty on saves against maneuvers increases by 5. You may choose to take all, some, or none of this additional penalty, though this choice must be made before you make an attack (for example, a character with 8 ranks may choose to take a -15 penalty to gain a +15 bonus, rather than the full -30 penalty for a +30 bonus).
 special: 
 title: Reckless
 ---

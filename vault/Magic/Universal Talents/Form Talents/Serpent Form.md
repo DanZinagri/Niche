@@ -15,7 +15,7 @@ Speed: 40 ft. land speed. 20 ft. climb speed
 Natural_Weapons: 1 bite (1d6 Medium, 1d4 Small)
 AC_Adjustment: +2 natural armor bonus, +1 per 5 BCB.
 special: Low-Light Vision. This form is treated as a quadruped for determining its maximum carrying capacity.
-Traits: "The following traits may be granted for any form:<ul><li>Constrictor: The target gains the grab martial feat as a bonus feat even if they would not meet the prerequisites. In addition the creature no longer provokes when making grapple maneuvers in this form. If the creature would already possess this feat they instead get a +1 bonus on checks made to start and maintain a grapple improving by 1 per 5 BCB.</li></ul>"
+Traits: "The following traits may be granted for any form:<ul><li>Constrictor: The target gains the grab martial feat as a bonus feat even if they would not meet the prerequisites. In addition the creature no longer provokes when making grapple maneuvers in this form. If the creature would already possess this feat they instead get a +5 bonus on checks made to start and maintain a grapple improving by 5 per 5 BCB (maximum +30).</li></ul>"
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

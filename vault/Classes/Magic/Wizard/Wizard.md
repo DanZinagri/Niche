@@ -16,7 +16,7 @@ Type: `= this.Type`
 
 | Level | Special                                                                                    | Talents | Base Casting Bonus |
 | ----- | ------------------------------------------------------------------------------------------ | ------- | ------------------ |
-| 1st   | Casting, Caster’s Concentration, Spell Pool, Implements, Casting Style, Dedicated Study(I) | 1       | +1                 |
+| 1st   | Casting, Caster’s Training, Spell Pool, Implements, Casting Style, Dedicated Study(I) | 1       | +1                 |
 | 2nd   | Wizard Studies                                                                             | 2       | +2                 |
 | 3rd   | Signature Spell(I)                                                                         | 4       | +3                 |
 | 4th   | Wizard Studies                                                                             | 5       | +4                 |
@@ -50,9 +50,9 @@ A wizard may combine spells and talents to create magical effects. A wizards cas
 
 If this is the character’s first level in a class, he also gains the Ritual Casting Initiate (Magic) feat as a bonus feat.
 
-## Caster’s Concentration
+## Caster’s Training
 
-As a spellcaster, a Wizard gains ranks in the Concentration skill equal to his class level.
+If this is the character’s first level in a class, a wizard gains 1 rank in Spellcraft and 1 rank in Concentration. He gains 1 more rank in Spellcraft whenever a wizard level brings his total levels in casting classes to 3, 6, 9, and so on, and 1 more rank in Concentration whenever it brings them to 6, 12, 18, and so on. If the skill is already at its maximum, that rank goes into another mental skill instead. In addition, a wizard gains 1 more mental skill rank at each wizard level.
 
 ## Spell Pool
 

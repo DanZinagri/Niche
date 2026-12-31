@@ -121,8 +121,8 @@ The armor’s strength rating is the representation of how much strength the wea
 If your strength modifier is equal to or above the strength rating of the armor you wear the armor without penalty. If your strength modifier is below the strong rating of the armor you take the following penalties:
 
 - For each point your strength modifier is below the strength rating of the armor you take a 5 foot penalty to your movement speed, to a minimum of 5 feet.
-- For each point your strength modifier is below the strength rating of the armor you take a -5 penalty to attacks and a -1 penalty to MSB and Dodge while wearing the armor.
-- For each point your strength modifier is below the strength rating of the armor you take a -1 penalty to strength or agility based skill checks.
+- For each point your strength modifier is below the strength rating of the armor you take a -5 penalty to attacks and MSB and a -1 penalty to Dodge while wearing the armor.
+- For each point your strength modifier is below the strength rating of the armor you take a -5 penalty to strength or agility based skill checks.
 
 ## Spellcasting and Armor
 
@@ -139,12 +139,12 @@ This column gives the weight of the armor sized for a Medium wearer. Armor fitte
 |Deflecting|Whenever the wearer avoids an attack from a piercing or slashing melee weapon with a Dodge or Parry by less than 1 degree of success, the wearer gains a +5 circumstance bonus on his next melee attack against that opponent. This attack must be made in the next round or the bonus is lost.|
 |Double-Plated|The armor’s Armor Rating is treated as 1 higher for the purposes of determining the amount of hit points it possesses.|
 |Impact Absorbing|Treats any fall as 10 feet shorter per point of Armor Rating for the purpose of calculating fall damage.|
-|Locking Joints|Provides a +4 bonus to saves against reposition attempts when not flat-footed, but the wearer takes a -1 penalty on all agility based skill checks.|
-|Nimble|The wearer may apply a number of points of the armor’s Armor Rating against touch attacks (to a maximum of 1 point per 8 ranks in Melee or Ranged the wearer possesses, whichever is higher).|
+|Locking Joints|Provides a +20 bonus to saves against reposition attempts when not flat-footed, but the wearer takes a -5 penalty on all agility based skill checks.|
+|Nimble|The wearer may apply a number of points of the armor’s Armor Rating against touch attacks (to a maximum of 1 point per 2 ranks in Melee or Ranged the wearer possesses, whichever is higher).|
 |Quick Don|You can don and remove the armor as a 1 AP action.|
 |Razored|Whenever the wearer avoids an unarmed strike, natural weapon, or unarmed touch attack with a Dodge or Parry by less than 1 degree of success, the attacker takes 1d4 piercing damage plus the armor’s enhancement bonus. This damage applies to any creature grappling or being grappled by the wearer once per round when a grapple is successfully started or maintained, or whenever the wearer succeeds at a reposition maneuver.|
-|Slumbering|The wearer may sleep in heavy armor without penalty; but the wearer takes a -1 penalty on all saves against hot weather, and all Athletics checks to swim while wearing the armor.|
-|Strong|The armor grants a +2 bonus to saves against sunder attempts against the armor.|
+|Slumbering|The wearer may sleep in heavy armor without penalty; but the wearer takes a -1 penalty on all saves against hot weather, and a -5 penalty on all Athletics checks to swim while wearing the armor.|
+|Strong|The armor grants a +10 bonus to saves against sunder attempts against the armor.|
 |Vital-Guard|The wearer reduces the damage from critical strikes against them by an amount equal to the critical multiplier of the weapon that struck them (to a minimum of 1 damage).|
 |Weather Ready|The armor counts as hot weather or a cold weather outfit.|
 

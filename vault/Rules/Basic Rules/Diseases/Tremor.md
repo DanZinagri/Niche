@@ -5,7 +5,7 @@ Description: "The source of this disease is not fully understood, but it is char
 Type: "Injury"
 DC: 16  
 Onset_Time: "1d4 days"
-Onset_Effect: "-4 penalty to all Agility-based skill checks."
+Onset_Effect: "-20 penalty to all Agility-based skill checks."
 Cure: "Incurable(see note)"
 Frequency: "4/day"
 Save_Type: "Endurance"

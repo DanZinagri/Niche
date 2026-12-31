@@ -5,7 +5,7 @@ tags:
   - Rogue-Niche
   - Rogue
 associated_Skill: Disable Device
-description: You are cautious and capable in a dungeon, you are skilled at finding dangers and dispatching them in dungeons and crypts. The rogue gains Trapfinder skill feat as a bonus feat, if the rogue already possesses this feat or gains it later they instead gain a +2 untyped bonus on disable device checks.
+description: You are cautious and capable in a dungeon, you are skilled at finding dangers and dispatching them in dungeons and crypts. The rogue gains Trapfinder skill feat as a bonus feat, if the rogue already possesses this feat or gains it later they instead gain a +10 untyped bonus on disable device checks.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

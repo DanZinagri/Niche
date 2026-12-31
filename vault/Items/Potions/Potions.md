@@ -30,7 +30,7 @@ Crafting potions is similar to crafting regular alchemical items, having a rarit
 - **Rank**: Rank determines additional BCB (beyond the minimum BCB of the rarity) gained by the potion for each rank beyond first.
 - **Complexity**: Complexity is primarily a sum of spell points that would have been required to cast the spell normally; this is usually the way to track complexity, as some spells may have the option to spend a varying number of spell points
 
-Crafting potions requires a Profession(Potioner) skill check rather than Profession(Alchemist), as potion making is a specialized craft. Potion crafting does not require the crafter to be a spellcaster to craft a potion and instead their ranks in Profession(Potioner) determine the limits of what they are capable of crafting. When crafting a potion, the following steps should be followed:
+Crafting potions requires a Profession(Potioner) skill check rather than Profession(Alchemist), as potion making is a specialized craft. Potion crafting does not require the crafter to be a spellcaster to craft a potion and instead their rank bonus in Profession(Potioner) determines the limits of what they are capable of crafting. When crafting a potion, the following steps should be followed:
 
 1. Choose the base spell of the potion.
     1. Only a single spell may be utilized in a potion.
@@ -40,13 +40,13 @@ Crafting potions requires a Profession(Potioner) skill check rather than Profess
 2. Determine the talents the spell would utilize.
     1. The talents must be valid to be applied to the spell, and must make a valid spell to be cast.
         1. Spells like transformation require a form talent to function, and as such cannot have a potion made without an accompanying form talent.
-    2. You do not need to possess the spells or talents to craft the potion, but lacking these increases the DC by 1 for each spell or talent you lack.
+    2. You do not need to possess the spells or talents to craft the potion, but lacking these imposes a -2 penalty on the check for each spell or talent you lack.
         1. Class specific magic talents cannot be emulated unless you possess them.
 3. Determine the Desired BCB of the spell.
     1. The potion must be of the minimum BCB required to cast the spell.
         1. A spell or talent with a BCB requirement of 13 would require a potion of sufficient rank and rarity.
-    2. A spell with no BCB requirement may be made at any BCB desired, as long as you are capable of meeting the BCB or rank requirements to craft it.
-    3. You cannot personally craft a potion which requires a BCB higher than your ranks in the higher of your Profession(Potioner) or your own BCB.
+    2. A spell with no BCB requirement may be made at any BCB desired, as long as you are capable of meeting the BCB or rank bonus requirements to craft it.
+    3. You cannot personally craft a potion which requires a BCB higher than the higher of your rank bonus in Profession(Potioner) or your own BCB.
 4. Determine Rarity
     1. The rarity of the potion determines the range of BCB to be cast.
     2. **Example**: A 13th BCB potion would require a rarity of rare.
@@ -69,12 +69,12 @@ Crafting potions requires a Profession(Potioner) skill check rather than Profess
             1. **Example**: A potion with complexity of 3 would raise the price by 100%
         2. A complexity value of 0 instead reduces the cost by 50%.
             1. **Example**: A potion with only the base spell plus the affinity talent and no spell point cost would have a complexity of 0, as the affinity talent does not count.
-8. Determine Crafting DC
-    1. Base DC is determined by the rarity of the item.
-    2. For each rank above 1 the craft DC increases by 5.
-    3. Similar to rank, for each level of complexity above 1 raises the crafting DC by 5.
-        1. Complexity 0 potions reduce the DC by 5 instead.
-    4. For each spell and talent you are attempting to include in the potion that you do not possess the crafting DC of the potion increases by 1; unlike with complexity this does include affinity talents.
+8. Determine Crafting Difficulty
+    1. Base difficulty is determined by the rarity of the item.
+    2. For each rank above 1 the check takes a -10 penalty.
+    3. Similar to rank, for each level of complexity above 1 the check takes a -10 penalty.
+        1. Complexity 0 potions instead grant a +10 bonus.
+    4. For each spell and talent you are attempting to include in the potion that you do not possess the check takes a -2 penalty; unlike with complexity this does include affinity talents.
 9. Determine the Finalized Potion’s Effects
     1. Calculate the spell's effects using the crafted BCB of the potion.
     2. Unless otherwise specified it is assumed a potion has a SPB value equal to the BCB value of the potion.
@@ -89,12 +89,12 @@ Crafting potions requires a Profession(Potioner) skill check rather than Profess
 
 |   |   |   |   |   |   |   |   |   |
 |---|---|---|---|---|---|---|---|---|
-|**Rarity**|**Min BCB**|**Max BCB**|**Base Cost**|**Cost Increase per rank**|**Base Craft DC**|**Base Progress per Day**|**Save DC Bonus**|**CAM Value**|
-|Common|-|4th|20 gp|5 gp|10|20 gp|+1|2|
-|Uncommon|5th|9th|60 gp|15 gp|20|30 gp|+2|4|
-|Rare|10th|14th|180gp|45 gp|30|50 gp|+3|6|
-|Exceptional|15th|19th|540 gp|135 gp|40|80 gp|+4|8|
-|Legendary|20th|-|1,620 gp|405 gp|50|140 gp|+5|10|
+|**Rarity**|**Min BCB**|**Max BCB**|**Base Cost**|**Cost Increase per rank**|**Base Craft Difficulty**|**Base Progress per Day**|**Save DC Bonus**|**CAM Value**|
+|Common|-|4th|20 gp|5 gp|+0|20 gp|+1|2|
+|Uncommon|5th|9th|60 gp|15 gp|-20|30 gp|+2|4|
+|Rare|10th|14th|180gp|45 gp|-40|50 gp|+3|6|
+|Exceptional|15th|19th|540 gp|135 gp|-60|80 gp|+4|8|
+|Legendary|20th|-|1,620 gp|405 gp|-80|140 gp|+5|10|
 
 # List of Potions
 

@@ -33,6 +33,9 @@ The following are class features of the Frenzied Berserker.
 ## Weapon and Armor Proficiency
 
 Frenzied Berserker gain no additional proficiencies with any weapon or armor.
+## Skill Ranks
+
+Whenever a Primal Chieftain level brings his total levels in martial classes to a multiple of 3 (such as 6, 9, or 12), he gains 1 rank in Melee and 1 rank in Ranged. If either skill is already at its maximum, that rank goes into another physical skill instead.
 ## Stamina
 
 At 1st level, a Frenzied Berserker gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
@@ -79,7 +82,7 @@ At 6th level, the Primal Chieftain learns to channel the past knowledge and expe
 
 When the Primal Chieftain rages he may select one combat or martial feat he qualifies for as part of initiating a rage; the Primal Chieftain gains the benefits of the selected feat for the duration of the rage.
 
-In addition, once per day while raging, the Primal Chieftain may pull upon previously unknown knowledge to gain insight into a single creature gaining knowledge as if you had succeeded on a knowledge check against a creature with three degrees of success, and gains a +2 bonus on all rolls against the creature, and creatures of the same type until the edge of his rage.
+In addition, once per day while raging, the Primal Chieftain may pull upon previously unknown knowledge to gain insight into a single creature gaining knowledge as if you had succeeded on a knowledge check against a creature with three degrees of success, and gains a +2 bonus on all rolls (+10 for percentile checks) against the creature, and creatures of the same type until the edge of his rage.
 ## Booming Voice
 
 At 7th level, the Primal Chieftain learns to inspire his allies to fight on and ignore pain. As a 3 AP action once per rage the Primal Chieftain may grant all allies within 30 feet of him (including the Primal Chieftain himself) 1d6 temporary hit points per two Primal Chieftain levels he possesses. These temporary hit points last for 1 minute. The barbarian may spend 1 stamina to use this ability an additional time per rage.

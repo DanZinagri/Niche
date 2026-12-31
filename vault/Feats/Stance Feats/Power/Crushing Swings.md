@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Power Stance, Improved Sunder, 12 ranks in Melee or Ranged
+prerequisite: Power Stance, Improved Sunder, 3 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

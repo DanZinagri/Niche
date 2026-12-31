@@ -2,7 +2,7 @@
 name: Lesser Healing Potion
 share: false
 cost: 60 gp
-craft_dc: 20
+craft_difficulty: "-20"
 rank: 1
 rarity: Uncommon
 tags: ['Potions']

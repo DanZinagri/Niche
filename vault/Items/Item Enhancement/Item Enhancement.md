@@ -106,17 +106,23 @@ This is generally a powerful and cost effective solution which is why only certa
 
 # Crafting Enhancements
 
-A character may attempt to enhance their own equipment or create a magic gem/seal themselves rather than paying another to do it for them, similar to crafting any other item. By default a character must have a BCB to craft an item, but some feats and abilities may allow a creature to substitute their skill ranks in place of BCB.
+A character may attempt to enhance their own equipment or create a magic gem/seal themselves rather than paying another to do it for them, similar to crafting any other item. By default a character must have a BCB to craft an item, but some feats and abilities may allow a creature to substitute the rank bonus of a skill in place of BCB.
 
 First to enhance an item you must have at least 75% of the cost of the item in materials to perform the enhancement; this cost includes the seal or gem being utilized if not enhancing an item directly. Next you must have a BCB equal to 3x the pluses of the enchantment being placed; for example a character must be at least 3rd BCB to craft their own +1, while a character would need to be 15th BCB to craft a +5.
 
-Finally creating the item works similarly to crafting using a profession check, but using your BCB and your CAM instead of the skill. The DC to craft the item is DC 15 + the BCB requirement to craft the item (as such a +1 item would require a DC 18 BCB check to craft). For each degree of success you exceed the DC you improve the progress you make for the day by double (one degree being double, two degrees being triple, and three degrees being quadruple and so-on). If you successfully exceed the cost of the item by 5 degrees of success you gain the usual progress increase, but also reduce the cost of crafting the item by 5% (to a minimum of 50% of the cost of the item). Enhancements are crafted at 1,000 gp of progress each day.  
+Finally creating the item works similarly to crafting using a profession check, but using your BCB and your CAM instead of the skill. This is a percentile check like any other skill check:
+
+Chance = 50 + twice your BCB + three times your CAM + the crafting difficulty of the item + other modifiers
+
+The crafting difficulty of the item is -10, and -2 for each point of the BCB requirement to craft the item. For example, a +1 item requires a BCB of 3, and as such has a crafting difficulty of -16.
+
+For every two degrees of success you add the base progress for the day again (double for two degrees, triple for four degrees, quadruple for six degrees, and so-on). If you succeed by ten degrees or more you gain the usual progress increase, but also reduce the cost of crafting the item by 5% (to a minimum of 50% of the cost of the item). Enhancements are crafted at 1,000 gp of progress each day.  
 
 Progress in excess of what is needed for the item may be applied to the next enhancement even if it's not exactly the same type of enhancement (such as armor vs weapon enhancement, or different special abilities), though cannot be applied to other forms of crafting.
 
 A failed check results in no progress, but a failure by one degree or greater causes a waste of raw materials equal to the base progress of the item that day, to a maximum of the initial cost (the 75% of cost in raw materials).
 
-To complete an item you have gained enough progress for, the crafter must make a final check against the craft DC of the item. If successful the item is finished; some items gain additional benefits based on the degrees of success of this final check. If this check fails by less than one degree the final cost of the item is increased by 50%, but the item is still finished. A failure by one degree or more fails to craft the item.
+To complete an item you have gained enough progress for, the crafter must make a final check at the crafting difficulty of the item. If successful the item is finished; some items gain additional benefits based on the degrees of success of this final check. If this check fails by less than one degree the final cost of the item is increased by 50%, but the item is still finished. A failure by one degree or more fails to craft the item.
 
 # Special Abilities Lists
 

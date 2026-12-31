@@ -43,6 +43,9 @@ The following are class features of the Magus.
 ## Weapon and Armor Proficiency
 
 Magus are proficient with all simple weapons and simple armor. If this is the character’s first level in a class he gains proficiency in all martial weapons and martial armor.
+## Skill Ranks
+
+If this is the character’s first level in a class, a magus gains 1 rank in Melee, Ranged, or Spellcraft. He gains 1 more rank in one of these whenever a magus level brings his total levels in hybrid classes to 3, 6, 9, and so on. If the skill is already at its maximum, he picks another of the three, or a physical skill if all three are at their maximum.
 ## Casting
 
 A magus may combine spells and talents to create magical effects, and uses Intelligence or Psyche as his Casting Ability Modifier.
@@ -50,7 +53,7 @@ A magus may combine spells and talents to create magical effects, and uses Intel
 If this is the character’s first level in a casting class he gains a single discipline feat he qualifies for, may choose his <a href="/Rules/Magic%20Rules/Casting%20Type/">Casting Type</a> (See Casting Types on the Magic page), and may increase the casting time of a spell by 2 AP to ignore the spell failure caused by casting in light armor; if the magus possesses the armored caster feat he may instead use this ability to ignore the spell failure caused by casting in heavy armor.
 ## Magus’s Training
 
-A magus may choose a single Strength, Agility, or Endurance based skill; they gain an additional bonus rank in this chosen skill for each level in magus.
+A magus may choose a single Strength, Agility, or Endurance based skill; they gain an additional bonus rank in this chosen skill at 1st and 6th level, and every 6 magus levels thereafter.
 ## Mystic Pool
 
 A magus learns to push their natural energies to create both the magical and extraordinary. This pool contains a number of points equal to his levels in magus. A mystic pool may be used as a <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> or a spell point pool, though it does not stack with either when determining the size of either pool. Similar to a stamina and spell point pool, a mystic pool restores itself after a long rest.
@@ -95,7 +98,7 @@ In addition at 3rd level a magus expands his repertoire of his Ki Pool allowing 
 
 - Ki Reflexes: Spend a ki point in place of a reaction.
 - Ki Dodge: Once per round, spend a ki point as a reaction to gain a +4 dodge bonus to AC for 1 round.
-- Ki Leap: Once per round, spend a ki point as a reaction to gain a +20 enhancement bonus to athletics checks made to jump for 1 round, and to be considered as having a running start when making such a check.
+- Ki Leap: Once per round, spend a ki point as a reaction to gain a +40 enhancement bonus to athletics checks made to jump for 1 round, and to be considered as having a running start when making such a check.
 
 If a magus gains a ki pool from another source, he does not combine the pools for the purposes of determining capacity, nor does he gain an additional ki pool, but may spend points from his ki pool to pay for abilities from either source that require ki points. If each pool requires different ability scores (such as Psyche and Focus) the Magus may use the higher of the two ability scores when determining the capacity of his ki pool. The Magus may add together his levels in all classes that grant a ki pool to determine the abilities of his ki pool class feature.
 ## Improved Blade Magic (Su)

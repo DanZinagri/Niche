@@ -5,7 +5,7 @@ prerequisite:
 tags:
   - Rogue-Talent
   - Rogue
-description: The rogue is skilled at making do with anything she can find. She takes no penalty on Disable Device checks for using improvised tools, and can attempt such checks without any tools at a -4 penalty. She gains a +4 bonus on disable device checks with non-improvised tools.
+description: The rogue is skilled at making do with anything she can find. She takes no penalty on Disable Device checks for using improvised tools, and can attempt such checks without any tools at a -20 penalty. She gains a +20 bonus on disable device checks with non-improvised tools.
 special:
 ---
 ```dataviewjs

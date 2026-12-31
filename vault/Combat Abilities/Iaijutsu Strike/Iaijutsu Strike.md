@@ -8,7 +8,7 @@ tags:
 cost: "2 AP"
 uses: "Main-hand attack"
 prerequisite: "Quick Draw"
-description: "Make a single melee attack with a sheathed weapon which deals an additional 1d4 precision damage. The precision damage increases by an additional 1d4 for every 8 ranks in Melee you possess. By spending an additional 1 AP, you may improve the additional precision damage die by one step (1d4 to 1d6, 1d6 to 1d8, 1d8 to 1d10, etc.)."
+description: "Make a single melee attack with a sheathed weapon which deals an additional 1d4 precision damage. The precision damage increases by an additional 1d4 for every 2 ranks in Melee you possess. By spending an additional 1 AP, you may improve the additional precision damage die by one step (1d4 to 1d6, 1d6 to 1d8, 1d8 to 1d10, etc.)."
 special: 
 ---
 

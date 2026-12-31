@@ -4,17 +4,17 @@ title: Masterwork Equipment
 ---
 Equipment, such as weapons and armor, can be made into masterwork versions of themselves. A masterwork version is a higher quality than normal, with varying degrees of masterwork. This is separate magical enhancements on a weapon, and rather are mundane modifications and boosts that can be made to a weapon to make a greater version of itself. The following are the quality levels for weapons:
 
-|Quality|Base Cost Increase|Craft DC Increase|Base Progress per Day|Modification Slots|
+|Quality|Base Cost Increase|Craft Difficulty Modifier|Base Progress per Day|Modification Slots|
 |---|---|---|---|---|
 |Common*|0|0|+0 gp|0|
-|Uncommon|200 gp|10|+4 gp|1|
-|Rare|3,200 gp|20|+64 gp|2|
-|Exceptional|16,200 gp|30|324 gp|4|
-|Legendary|51,200 gp|40|1024 gp|7|
+|Uncommon|200 gp|-20|+4 gp|1|
+|Rare|3,200 gp|-40|+64 gp|2|
+|Exceptional|16,200 gp|-60|324 gp|4|
+|Legendary|51,200 gp|-80|1024 gp|7|
 
 *While listed, common is considered the base quality of a weapon and this is not actually yet masterwork.
 
-The craft DC increase is the increase over the existing crafting DC to create the weapon or armor; while the base cost increase is added to the base price of an item when creating it anew. Progress per day is added on top of the existing progress per day for the weapon. Most weapons and armor have their cost, DC, and progress split between its simple, martial, or exotic versions. Each level of quality increases the base crafting price of an item significantly, while also providing additional benefits. For each rank of quality above common, the item gains an additional 1 Hardness and 10 hit points over the base hardness and hit points of the item.
+The craft difficulty modifier is added to the existing crafting difficulty to create the weapon or armor; while the base cost increase is added to the base price of an item when creating it anew. Progress per day is added on top of the existing progress per day for the weapon. Most weapons and armor have their cost, difficulty, and progress split between its simple, martial, or exotic versions. Each level of quality increases the base crafting price of an item significantly, while also providing additional benefits. For each rank of quality above common, the item gains an additional 1 Hardness and 10 hit points over the base hardness and hit points of the item.
 
 In addition each rank of quality adds modification slots. This allows for additional modifications without compromising the quality or structure of the equipment. Some modifications potentially cost more than one modification slot. Unless otherwise specified a modification cannot be added to an item more than once. Modifications must be chosen to be added at the time the weapon is upgraded, and if not chosen it is assumed Durable was chosen to fill any unused modification slots.
 ### Masterwork Shields

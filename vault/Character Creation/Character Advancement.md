@@ -57,7 +57,7 @@ At each level (including 1st) a character may allocate points into their ability
 
 ### Skill Ranks
 
-At each level (including 1st) a character gains physical skill ranks equal to 1 + the highest of their Strength, Endurance, or Agility modifier, and mental skill ranks equal to 1 + the highest of their Intelligence, Focus, or Psyche modifier. They gain a minimum of 2 of each. See the [[Skills]] page for more information.
+At each level (including 1st) a character gains 1 physical skill rank and 2 mental skill ranks, plus 1 extra physical skill rank at 1st level. Many classes grant more. See the [[Skills]] page for more information.
 
 ## Class Talent Progression
 

@@ -1,6 +1,6 @@
 ---
 fileClass: Feat
-prerequisite: Two-Weapon Fighting, Improved Two-Weapon Fighting, 28 ranks in Melee or Ranged
+prerequisite: Two-Weapon Fighting, Improved Two-Weapon Fighting, 6 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

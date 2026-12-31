@@ -39,15 +39,15 @@ The DC of a save to avoid becoming addicted is equal to the base DC to avoid the
 
 ## Mild Addiction
 
-A character suffering from a mild addiction receives a -1 penalty to all d20 rolls. If the character takes a dose of the drug, the penalty is alleviated when the onset time expires, and it remains suppressed for 8 hours afterward.
+A character suffering from a mild addiction receives a -1 penalty to all d20 rolls and a -5 penalty to all percentile checks. If the character takes a dose of the drug, the penalty is alleviated when the onset time expires, and it remains suppressed for 8 hours afterward.
 
 ## Moderate Addiction
 
-Characters suffering from a moderate addiction receive a -2 penalty to all d20 rolls. The penalty is alleviated for 4 hours after taking a dose of the drug.
+Characters suffering from a moderate addiction receive a -2 penalty to all d20 rolls and a -10 penalty to all percentile checks. The penalty is alleviated for 4 hours after taking a dose of the drug.
 
 ## Severe Addiction
 
-Characters suffering from a severe addiction receive a -4 penalty to all d20 rolls. The penalty is alleviated for 1 hour after taking a dose of the drug.
+Characters suffering from a severe addiction receive a -4 penalty to all d20 rolls and a -20 penalty to all percentile checks. The penalty is alleviated for 1 hour after taking a dose of the drug.
 
 # Recovering From Addiction
 

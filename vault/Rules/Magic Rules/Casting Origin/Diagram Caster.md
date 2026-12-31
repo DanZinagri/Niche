@@ -19,9 +19,9 @@ casting_ability: Intelligence
 
 A Diagram Caster must draw a diagram on a surface before imbuing it with a spell for later use. By default drawing a diagram takes 1 minute of uninterrupted work to etch, paint, or draw the magical diagram into a single 5ft x 5ft foot square. For every additional 5 feet of length and width added the time is doubled; a 10ft x 10ft taking 2 minutes; 15ft x 15ft taking 4 minutes, and so on. The caster may choose to make a diagram smaller than 5ft x 5ft, though this does not reduce the time required to create the diagram below the base 1 minute. This may be utilized to create diagrams on smaller objects if desired; though this retains the normal limitations of the diagram. If done in combat this is the equivalent of a caster spending 5 AP every round for 10 rounds to draw a single 5ft x 5ft square.
 
-To create a diagram a caster must make a Use Magic Device check DC 11 + 2 * BCB of the spell being created as part of the diagram. A caster may always choose to take a 10 on this check even in combat. A successful check allows the diagram to be created at the normal speed. For each degree of success beyond this reduces the time required to create the diagram by 1 round, to a minimum of 1 round (A single 5 AP action). For each degree of failure this instead adds one additional round of time to draw the diagram.
+To create a diagram a caster must make a Use Magic Device check with a difficulty of -2 for each point of the BCB of the spell being created as part of the diagram. A caster may always choose to make a routine check for this even in combat. A successful check allows the diagram to be created at the normal speed. For each degree of success beyond this reduces the time required to create the diagram by 1 round, to a minimum of 1 round (A single 5 AP action). For each degree of failure this instead adds one additional round of time to draw the diagram.
 
-Once per round when the caster is injured while creating a diagram, the caster must make a Concentration check as if they were casting a spell (usually DC 10 + the damage taken + 1/2 the BCB of the spell). Failure causes the caster to lose  Use Magic Device and causes the diagram to require an additional round to be finished.
+Once per round when the caster is injured while creating a diagram, the caster must make a Concentration check as if they were casting a spell (usually with a difficulty of -2 for each point of damage taken, and -1 for each point of the spell’s BCB). Failure causes the caster to lose  Use Magic Device and causes the diagram to require an additional round to be finished.
 
 Once a Diagram has been made the spellcaster may imbue it with a single spell, spending the spell points as normal. This imbue may is done as a free action upon a diagram being completed. Imbuing a spell in this way is treated as if the caster had cast the spell, spending any resources related to the spell, but then putting the spell in a suspended state until the diagram has been activated; though this ignores the usual casting time of the spell, instead effectively making the time required to draw the diagram the new casting time. While the spell points are not spent until the diagram is finished, the spell being imbued must be chosen before the diagram is created. Spells within the diagram may last up to 24 hours before becoming inert.
 
@@ -41,9 +41,9 @@ Diagram Casters gain 2 spells and a talent as spells pre-inscribed into their sp
 
 #### Additional Benefits
 
-The magics of a diagram are more carefully constructed than that of other magics and thus more difficult to dispel. When a creature is attempting to dispel against the Use Magic Device check made to create the spell rather than the usual value (usually 10 + the SPB + CAM of the caster).
+The magics of a diagram are more carefully constructed than that of other magics and thus more difficult to dispel. When a creature is attempting to dispel a diagram, the caster may use their Use Magic Device skill bonus in place of their SPB check bonus, if it is higher.
 
-A Diagram Caster may use Intelligence in place of Psyche for the purposes of Use Magic Device checks. Should the Diagram Caster already possesses something that would allow them to use Intelligence in place of Psyche for this check they instead gain a +2 bonus to Use Magic Device checks.
+A Diagram Caster may use Intelligence in place of Psyche for the purposes of Use Magic Device checks. Should the Diagram Caster already possesses something that would allow them to use Intelligence in place of Psyche for this check they instead gain a +10 bonus to Use Magic Device checks.
 
 
 ### Feats Related to Diagram Casting

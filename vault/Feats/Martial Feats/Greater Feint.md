@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Improved Feint, 12 ranks in Melee or Ranged
+prerequisite: Improved Feint, 3 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

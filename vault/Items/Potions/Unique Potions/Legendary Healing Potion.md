@@ -2,7 +2,7 @@
 name: Legendary Healing Potion
 share: false
 cost: 4,050 gp
-craft_dc: 65
+craft_difficulty: "-110"
 rank: 1
 rarity: Legendary
 tags: ['Potions']

@@ -27,44 +27,44 @@ A crafter generally falls into the category of blacksmith, armorsmith, fletcher,
 
 #### Check
 
-A basic function of Profession when used with a crafting type profession is to make an item of an appropriate type of the profession (such as a blacksmith making a sword). Items created with a Profession check fall into a broad category of complexity to determine the DC, other items may have specific DCs required to create them.
+A basic function of Profession when used with a crafting type profession is to make an item of an appropriate type of the profession (such as a blacksmith making a sword). Items created with a Profession check fall into a broad category of complexity to determine the difficulty, other items may have a specific difficulty required to create them.
 
-When crafting an item you must have the appropriate tools or area to perform your work, such as an alchemist needing an alchemy kit. A lack of these tools may allow you to continue with your work but imparts a -2 penalty as you improvise with what you can find to complete the task.
+When crafting an item you must have the appropriate tools or area to perform your work, such as an alchemist needing an alchemy kit. A lack of these tools may allow you to continue with your work but imparts a -4 penalty as you improvise with what you can find to complete the task.
 
-To create the item you must have materials whose value is equal to ¼ of the cost of the item to be crafted. A profession check is made each day against the DC of the item to determine progress of the item.
+To create the item you must have materials whose value is equal to ¼ of the cost of the item to be crafted. A profession check is made each day at the crafting difficulty of the item to determine progress of the item.
 
-Success makes an amount of progress based on the Crafting DC and Progress value chart, usually measured in gold pieces. For each degree of success you exceed the DC you improve the progress by double (one degree being double, two degrees being triple, and three degrees being quadruple and so-on). When the total progress is equal or greater than the cost of the item, the crafter may then make one final craft check to complete the item. Progress in excess of what is needed for the item may be applied to the next item if making multiple of the same items at the same time.
+Success makes an amount of progress based on the Crafting Difficulty and Progress value chart, usually measured in gold pieces. For every two degrees of success you add the base progress again (double for two degrees, triple for four degrees, quadruple for six degrees, and so-on). When the total progress is equal or greater than the cost of the item, the crafter may then make one final craft check to complete the item. Progress in excess of what is needed for the item may be applied to the next item if making multiple of the same items at the same time.
 
 A failed profession check results in no progress, but a failure by one degree or greater causes a waste of raw materials equal to the base progress of the item that day, to a maximum of the initial cost (the ¼ of cost in raw materials).
 
-To complete an item you have gained enough progress for, the crafter must make a final profession check against the craft DC of the item. If successful the item is finished; some items gain additional benefits based on the degrees of success of this final check. If this check fails by less than one degree the final cost of the item is increased by 50%, but the item is still finished. A failure by one degree or more fails to craft the item.
+To complete an item you have gained enough progress for, the crafter must make a final profession check at the crafting difficulty of the item. If successful the item is finished; some items gain additional benefits based on the degrees of success of this final check. If this check fails by less than one degree the final cost of the item is increased by 50%, but the item is still finished. A failure by one degree or more fails to craft the item.
 
 You may set aside an item you’ve begun crafting a return to later, though some items with volatile items, or perishable goods may have a limited time frame per GM discretion. To craft an item 8 hours of work must be dedicated to the act of crafting though this may be broken up into smaller segment, though at least 1 hour must be spent for progress to count towards this per day. The crafter cannot perform more than 8 hours of work each day, and cannot dedicate more time to get additional progress per day.
 
 **Crafting Items of Masterwork Quality**: See the masterwork item rules for more information on making masterwork versions of weapons and armor.
 
-**Crafting Items of a Special Material**: When crafting an item using a special material its DC is increased by 5.
+**Crafting Items of a Special Material**: When crafting an item using a special material the check takes a -10 penalty.
 
-**Repairing Items:** Using the appropriate Profession skill that would be used to craft an item, may also be used to repair that type of item. Repairing an item that has taken damage, but it has not been destroyed, costs 10% of the item’s cost in raw materials, though a repair kit may be used instead. Repairing an item with profession repairs at a rate of 1d6 points of damage per hour, plus an additional 1d6 per two degrees of success you exceed the crafting DC. The DC of repairing the item is the same as crafting an item, meaning items that are of masterwork quality or special materials receive the same increase for determining their crafting DC when being repaired. You may increase the DC by 10 to more hastily craft the item at a rate of 10 minutes rather than an hour.
+**Repairing Items:** Using the appropriate Profession skill that would be used to craft an item, may also be used to repair that type of item. Repairing an item that has taken damage, but it has not been destroyed, costs 10% of the item’s cost in raw materials, though a repair kit may be used instead. Repairing an item with profession repairs at a rate of 1d6 points of damage per hour, plus an additional 1d6 per two degrees of success. The difficulty of repairing the item is the same as crafting an item, meaning items that are of masterwork quality or special materials receive the same penalty when being repaired. You may take a -20 penalty to more hastily craft the item at a rate of 10 minutes rather than an hour.
 
-#### Item Crafting DCs
+#### Item Crafting Difficulty
 
-The following chart has a generic list of DCs that a GM may use to determine DCs and progress per day; otherwise many types of items have specific crafting DCs associated with them.
+The following chart has a generic list that a GM may use to determine difficulty and progress per day; otherwise many types of items have a specific crafting difficulty associated with them.
 
-|Crafting Complexity|Craft DC|Base Progress per Day|
+|Crafting Complexity|Craft Difficulty|Base Progress per Day|
 |---|---|---|
-|Extremely simple|5|1 gp|
-|Simple|10|2 gp|
-|Normal|15|4 gp|
-|Complex|20|10 gp|
-|Intricate|25|20 gp|
-|Very intricate|30|40 gp|
-|Extremely intricate|35|60 gp|
-|Simple Weapons/Armor|10|2 gp|
-|Martial Weapons/Armor|15|4 gp|
-|Exotic Weapons/Armor|20|10 gp|
-|Poisons|DC = the Fortitude DC of the poison|50 gp|
-|Alchemical Items|DC dependant on rarity and rank.|Determined by rarity.|
+|Extremely simple|+10|1 gp|
+|Simple|+0|2 gp|
+|Normal|-10|4 gp|
+|Complex|-20|10 gp|
+|Intricate|-30|20 gp|
+|Very intricate|-40|40 gp|
+|Extremely intricate|-50|60 gp|
+|Simple Weapons/Armor|+0|2 gp|
+|Martial Weapons/Armor|-10|4 gp|
+|Exotic Weapons/Armor|-20|10 gp|
+|Poisons|The save penalty of the poison (-2 for each point its DC exceeds 10)|50 gp|
+|Alchemical Items|Dependent on rarity and rank.|Determined by rarity.|
 
 ## Laborers
 
@@ -74,7 +74,7 @@ A laborer works as more of a catch-all category for a type of profession that do
 
 #### Earn a Living
 
-A laborer can earn a number of gold pieces per day of dedicated work equal to half your resulting profession check. Laborers may perform additional tasks based on their profession skill in different situations; some are listed as
+A laborer can make a profession check (difficulty +0) for each day of dedicated work. On a success they earn 10 gold pieces, plus 2 for each degree of success, while on a failure they earn 5 gold pieces. Laborers may perform additional tasks based on their profession skill in different situations; some are listed as
 
 ### Specific Uses
 
@@ -90,8 +90,8 @@ A character with Profession(Soldier) can perform the following tasks:
 
 A character with Profession(Sailor) can perform the following tasks:
 
-- Use Profession(Sailor) to Navigate a ship in fair conditions (DC 20)
-- Use Profession(Sailor) to Navigate safely in a hazardous sea (DC 25+)
+- Use Profession(Sailor) to Navigate a ship in fair conditions (difficulty -20)
+- Use Profession(Sailor) to Navigate safely in a hazardous sea (difficulty -30 or harder)
 - Use Profession(Sailor) in place of Knowledge(Region) to recognize ports, seas, and other nautical locations.
 - Use Profession(Sailor) in place of Diplomacy to gather information in a sea port town or district.
 - Use Profession(Sailor) in place of Acrobatics to keep balance on a ship.
@@ -100,24 +100,24 @@ A character with Profession(Sailor) can perform the following tasks:
 
 A character with Profession(Chef) can perform the following tasks:
 
-- Cook a meal of exceptional quality (DC 20)
-- Notice poison in food (DC 25)
-- Feed an additional person with a hunted food or ration by extending it through the use of soup or other methods. DC 15 plus an additional person per 10 you exceed the check.
+- Cook a meal of exceptional quality (difficulty -20)
+- Notice poison in food (difficulty -30)
+- Feed an additional person with a hunted food or ration by extending it through the use of soup or other methods. Difficulty -10, feeding a further person per two degrees of success.
 
 **Farmer**(End):
 
 A character with Profession(Farmer) can perform the following tasks:
 
 - Use Profession(Farmer) in place of Knowledge(Nature) to identify an edible plant.
-- Use Profession(Farmer) to grow food. This can be in a field or a simple garden in the back of a wagon. Growing food should take a minimum of a month with a DC 10 Profession(Farmer) check. The time can be reduced half by doubling the DC. The resulting plant produces enough food for one person plus an additional person per 5 that you beat the DC.
+- Use Profession(Farmer) to grow food. This can be in a field or a simple garden in the back of a wagon. Growing food should take a minimum of a month with a Profession(Farmer) check (difficulty +0). The time can be reduced by half by taking a -20 penalty. The resulting plant produces enough food for one person plus an additional person for each degree of success.
 - Use Profession(Farmer) in place of Knowledge(Nature) to try and direct a livestock animal such as Pigs, Ox, Cows, Horses, Goats, etc…
 
 **Gambler**(Psy):
 
 A character with Profession(Gambler) can perform the following tasks:
 
-- When gambling a Profession(Gambler) may make a DC 20 Profession(Gambler) check to cheat at a current game of gambling to gain a +4 bonus to any rolls. Opponents get a perception check to notice this cheating against the gambler’s profession check.
-- When gambling a Profession(Gambler) may make a DC 10 Profession(Gambler) check to gain a +2 bonus to any rolls by trying to outplay the foe using statistics to their advantage, or possibly even just card counting.
+- When gambling a Profession(Gambler) may make a Profession(Gambler) check (difficulty -20) to cheat at a current game of gambling to gain a +20 bonus to any rolls. Opponents get a perception check to notice this cheating against the gambler’s Profession skill.
+- When gambling a Profession(Gambler) may make a Profession(Gambler) check (difficulty +0) to gain a +10 bonus to any rolls by trying to outplay the foe using statistics to their advantage, or possibly even just card counting.
 
 **Linguist**(Foc)
 

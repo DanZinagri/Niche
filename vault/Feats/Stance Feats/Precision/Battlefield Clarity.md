@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Precision Stance, 12 ranks in Melee or Ranged
+prerequisite: Precision Stance, 3 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

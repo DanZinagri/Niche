@@ -7,7 +7,7 @@ base_speed: 30 Feet
 starting_languages: Common, Human, or any other language of your choice.
 special_vision_types: 
 trait: Humans may select one extra feat at 1st level to represent their limitless potential.
-mixed_blood_trait: Mixed Blood Secondary Humans gain 1 additional skill point per level.
+mixed_blood_trait: Mixed Blood Secondary Humans gain 1 additional skill rank at 1st and 5th level, and every 5 levels thereafter.
 tags:
   - Races
   - Heritages

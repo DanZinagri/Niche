@@ -2,7 +2,7 @@
 share: true
 tags: ['Sorcerer-Bloodline', 'Sorcerer']
 HitDie: 'd10'
-MeleeRanks: 'Every 2 levels'
+MeleeRanks: 'Every 10 levels'
 BCB: .75
 title: Phoenix
 ---
@@ -11,7 +11,7 @@ You have the power of the immortal phoenix, granting health and longevity to you
 ## Ability Adjustments
 The Angelic Bloodline adjusts the following sorcerer progressions:
  - **Hit Dice:** d10
- - **Free Ranks in Melee and Ranged:** 1 rank in each every 2 levels
+ - **Free Ranks in Melee and Ranged:** 1 rank in each every 10 levels
  - **Base Caster Bonus:** Mid (.75)
 
 ## Bloodline Implement

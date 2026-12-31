@@ -5,7 +5,7 @@ prerequisite:
 tags:
   - Rogue-Talent
   - Rogue
-description: The rogue gains a bonus equal to half her class level on Disguise and Stealth checks when 10 or more creatures of her size are within 30 feet of her. At 10th level creatures need only be within one size category of the rogue for this ability.
+description: The rogue gains a bonus equal to twice her class level (maximum +30) on Disguise and Stealth checks when 10 or more creatures of her size are within 30 feet of her. At 10th level creatures need only be within one size category of the rogue for this ability.
 special:
 ---
 ```dataviewjs

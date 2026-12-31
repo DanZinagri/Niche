@@ -3,7 +3,7 @@ name: Telekinetic Mastery
 share: false
 prerequisite: Force
 tags: ['School-Specialization', 'Wizard']
-description: For every 5 wizard levels you possess you gain a +1 bonus to MSB checks made as part of Force keyword spells, and an equal bonus to saves made against MSB checks originating from Force keyword spells.
+description: For every 5 wizard levels you possess you gain a +5 bonus (maximum +30) to MSB checks made as part of Force keyword spells, and an equal bonus to saves made against MSB checks originating from Force keyword spells.
 ---
 ```dataviewjs
 const frontmatter = Object.entries(dv.current().file.frontmatter).map((obj) => {

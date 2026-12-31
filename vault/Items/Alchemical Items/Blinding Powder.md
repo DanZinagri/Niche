@@ -5,7 +5,7 @@ share: true
 min_rank: 1
 max_rank: 10
 rarity: Uncommon
-complexity: Difficult(+5)
+complexity: Difficult(-10)
 weight: 1 lb
 tags: ['Alchemical-Items']
 effect: The creature impacted by this powder must succeed at a Dodge or gain the Blind condition for rounds equal to the powder’s rank.

@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Spellstrike meta talent, Anchored Spell, 4 ranks in Melee or Ranged, Base Casting Bonus +2
+prerequisite: Spellstrike meta talent, Anchored Spell, 1 rank in Melee or Ranged, Base Casting Bonus +2
 share: 
 tags:
   - Feat

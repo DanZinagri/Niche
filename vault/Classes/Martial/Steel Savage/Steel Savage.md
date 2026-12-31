@@ -33,6 +33,9 @@ The following are class features of the Steel Savage.
 #### Weapon and Armor Proficiency
 
 Steel Savages gain no additional proficiencies with any weapon or armor.
+#### Skill Ranks
+
+Whenever a Steel Savage level brings his total levels in martial classes to a multiple of 3 (such as 6, 9, or 12), he gains 1 rank in Melee and 1 rank in Ranged. If either skill is already at its maximum, that rank goes into another physical skill instead.
 ## Stamina
 
 At 1st level, a Steel Savage gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Constitution modifier plus his levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.

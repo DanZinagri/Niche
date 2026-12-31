@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Human(Kheldzean Heritage), Suplex, 12 ranks in Melee or Ranged
+prerequisite: Human(Kheldzean Heritage), Suplex, 3 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

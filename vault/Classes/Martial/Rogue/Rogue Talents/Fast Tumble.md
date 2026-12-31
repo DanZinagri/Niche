@@ -5,7 +5,7 @@ prerequisite: Rogue 4th
 tags:
   - Rogue-Talent
   - Rogue
-description: When using acrobatics to move through threatened squares the rogue no longer increases the DC for moving at full speed.
+description: When using acrobatics to move through threatened squares the rogue no longer takes a penalty for moving at full speed.
 special:
 ---
 ```dataviewjs

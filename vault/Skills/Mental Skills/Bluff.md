@@ -14,9 +14,9 @@ Bluff is an opposed skill check against your opponent’s Sense Motive skill.
 
 ### Pass Secret Message[
 
-A character may use Bluff to pass a hidden or encoded message to another character without others being able to understand the true meaning. This is a DC 15 bluff check for simple messages, or a DC 20 for a complex message. If successful the other character must  make a sense motive at the same DC; if the other party is successful they automatically understand your message. If the check fails by 5 or more the message is delivered incorrectly. Other creatures may attempt to decipher your message using Sense Motive but must instead make it against your Bluff check result. This may only be used to convey verbal messages; messages using hand signals are instead handled with sleight of hand.
+A character may use Bluff to pass a hidden or encoded message to another character without others being able to understand the true meaning. This is a bluff check with a difficulty of -10 for simple messages, or -20 for a complex message. If successful the other character must  make a sense motive check at the same difficulty; if the other party is successful they automatically understand your message. If the check fails by one degree or more the message is delivered incorrectly. Other creatures may attempt to decipher your message using Sense Motive but must instead make it against your Bluff skill. This may only be used to convey verbal messages; messages using hand signals are instead handled with sleight of hand.
 
-Creatures you are not familiar with, or have never previously spoke with, are treated as other creatures for this as must make a check against your Bluff check instead of the DC as it is assumed you have some sort of tell, code, or knowledge of the creature that allows you to pass a message only they would understand.
+Creatures you are not familiar with, or have never previously spoke with, are treated as other creatures for this as must make a check against your Bluff skill instead of the difficulty of the message as it is assumed you have some sort of tell, code, or knowledge of the creature that allows you to pass a message only they would understand.
 
 #### Action/Retry
 
@@ -28,18 +28,18 @@ When using bluff to fool someone, you are attempting to convince a target that w
 
 |Circumstances|Bluff Modifier|
 |---|---|
-|The target is hostile to you|-5|
-|The target wants to believe you|+5|
+|The target is hostile to you|-10|
+|The target wants to believe you|+10|
 |The lie is believable|+0|
-|The lie is unlikely|–5|
-|The lie is far-fetched|–10|
-|The lie is impossible|–20|
-|The target is drunk or impaired|+5|
-|You possess convincing evidence.|up to +10|
+|The lie is unlikely|-10|
+|The lie is far-fetched|-20|
+|The lie is impossible|-40|
+|The target is drunk or impaired|+10|
+|You possess convincing evidence.|up to +20|
 
 #### Action/Retry
 
-A bluff check is done as part of speaking to a creature. If you fail to deceive a creature you may try again, but take a cumulative -10 penalty to additional bluff checks against that creature to convey the same lie. Repeated attempts may cause a creature to become hostile.
+A bluff check is done as part of speaking to a creature. If you fail to deceive a creature you may try again, but take a cumulative -20 penalty to additional bluff checks against that creature to convey the same lie. Repeated attempts may cause a creature to become hostile.
 
 ### Feint
 

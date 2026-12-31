@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Stamina, 16 ranks in Melee or Ranged
+prerequisite: Stamina, 4 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

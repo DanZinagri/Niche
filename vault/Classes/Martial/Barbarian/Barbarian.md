@@ -33,6 +33,9 @@ The following are class features of the barbarian.
 
 A barbarian is proficient with all simple weapons and armor. If this is the character’s first level in a class he gains proficiency in all martial weapons and light martial armor.
 
+## Skill Ranks
+
+If this is the character’s first level in a class, a barbarian gains 1 rank in Melee and 1 rank in Ranged. He gains 1 more rank in each whenever a barbarian level brings his total levels in martial classes to 3, 6, 9, and so on. If either skill is already at its maximum, that rank goes into another physical skill instead.
 ## Stamina
 
 At 1st level, a barbarian gains access to a pool of <a href="/Rules/Combat%20Rules/Combat%20Statistics#stamina">stamina</a> points that allow him to perform feats of strength and agility. This pool contains a number of stamina points equal to his Endurance modifier plus levels in martial classes (minimum 1). This pool replenishes once per day after a long rest.
@@ -43,19 +46,19 @@ A barbarian gains a combat talent at 1st level and at every even level, each com
 
 A barbarian can call upon inner reserves of strength and ferocity, granting him additional combat prowess. Starting at 1st level, a barbarian can spend 1 point of stamina to rage for 1 minute. A barbarian can enter rage as a free action.
 
-While in rage, a barbarian gains a +5 bonus to his attacks and a +1 bonus to his MSB and damage rolls. In addition, he takes a -10 penalty to all defenses. In addition at the beginning of each turn the Barbarian gains 2 temporary hit points plus an additional temporary hit point per two levels of barbarian he possesses; these temporary hit points last for 1 round or until the barbarian’s rage ends. While in rage, a barbarian cannot use any Psyche, Focus, or Intelligence based skills (except Acrobatics, Intimidate, and Ride) or any ability that requires patience or concentration (such as taking a 10 or 20, or casting a spell).
+While in rage, a barbarian gains a +5 bonus to his attacks and MSB and a +1 bonus to damage rolls. In addition, he takes a -10 penalty to all defenses. In addition at the beginning of each turn the Barbarian gains 2 temporary hit points plus an additional temporary hit point per two levels of barbarian he possesses; these temporary hit points last for 1 round or until the barbarian’s rage ends. While in rage, a barbarian cannot use any Psyche, Focus, or Intelligence based skills (except Acrobatics, Intimidate, and Ride) or any ability that requires patience or concentration (such as making routine or thorough skill checks, or casting a spell).
 
 A barbarian can end his rage as a free action and is fatigued after raging for a number of rounds equal to 2 times the number of rounds spent in the rage. A barbarian cannot enter a new rage while fatigued or exhausted but can otherwise enter rage multiple times during a single encounter or combat. If a barbarian falls unconscious, his rage immediately ends.
 
 At 3rd level the barbarian may spend an additional stamina when his rage is about to end, to instead allow it to continue for an additional minute. The barbarian may do this once per rage plus an additional time for every 6 levels after 3rd. These continued rounds of rage stack with the original for the purposes of determining how long the barbarian would be fatigued at the end of this rage. Allowing the rage to continue does not refill the barbarian’s fury pool, and must still be refilled as normal.
 
-At 5th level and every 5 levels thereafter the barbarian’s bonus to attacks increases by an additional 5, and his bonus to MSB and damage by an additional 1, while raging. Starting at 10th level, a barbarian no longer becomes fatigued at the end of his rage.
+At 5th level and every 5 levels thereafter the barbarian’s bonus to attacks and MSB increases by an additional 5, and his bonus to damage by an additional 1, while raging. Starting at 10th level, a barbarian no longer becomes fatigued at the end of his rage.
 
 ## Barbaric Vitality
 
 At 1st level, a barbarian becomes more sturdy than others treating their Endurance as 2 higher points per level of barbarian he possesses for the purposes of determining when he dies from hit point damage.
 
-In addition the barbarian gains a +1 class bonus to Endurance saves and Athletics improving by +1 at 4th level and every 4 thereafter.
+In addition the barbarian gains a +1 class bonus to Endurance saves and a +5 class bonus to Athletics. At 4th level and every 4 thereafter these improve by +1 and +5 (to a maximum of +30 for Athletics).
 ## Battle Scars
 
 At 2nd level, the barbarian’s body has hardened from past battles gaining a +1 natural armor bonus (or increases his existing natural armor by an equal amount). In addition the barbarian reduces the damage he takes from bleed by 1 for any ongoing bleed effects on himself. This natural armor and bleed reduction increases by an additional 1 at 5th level and every 5 levels thereafter.
@@ -95,6 +98,6 @@ At 9th level, the barbarian learns to channel their rage in a more controlled wa
 In addition, once per day the Barbarian may apply the MSB bonus granted by his Rage to a single Intelligence, Focus, or Psyche skill check made while in a rage.
 ## Unstoppable
 
-At 10th level, the barbarian becomes more of an unstoppable force. The barbarian gains DR 2/-; if the barbarian already possesses DR or energy resistance from their race or a barbarian class feature, instead increase it by 1. While raging the barbarian gains a +2 bonus to saves against maneuvers and ignores the effects of difficult terrain when attempting to charge or run.
+At 10th level, the barbarian becomes more of an unstoppable force. The barbarian gains DR 2/-; if the barbarian already possesses DR or energy resistance from their race or a barbarian class feature, instead increase it by 1. While raging the barbarian gains a +10 bonus to saves against maneuvers and ignores the effects of difficult terrain when attempting to charge or run.
 
 In addition the Barbarian once per day when reduced to 0 or fewer hit points they may instead automatically set their hit points to 1 and negate any further damage from that single instance of damage, further damage and attacks may still damage the Barbarian as normal.

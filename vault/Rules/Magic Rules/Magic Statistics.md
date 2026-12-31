@@ -87,9 +87,23 @@ Creatures may always choose to willingly fail a saving throw.
 
 The caster of a spell always knows if a creature succeeded at its saving throw, unless specified otherwise by the spell or the target has an ability that allows it to deceive the caster.
 
-### Opposed Checks
+### SPB Checks
 
-Some spells or effects might call for a SPB check against a spell or effect. This is usually done by rolling the 1d20+ the SPB + CAM of both casters and comparing results to determine outcome; though this may differ depending on the spell.
+Some spells or effects might call for a SPB check (also called an opposed SPB check, or a dispel check) against a spell or its caster. A SPB check is a percentile check: roll a d100, and if the result is equal to or lower than your chance, the check succeeds.
+
+Chance = 50 + your SPB check bonus - the SPB check bonus of the opposing caster + other modifiers
+
+SPB check bonus = twice your SPB + three times your casting ability modifier + other modifiers
+
+- Only the creature attempting the check rolls. A chance of 100% or more always succeeds, and a chance of 0% or less always fails.
+- A check against an ongoing spell uses the SPB check bonus of the caster that created it.
+- A bonus or penalty against being dispelled or countered applies to the SPB check bonus of the spell when another creature makes a check against it.
+- An effect that has a SPB but no casting ability modifier, such as a magic item or a curse without a known caster, uses only twice its SPB.
+- A SPB check made against a DC has a penalty of -2 for each point the DC exceeds 10, as with a skill check.
+
+| Example  |
+|---|
+|A 10th level wizard with a SPB of 10 and a casting ability modifier of +5 has a SPB check bonus of 35. Dispelling a spell from a caster with a SPB of 12 and a modifier of +6, a bonus of 42, has a chance of 50 + 35 - 42, or 43%.|
 
 ## Spell Pool & Spell Points
 

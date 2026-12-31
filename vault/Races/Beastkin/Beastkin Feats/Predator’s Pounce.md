@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Beastkin(Any), 22 ranks in Melee or Ranged, Agi 15, Predator’s Leap, Nimble Striker, Beastkin Sprinter
+prerequisite: Beastkin(Any), 5 ranks in Melee or Ranged, Agi 15, Predator’s Leap, Nimble Striker, Beastkin Sprinter
 share: 
 tags:
   - Feat

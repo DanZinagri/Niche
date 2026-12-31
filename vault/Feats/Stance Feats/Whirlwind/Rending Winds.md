@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Whirlwind Stance, 16 ranks in Melee or Ranged
+prerequisite: Whirlwind Stance, 4 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

@@ -8,7 +8,7 @@ tags:
 cost: "4 AP"
 uses: "Neither attack"
 prerequisite: 
-description: "Make a single Intimidate check to demoralize all foes within 30 feet who can see you. At 10 ranks in Melee and every 10 ranks thereafter improve the range of this ability by an additional 5 feet."
+description: "Make a single Intimidate check to demoralize all foes within 30 feet who can see you. At 2 ranks in Melee and every 2 ranks thereafter improve the range of this ability by an additional 5 feet."
 special: "You may spend 1 stamina to reduce the AP cost of this ability to 2 AP."
 ---
 

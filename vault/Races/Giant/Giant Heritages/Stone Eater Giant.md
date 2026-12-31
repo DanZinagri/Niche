@@ -6,7 +6,7 @@ size: Large
 base_speed: (Slow and Steady) 20 feet, their speed cannot be reduced by armor or encumbrance.
 starting_languages: Common, Giant
 special_vision_types: Dimvision 30
-trait: Stone eater giants are immune to the negative effects of high altitude, reduce the damage from falling as if the fall were 10 ft shorter, and gain a +4 racial bonus on Climb skill checks.
+trait: Stone eater giants are immune to the negative effects of high altitude, reduce the damage from falling as if the fall were 10 ft shorter, and gain a +20 racial bonus on Climb skill checks.
 mixed_blood_trait: Mixed Blood Secondary Stone Eaters are immune to the negative effects of high altitude.
 tags:
   - Races

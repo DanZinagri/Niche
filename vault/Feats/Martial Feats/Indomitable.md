@@ -1,7 +1,7 @@
 ---
 fileClass:
   - Feat
-prerequisite: Foc 13, Steel Mind, 16 ranks in Melee or Ranged
+prerequisite: Foc 13, Steel Mind, 4 ranks in Melee or Ranged
 share: 
 tags:
   - Feat

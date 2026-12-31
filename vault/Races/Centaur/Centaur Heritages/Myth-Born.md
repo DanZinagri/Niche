@@ -6,8 +6,8 @@ size: Large
 base_speed: 40 Feet
 starting_languages: Common or Centaur
 special_vision_types: Dimvision 30
-trait: Myth-Born centaurs gain a +2 racial bonus to Concentration, Knowledge(Arcana), and Acrobatics skill checks.
-mixed_blood_trait: Mixed Blood Secondary Myth-Born gain a +2 racial bonus to Acrobatics skill checks.
+trait: Myth-Born centaurs gain a +10 racial bonus to Concentration, Knowledge(Arcana), and Acrobatics skill checks.
+mixed_blood_trait: Mixed Blood Secondary Myth-Born gain a +10 racial bonus to Acrobatics skill checks.
 tags:
   - Races
   - Heritages
